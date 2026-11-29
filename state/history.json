@@ -958,7 +958,7 @@
       "url": "https://www.youtube.com/shorts/HYuki9SOUcg",
       "publish_at": "2026-11-28T13:00:00Z",
       "comment_text": "Which part of the 1893 panic surprises you the most?",
-      "comment_id": "",
+      "comment_id": "UgztgHrF9MkmwRRO0Zt4AaABAg",
       "format": "true_story",
       "theme": "lime-diagonal"
     },
@@ -984,7 +984,7 @@
       "url": "https://www.youtube.com/shorts/wfajCTWv7mg",
       "publish_at": "2026-11-28T13:00:00Z",
       "comment_text": "Have you ever said yes after a big “no”? Share your story!",
-      "comment_id": "",
+      "comment_id": "UgwkdhewnmnQ-WiOGSF4AaABAg",
       "format": "study_or_experiment",
       "theme": "sky-diagonal"
     },
@@ -997,7 +997,7 @@
       "url": "https://www.youtube.com/shorts/4LusNcxhgkA",
       "publish_at": "2026-11-29T00:00:00Z",
       "comment_text": "Which sign would you notice first when a banking holiday ends: cash deposits or headline buzz?",
-      "comment_id": "",
+      "comment_id": "Ugy84DiCKtE3P7HurcV4AaABAg",
       "format": "spot_the_signs",
       "theme": "teal-rings"
     },
@@ -1010,7 +1010,7 @@
       "url": "https://www.youtube.com/shorts/gYbbcfGpxrA",
       "publish_at": "2026-11-29T00:00:00Z",
       "comment_text": "Which eye-contact habit has helped you feel more confident?",
-      "comment_id": "",
+      "comment_id": "UgwgIcnNKU1hwlvvw_N4AaABAg",
       "format": "myth_vs_reality",
       "theme": "yellow-grid"
     },
@@ -1039,6 +1039,58 @@
       "comment_id": "",
       "format": "before_after",
       "theme": "violet-rings"
+    },
+    {
+      "plan_id": "money-20261130T0000Z",
+      "channel": "money",
+      "topic": "US gasoline price before and after the 1973 oil embargo",
+      "title": "1973 oil embargo gas price shock – before vs after",
+      "video_id": "0rgsYSZGpGs",
+      "url": "https://www.youtube.com/shorts/0rgsYSZGpGs",
+      "publish_at": "2026-11-30T00:00:00Z",
+      "comment_text": "Did the 1973 embargo change your view on how supply shocks affect prices?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "gold-dots"
+    },
+    {
+      "plan_id": "money-20261130T1300Z",
+      "channel": "money",
+      "topic": "The 1907 panic and how it sparked the creation of the Federal Reserve",
+      "title": "1907 Panic: How It Forced the Birth of the Federal Reserve",
+      "video_id": "aZvNnY-IV6A",
+      "url": "https://www.youtube.com/shorts/aZvNnY-IV6A",
+      "publish_at": "2026-11-30T13:00:00Z",
+      "comment_text": "Which part of the 1907 panic surprises you the most?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "emerald-waves"
+    },
+    {
+      "plan_id": "psychology-20261130T0000Z",
+      "channel": "psychology",
+      "topic": "How the \"foot-in-the-door\" study reveals why tiny requests boost big commitments",
+      "title": "Foot-in-the-door experiment shows why tiny requests create big compliance",
+      "video_id": "DTmU5oR2pqw",
+      "url": "https://www.youtube.com/shorts/DTmU5oR2pqw",
+      "publish_at": "2026-11-30T00:00:00Z",
+      "comment_text": "What’s the smallest favor you’ve given that led to a bigger request?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "amber-dots"
+    },
+    {
+      "plan_id": "psychology-20261130T1300Z",
+      "channel": "psychology",
+      "topic": "The 1961 Milgram obedience experiment and its unexpected outcome",
+      "title": "The Milgram Experiment: Would You Actually Obey?",
+      "video_id": "kSQbbx1bH_k",
+      "url": "https://www.youtube.com/shorts/kSQbbx1bH_k",
+      "publish_at": "2026-11-30T13:00:00Z",
+      "comment_text": "Honest answer: do you think you would have walked out, or pulled the switch?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "rose-waves"
     }
   ]
 }

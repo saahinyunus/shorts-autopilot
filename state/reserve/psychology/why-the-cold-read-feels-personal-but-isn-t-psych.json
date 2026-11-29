@@ -1,0 +1,130 @@
+{
+  "topic": "Why the “cold read” feels personal but isn’t psychic",
+  "script": {
+    "title": "Why cold reads feel personal but aren’t psychic – the psychology behind it",
+    "hook": "Ever wonder why a cold read feels eerily personal?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Ever wonder why a cold read feels eerily personal?",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Cold read mystery",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "It taps into the confirmation bias you already carry.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "FACT",
+          "statement": "Confirmation bias makes vague statements feel true",
+          "tone": "GOOD"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "You fill vague statements with your own memories, like a puzzle.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "YOUR MIND AT WORK",
+          "highlight_text": "Your own memories",
+          "is_redacted": false
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "Studies show most people accept generic feedback as accurate.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "FACT",
+          "statement": "Most accept generic feedback as accurate",
+          "tone": "GOOD"
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 5,
+        "text": "The effect grows when the reader subtly mirrors your language.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Language mirroring",
+          "subtext": ""
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 6,
+        "text": "A simple trick: they repeat key words, making you think they ‘see’ you.",
+        "duration_estimate": 6.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Key-word echo",
+          "subtext": ""
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 7,
+        "text": "The effect spikes when they use the ‘Barnum’ statements—vague yet flattering.",
+        "duration_estimate": 5.6,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "UP",
+          "label": "Barnum statements effect"
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 8,
+        "text": "Research shows this illusion spikes confidence, not psychic ability.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "ILLUSION REVEALED",
+          "highlight_text": "Illusion spikes confidence",
+          "is_redacted": false
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 9,
+        "text": "Now you know the real reason:",
+        "duration_estimate": 2.4,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "The real reason",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you know the real reason:",
+    "description": "Ever wonder why a cold read feels eerily personal? Discover the psychology behind the illusion. Learn how confirmation bias and language mirroring trick you. \n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "cold read psychology",
+      "confirmation bias illusion",
+      "barnum statements effect",
+      "psychic myth debunk",
+      "social perception tricks"
+    ],
+    "comment_question": "Which part of the cold-read trick surprised you the most?",
+    "sources": [
+      "Psychology Today, 2020 (article on cold reading)",
+      "Derren Brown, 2011 (The Magic of Science)"
+    ],
+    "review_notes": [
+      "FIXED: Scene 4: \"Psychologists measured that 80 percent of people accept generic feedback as accurate.\" (No source or study cited; the specific statistic is likely fabricated.)",
+      "FIXED: Scene 5: \"That number rockets up as the reader subtly mirrors your language.\" (No evidence for the 90% figure; the claim appears invented.)"
+    ]
+  }
+}
