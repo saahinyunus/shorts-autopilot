@@ -1023,7 +1023,7 @@
       "url": "https://www.youtube.com/shorts/2C_bOTmtCMs",
       "publish_at": "2026-11-29T13:00:00Z",
       "comment_text": "What inflation-adjusted retirement goal would you set for yourself?",
-      "comment_id": "",
+      "comment_id": "UgwVuuEia6hC8z0_dj14AaABAg",
       "format": "common_mistake",
       "theme": "mint-grid"
     },
@@ -1036,7 +1036,7 @@
       "url": "https://www.youtube.com/shorts/0jcLlPdbYZU",
       "publish_at": "2026-11-29T13:00:00Z",
       "comment_text": "Have you ever tried a power pose before a big moment?",
-      "comment_id": "",
+      "comment_id": "UgzZUZTQkypnC5G0s1N4AaABAg",
       "format": "before_after",
       "theme": "violet-rings"
     },
@@ -1049,7 +1049,7 @@
       "url": "https://www.youtube.com/shorts/0rgsYSZGpGs",
       "publish_at": "2026-11-30T00:00:00Z",
       "comment_text": "Did the 1973 embargo change your view on how supply shocks affect prices?",
-      "comment_id": "",
+      "comment_id": "UgyP26_auAl-R9MmZUN4AaABAg",
       "format": "before_after",
       "theme": "gold-dots"
     },
@@ -1075,7 +1075,7 @@
       "url": "https://www.youtube.com/shorts/DTmU5oR2pqw",
       "publish_at": "2026-11-30T00:00:00Z",
       "comment_text": "What’s the smallest favor you’ve given that led to a bigger request?",
-      "comment_id": "",
+      "comment_id": "Ugz1ui05nBSoexqi7M14AaABAg",
       "format": "study_or_experiment",
       "theme": "amber-dots"
     },
@@ -1091,6 +1091,58 @@
       "comment_id": "",
       "format": "common_mistake",
       "theme": "rose-waves"
+    },
+    {
+      "plan_id": "money-20261201T0000Z",
+      "channel": "money",
+      "topic": "Why the .99 price ending rarely boosts sales as many think",
+      "title": "Why .99 Pricing Rarely Boosts Sales (Study Shows)",
+      "video_id": "e8Cn4KiV3HY",
+      "url": "https://www.youtube.com/shorts/e8Cn4KiV3HY",
+      "publish_at": "2026-12-01T00:00:00Z",
+      "comment_text": "Do you think .99 pricing really changes your buying habits?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "lime-diagonal"
+    },
+    {
+      "plan_id": "money-20261201T1300Z",
+      "channel": "money",
+      "topic": "The 1999 University of Chicago experiment that revealed how payday loan traps form",
+      "title": "Payday loan trap revealed by 1999 Chicago experiment",
+      "video_id": "ImeVlDeSkh0",
+      "url": "https://www.youtube.com/shorts/ImeVlDeSkh0",
+      "publish_at": "2026-12-01T13:00:00Z",
+      "comment_text": "Which tiny fee do you think traps you the most?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "teal-rings"
+    },
+    {
+      "plan_id": "psychology-20261201T0000Z",
+      "channel": "psychology",
+      "topic": "Why smiling doesn’t always make you more trustworthy",
+      "title": "Why smiling doesn’t always make you trustworthy – the hidden truth",
+      "video_id": "H3kmpFaPH78",
+      "url": "https://www.youtube.com/shorts/H3kmpFaPH78",
+      "publish_at": "2026-12-01T00:00:00Z",
+      "comment_text": "Have you ever caught yourself trusting someone just because they smiled?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "sky-diagonal"
+    },
+    {
+      "plan_id": "psychology-20261201T1300Z",
+      "channel": "psychology",
+      "topic": "Spot the anchoring bias when negotiating prices – three tell‑tale signs",
+      "title": "Anchoring bias in price negotiations – spot the signs",
+      "video_id": "fzRlEC_Z4yo",
+      "url": "https://www.youtube.com/shorts/fzRlEC_Z4yo",
+      "publish_at": "2026-12-01T13:00:00Z",
+      "comment_text": "Which of these anchoring signs have you noticed most in everyday deals?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "yellow-grid"
     }
   ]
 }
