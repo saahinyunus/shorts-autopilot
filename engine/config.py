@@ -96,7 +96,7 @@ class Settings(BaseSettings):
 
     # --- Autopilot (daily.py) ---
     plan_lead_hours: float = 3.0  # a slot must be at least this far ahead so there is time to render
-    plan_window_hours: float = 28.0  # a little over 24 h: late cron runs leave no gap, duplicates are filtered
+    plan_window_hours: float = 52.0  # ~2 days ahead: even a whole day of skipped GitHub runs leaves no slot empty
 
     # --- Video ---
     fps: int = 60  # 30 or 60 (motion graphics are designed for 60)

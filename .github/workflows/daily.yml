@@ -1,16 +1,22 @@
 name: Daily Shorts autopilot
 
-# Every day: plan the next ~28 hours of slots for every channel, produce one video per slot in parallel,
+# Several times a day: plan the slots of the next ~2 days for every channel, produce one video per free slot,
 # upload each as a scheduled (private -> public at the slot time) YouTube video and record it in
 # state/history.json. Manual runs default to a DRY RUN (nothing is uploaded).
 
 on:
   schedule:
-    - cron: "23 3 * * *" # 03:23 UTC; an off-peak minute (GitHub delays jobs queued on the hour)
-    # Second chance: if the morning run was skipped or failed, this one plans every slot still at least 3 hours away.
-    # It starts early enough (07:23 UTC) to still rescue the 13:00 UTC slot, the earliest one of the day.
-    # When the morning run worked it only prepares the next day's first slot early (nothing is ever produced twice).
+    # GitHub delays scheduled runs (by 9-13 hours in late November 2026) and sometimes drops them entirely.
+    # Four chances a day at off-peak minutes, and every run fills ~2 days ahead (PLAN_WINDOW_HOURS), so even a
+    # whole day without any run leaves no slot empty. Runs with nothing to do finish in about a minute.
+    - cron: "23 3 * * *"
     - cron: "23 7 * * *"
+    - cron: "41 12 * * *"
+    - cron: "41 19 * * *"
+  # A real (not dry) run on demand without the GitHub website: change .github/run-now and push it.
+  push:
+    branches: [main]
+    paths: [".github/run-now"]
   workflow_dispatch:
     inputs:
       dry_run:

@@ -299,10 +299,13 @@ HARD RULES
     It must be about THIS video's idea, easy to answer in one line, and invite a personal answer or a choice
     ("Which one gets you the most: ...?"). No links, no hashtags, no emoji spam (at most one), no begging for
     likes or subscribers, and obey the channel's rules (never any financial advice).
-13. `sources`: 1-2 short notes (<= 80 characters each) naming the REAL study, event, document or person (with the
-    year) that the video's facts come from, e.g. "Zeigarnik, 1927 (Berlin study on interrupted tasks)". They are
-    published in the description. If you cannot name a real, checkable source, make the claims more general
-    instead of inventing one. NEVER invent a study, a person, a quote or a number."""
+13. `sources`: 1-2 short notes (<= 80 characters each) naming the REAL study, event, document or institution
+    the video's facts come from, e.g. "Zeigarnik, 1927 (Berlin study on interrupted tasks)" or "U.S. Bureau of
+    Labor Statistics, CPI history". They are published in the description, so ONLY name a source famous enough to
+    have its own encyclopedia article (a landmark study, a historic event, an official statistics agency).
+    Never write a paper title, never guess an author or a year, never cite an obscure study. If you are not
+    certain, name the institution or leave `sources` empty and keep the claims general. NEVER invent a study, a
+    person, a quote or a number."""
 
 
 SUBMIT_SCRIPT_TOOL = {
@@ -969,6 +972,10 @@ you cannot confirm exists), or that overclaim ("always", "proves", "guaranteed")
 supports.
 Give every issue a `kind`: false_claim (it is wrong), invented_specific (a precise number, percentage, date,
 quote, study or person that probably does not exist), or overclaim (only the wording is exaggerated).
+Check the named sources too: a study, author, year, paper title or experiment that probably does not exist,
+or that does not show what the script says, is an issue of kind invented_specific (quote the source as the
+claim). A topic built on a false premise (a crisis that did not happen, an effect the research contradicts) is
+a false_claim.
 Do NOT flag: a claim merely because no source or study is named (the absence of a citation is not an error),
 well-known effects described in general terms (anchoring, loss aversion, peak-end rule, the Zeigarnik effect
 and similar), plausible everyday examples, opinions, rhetorical questions, simplifications that are

@@ -14,11 +14,13 @@ from dataclasses import dataclass
 FORMATS: dict[str, dict[str, str]] = {
     "myth_vs_reality": {
         "name": "Efsane vs gerçek",
-        "description": "Debunk one widespread belief: state the myth, then what the evidence actually shows.",
+        "description": "Debunk one belief that is genuinely widespread AND clearly contradicted by the scientific consensus.",
         "guidance": (
             "MYTH vs REALITY. Open with the belief most people hold. Show it as a CALLOUT (tag MYTH, tone BAD), "
             "then reveal the truth as a CALLOUT (tag FACT, tone GOOD) or a COMPARISON. Explain WHY the myth "
-            "feels true, and give one concrete piece of evidence for the real answer."
+            "feels true, and give one concrete piece of evidence for the real answer. The 'myth' must be something "
+            "most people really believe and the 'reality' must be the mainstream expert view: never invent a "
+            "contrarian twist, never 'debunk' something the evidence supports. If unsure, choose another format."
         ),
     },
     "true_story": {
@@ -89,14 +91,14 @@ def _least_recent_first(options: tuple[str, ...], recent: list[str]) -> list[str
 
 
 def choose_formats(requested: list[str], recent: list[str]) -> list[str]:
-    """One format per video. Requested ones (the planner's pick for the topic) are kept unless they would repeat
-    the previous video's format or one already used in this batch; then the least recently used one is taken.
-    `recent` lists the channel's earlier formats, oldest first."""
+    """One format per video. Requested ones (the planner's pick for the topic) are kept unless the format was
+    used in the channel's last 3 videos (LLMs love myth_vs_reality: it took a quarter of all videos); then the
+    least recently used one is taken. `recent` lists the channel's earlier formats, oldest first."""
     result: list[str] = []
     history = list(recent)
     for want in requested:
         previous = history[-1] if history else ""
-        ok = want in FORMATS and want != previous and want not in result[-1:]
+        ok = want in FORMATS and want not in history[-3:]
         pick = want if ok else next(f for f in _least_recent_first(FORMAT_IDS, history) if f != previous)
         result.append(pick)
         history.append(pick)

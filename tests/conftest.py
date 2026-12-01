@@ -24,6 +24,9 @@ def _never_talk_to_real_services(monkeypatch):
     A test that needs a (fake) value sets it itself afterwards."""
     for name in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "CLOUDFLARE_API_TOKEN", "CLOUDFLARE_ACCOUNT_ID"):
         monkeypatch.setenv(name, "")
+    # The planning tests were written for a one-day window (production plans ~2 days ahead, see
+    # test_production_plans_two_days_ahead); pin it so they keep testing the same slots.
+    monkeypatch.setenv("PLAN_WINDOW_HOURS", "28")
     from engine.config import get_settings
 
     get_settings.cache_clear()

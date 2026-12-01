@@ -1,7 +1,7 @@
 # Tatil rehberi (sistem siz yokken)
 
 ## Kendi kendine yaptıkları
-- Her gün iki kez (03:23 ve 07:23 UTC) videoları planlar, üretir, YouTube'a zamanlı yükler. Günde kanal başı 2 video: 08:00 ve 19:00 New York saati.
+- Günde dört kez (06:23, 10:23, 15:41 ve 22:41 TSİ) önümüzdeki ~2 günün slotlarını planlar, üretir, YouTube'a zamanlı yükler. Günde kanal başı 2 video: 08:00 ve 19:00 New York saati. GitHub bir günü tamamen atlasa bile slotlar dolu kalır.
 - Bir şey ters giderse kendini toparlar: üretimi 3 kez dener, yapay zekâ sağlayıcısını değiştirir, hazır yedek senaryoya düşer, ikinci günlük çalıştırma kaçan slotu kurtarmaya çalışır.
 - Yayına giren her videonun altına ilk yorumu yazar, her gece 00:00'da (TSİ) Telegram'a günlük özet gönderir.
 - GitHub çalışmasa bile **Cloudflare üzerindeki bekçi** her 10 dakikada kontrol eder ve sorun varsa Telegram'dan 🚨 uyarı yollar.

@@ -56,5 +56,7 @@ def test_the_daily_workflow_never_disables_itself_and_alerts_on_failure():
     wf = yaml.safe_load((ROOT / ".github" / "workflows" / "daily.yml").read_text(encoding="utf-8"))
     jobs = wf["jobs"]
     assert "alert" in jobs and "notify" in jobs and "record" in jobs
-    assert len(wf[True if True in wf else "on"]["schedule"]) == 2  # a second chance every day
+    triggers = wf[True if True in wf else "on"]
+    assert len(triggers["schedule"]) >= 4  # GitHub delays and drops scheduled runs: several chances a day
+    assert triggers["push"]["paths"] == [".github/run-now"]  # a real run on demand by pushing this file
     assert wf["concurrency"]["cancel-in-progress"] is False

@@ -437,7 +437,8 @@ def load_workflow(name):
 
 def test_daily_workflow_shape_and_safety():
     wf = load_workflow("daily.yml")
-    assert set(wf["on"]) == {"schedule", "workflow_dispatch"}  # never triggered by pull requests
+    assert set(wf["on"]) == {"schedule", "workflow_dispatch", "push"}  # never triggered by pull requests
+    assert wf["on"]["push"] == {"branches": ["main"], "paths": [".github/run-now"]}  # only the explicit run-now file
     assert wf["permissions"] == {"contents": "read"}
     assert wf["on"]["workflow_dispatch"]["inputs"]["dry_run"]["default"] is True  # manual runs are dry by default
     assert re.fullmatch(r"\d+ \d+ \* \* \*", wf["on"]["schedule"][0]["cron"]) and not wf["on"]["schedule"][0]["cron"].startswith("0 ")
@@ -551,7 +552,7 @@ def test_pipeline_main_annotates_failures(monkeypatch, capsys):
 def test_daily_workflow_has_a_second_chance_run_and_pinned_runners():
     wf = load_workflow("daily.yml")
     crons = [c["cron"] for c in wf["on"]["schedule"]]
-    assert len(crons) == 2 and crons[0] != crons[1] and all(not c.startswith("0 ") for c in crons)
+    assert len(crons) >= 4 and len(set(crons)) == len(crons) and all(not c.startswith("0 ") for c in crons)
     for name in ("daily.yml", "ci.yml", "telegram.yml", "check-keys.yml"):
         for job in load_workflow(name)["jobs"].values():
             assert job["runs-on"] == "ubuntu-24.04"  # 'latest' is moving to a new Ubuntu: do not let it break rendering
