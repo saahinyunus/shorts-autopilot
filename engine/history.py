@@ -24,6 +24,7 @@ class HistoryEntry(BaseModel):
     comment_id: str = ""  # set once it is posted; empty + comment_text = still pending
     format: str = ""  # narrative format of the video (engine/variety.py)
     theme: str = ""  # visual theme of the video
+    hook: str = ""  # the spoken first sentence (scene 1), compared with how well the opening held viewers
 
 
 class History(BaseModel):

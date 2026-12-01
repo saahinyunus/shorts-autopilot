@@ -29,6 +29,7 @@ class VideoStat:
     age_days: float
     watched_pct: float | None = None  # average share of the video watched (YouTube Analytics), None if unknown
     watched_sec: float | None = None  # average view duration in seconds
+    video_id: str = ""
 
 
 def watch_data(analytics, start_date: str, end_date: str) -> dict[str, tuple[float, float]]:
@@ -89,7 +90,10 @@ def collect(
         s = item.get("statistics", {})
         pct, sec = watched.get(e.video_id, (None, None))
         stats.append(
-            VideoStat(e.title or e.topic, e.format, int(s.get("viewCount", 0)), int(s.get("likeCount", 0)), age, pct, sec)
+            VideoStat(
+                e.title or e.topic, e.format, int(s.get("viewCount", 0)), int(s.get("likeCount", 0)), age, pct, sec,
+                e.video_id,
+            )
         )
     return stats
 
@@ -162,6 +166,83 @@ def feedback_block(stats: list[VideoStat], allowed_formats: list[str] | None = N
         advice += " The share watched matters most on Shorts: favour the kinds of topics people watched to the end."
     lines.append(advice)
     return "\n".join(lines)
+
+
+# ----------------------------------------------------------------------- openings (for the script writer)
+OPENING_SHARE = 0.10  # "the opening" = the first 10% of the video (~3-4 s of a Short)
+MIN_OPENINGS = 6  # openings with a score needed before the script writer gets examples
+MAX_OPENING_QUERIES = 30  # one Analytics query per video: the newest ones are enough
+SHOW_OPENINGS = 4
+
+
+def opening_score(analytics, video_id: str, start_date: str, end_date: str) -> float | None:
+    """How well the first seconds held viewers compared with YouTube videos of the same length, 0-100
+    (50 = typical), from the audience-retention curve; None when YouTube has no curve for the video."""
+    report = analytics.reports().query(
+        ids="channel==MINE",
+        startDate=start_date,
+        endDate=end_date,
+        dimensions="elapsedVideoTimeRatio",
+        metrics="relativeRetentionPerformance",
+        filters=f"video=={video_id}",
+    ).execute()
+    early = [float(row[1]) for row in report.get("rows") or [] if float(row[0]) <= OPENING_SHARE]
+    return round(100 * sum(early) / len(early)) if early else None
+
+
+def openings_block(scored: list[tuple[int, str, str]]) -> str:
+    """[(score, first sentence, title)] -> text for the script writer, or "" with too few examples."""
+    if len(scored) < MIN_OPENINGS:
+        return ""
+    ranked = sorted(scored, key=lambda x: -x[0])
+    best = ranked[:SHOW_OPENINGS]
+    worst = [x for x in ranked[-SHOW_OPENINGS:] if x not in best]
+    return "\n".join(
+        [
+            "OPENINGS ON THIS CHANNEL (the spoken first sentence, and how well the first seconds held viewers "
+            "compared with YouTube videos of the same length; 50 = typical, higher = fewer viewers swiped away):",
+            "Held viewers best:",
+            *[f'- {s}: "{hook}"' for s, hook, _ in best],
+            "Lost viewers fastest:",
+            *[f'- {s}: "{hook}"' for s, hook, _ in worst],
+            "Write this video's first sentence in the spirit of the openings that held best and unlike the ones "
+            "that lost viewers. Never copy one: it must fit THIS topic and be true.",
+        ]
+    )
+
+
+def hook_feedback(settings, channel_id: str, history, youtube=None, analytics=None, now: datetime | None = None) -> str:
+    """Opening examples for the script writer; "" without the Analytics login, with too few examples or on any
+    failure (it never costs a video)."""
+    try:
+        now = now or datetime.now(timezone.utc)
+        if youtube is None or analytics is None:
+            from googleapiclient.discovery import build
+
+            from engine.uploader import get_credentials
+
+            credentials = get_credentials(settings, channel_id)
+            if not any(sc.endswith("yt-analytics.readonly") for sc in (credentials.scopes or [])):
+                return ""
+            youtube = youtube or build("youtube", "v3", credentials=credentials, cache_discovery=False)
+            analytics = analytics or build("youtubeAnalytics", "v2", credentials=credentials, cache_discovery=False)
+        entries = [e for e in history.entries if e.channel == channel_id and e.hook]
+        stats = collect(youtube, entries, now=now)
+        by_id = {e.video_id: e for e in entries}
+        candidates = [s for s in stats if s.views >= MIN_VIEWS_FOR_WATCH][-MAX_OPENING_QUERIES:]
+        scored = []
+        for s in candidates:
+            e = by_id[s.video_id]
+            score = opening_score(analytics, e.video_id, e.publish_at[:10], now.strftime("%Y-%m-%d"))
+            if score is not None:
+                scored.append((score, e.hook, s.title))
+        block = openings_block(scored)
+        if block:
+            print(f"[script] {channel_id}: opening examples given to the script writer:\n{block}")
+        return block
+    except Exception as exc:  # noqa: BLE001
+        print(f"[script] {channel_id}: no opening data ({type(exc).__name__}: {str(exc)[:120]})")
+        return ""
 
 
 def channel_feedback(settings, channel_id: str, history, youtube=None, analytics=None) -> str:

@@ -27,6 +27,8 @@ from engine.audio_engine import Timeline, align_timeline, align_words, get_tts_p
 from engine.config import get_settings
 from engine.generator import FactCheckUnresolved, ScriptSpec, generate_script, slugify, validate_quality
 from engine.renderer import build_props, render_video, write_props
+from engine.history import load_history
+from engine.performance import hook_feedback
 from engine.variety import format_brief, theme_named
 from engine.uploader import UploadResult, comment_text_for, upload_video
 
@@ -164,7 +166,10 @@ def run(
             script = _load_script_file(script_path)
         else:
             try:
-                parts = (channel_cfg.brief() if channel_cfg else "", format_brief(narrative or ""))
+                openings = ""
+                if channel_cfg and channel_cfg.performance_feedback:
+                    openings = hook_feedback(settings, channel_cfg.id, load_history(settings.state_dir / "history.json"))
+                parts = (channel_cfg.brief() if channel_cfg else "", format_brief(narrative or ""), openings)
                 brief = "\n\n".join(part for part in parts if part)
                 script = generate_script(topic, settings, brief=brief, review=settings.fact_check)
             except RuntimeError as exc:
@@ -254,6 +259,7 @@ def run(
             "reserve_reason": reserve_reason,
             "format": narrative or "",
             "theme": theme.name if theme else "",
+            "hook": script.scenes[0].text if script.scenes else "",
             "sources": script.sources,
             "review_notes": script.review_notes,
             "comment_text": uploaded.comment_text if uploaded else comment_text_for(script),

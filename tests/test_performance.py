@@ -164,3 +164,65 @@ def test_watch_lists_ignore_videos_with_too_few_views():
     stats.append(VideoStat("Tiny", "true_story", views=3, likes=0, age_days=5, watched_pct=125.0, watched_sec=40))
     furthest = feedback_block(stats).split("Watched furthest")[1].split("Swiped away soonest:")[0]
     assert "Tiny" not in furthest
+
+
+# ------------------------------------------------------------------ openings for the script writer
+class FakeRetention:
+    """Analytics fake answering the per-video retention-curve query."""
+
+    def __init__(self, curves):
+        self.curves, self.queries = curves, []  # {video id: [(elapsed ratio, relative performance)]}
+
+    def reports(self):
+        def query(**kw):
+            self.queries.append(kw)
+            vid = kw["filters"].split("==")[1]
+            rows = [[r, p] for r, p in self.curves.get(vid, [])]
+            return types.SimpleNamespace(execute=lambda: {"rows": rows})
+
+        return types.SimpleNamespace(query=query)
+
+
+def test_the_opening_score_averages_the_first_tenth_of_the_curve():
+    from engine.performance import opening_score
+
+    analytics = FakeRetention({"v1": [(0.01, 0.5), (0.05, 0.3), (0.10, 0.1), (0.5, 0.9)]})
+    assert opening_score(analytics, "v1", "2026-11-01", "2026-12-01") == 30
+    assert opening_score(analytics, "nothing", "2026-11-01", "2026-12-01") is None
+    assert analytics.queries[0]["metrics"] == "relativeRetentionPerformance"
+
+
+def hooked(n, day):
+    e = entry(n, day)
+    e.hook = f"Opening line number {n}?"
+    return e
+
+
+def test_the_script_writer_gets_the_openings_that_held_and_lost_viewers():
+    from engine.performance import hook_feedback
+
+    entries = [hooked(n, 1 + n) for n in range(8)] + [entry(99, 2)]  # the last one has no recorded hook
+    yt = FakeYouTube({**{f"v{n}": (40, 0, "public") for n in range(8)}, "v99": (500, 0, "public")})
+    analytics = FakeRetention({f"v{n}": [(0.05, n / 10)] for n in range(8)})
+    block = hook_feedback(Settings(_env_file=None), "money", History(entries=entries), youtube=yt, analytics=analytics, now=NOW)
+    held, lost = block.split("Held viewers best:")[1].split("Lost viewers fastest:")
+    assert '70: "Opening line number 7?"' in held and '0: "Opening line number 0?"' in lost
+    assert "Never copy one" in block
+    assert len(analytics.queries) == 8  # nothing asked for the video without a hook
+
+
+def test_no_openings_block_with_too_few_examples_or_too_few_views():
+    from engine.performance import hook_feedback
+
+    entries = [hooked(n, 1 + n) for n in range(8)]
+    few_views = FakeYouTube({f"v{n}": (5, 0, "public") for n in range(8)})
+    analytics = FakeRetention({f"v{n}": [(0.05, 0.5)] for n in range(8)})
+    assert hook_feedback(Settings(_env_file=None), "money", History(entries=entries), youtube=few_views, analytics=analytics, now=NOW) == ""
+    some = FakeYouTube({f"v{n}": (40, 0, "public") for n in range(3)})
+    assert hook_feedback(Settings(_env_file=None), "money", History(entries=entries), youtube=some, analytics=analytics, now=NOW) == ""
+
+
+def test_the_first_sentence_is_recorded_in_the_history():
+    assert "hook" in HistoryEntry.model_fields
+    source = (Path(__file__).resolve().parent.parent / "engine" / "pipeline.py").read_text(encoding="utf-8")
+    assert '"hook": script.scenes[0].text' in source and "hook_feedback(" in source
