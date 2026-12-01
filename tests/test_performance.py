@@ -105,6 +105,7 @@ def test_the_planner_gets_the_block_only_for_channels_that_ask_for_it(tmp_path, 
     assert "AUDIENCE DATA: test block" in seen[0] and "AUDIENCE DATA" not in seen[1]
 
 
-def test_the_real_money_channel_uses_audience_data():
-    real = json.loads((Path(__file__).resolve().parent.parent / "channels" / "money.json").read_text(encoding="utf-8"))
-    assert real["performance_feedback"] is True
+def test_both_real_channels_use_audience_data():
+    for channel in ("money", "psychology"):
+        real = json.loads((Path(__file__).resolve().parent.parent / "channels" / f"{channel}.json").read_text(encoding="utf-8"))
+        assert real["performance_feedback"] is True, channel

@@ -46,5 +46,6 @@
   "edge_tts_voice": "en-US-ChristopherNeural",
   "kokoro_voice": "am_michael",
   "kokoro_speed": 1.0,
-  "accent_color": "#FFE600"
+  "accent_color": "#FFE600",
+  "performance_feedback": true
 }
