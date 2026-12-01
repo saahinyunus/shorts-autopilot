@@ -113,8 +113,8 @@ class PlannedTopic:
     subject: str = ""  # the core concept, checked against every earlier topic and title
 
 
-def _format_block(recent_formats: list[str]) -> str:
-    lines = [f"- {fid}: {f['description']}" for fid, f in FORMATS.items()]
+def _format_block(recent_formats: list[str], allowed: list[str] | None = None) -> str:
+    lines = [f"- {fid}: {f['description']}" for fid, f in FORMATS.items() if not allowed or fid in allowed]
     used = ", ".join(recent_formats[-6:]) or "(none yet)"
     return (
         "\n\nGive every topic the narrative `format` that suits it best. Available formats:\n"
@@ -149,7 +149,7 @@ def plan_topics_detailed(
             "Already published (do NOT repeat or rephrase any of these):\n"
             + ("\n".join(f"- {t}" for t in previous[-300:]) or "- (nothing yet)")
             + f"\n\nSuggest {count + 4} NEW topics, each about a subject none of the above covered."
-            + f"{_format_block(recent_formats or [])}{feedback}"
+            + f"{_format_block(recent_formats or [], channel.formats)}{feedback}"
         )
         try:
             raw = provider.complete_json(PLANNER_SYSTEM, user, TOPICS_SCHEMA)
@@ -172,7 +172,8 @@ def plan_topics_detailed(
             elif any(covers_subject(terms, other) for other in taken):
                 rejected.append(f"{topic} (its subject '{subject}' was already covered)")
             else:
-                chosen.append(PlannedTopic(topic, fmt if fmt in FORMATS else "", subject))
+                ok_format = fmt in FORMATS and (not channel.formats or fmt in channel.formats)
+                chosen.append(PlannedTopic(topic, fmt if ok_format else "", subject))
         if len(chosen) >= count:
             return chosen[:count]
         feedback = (

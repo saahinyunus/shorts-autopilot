@@ -24,6 +24,8 @@ class ChannelConfig(BaseModel):
     # automation). They are treated like history: new topics may not repeat them.
     already_covered: list[str] = Field(default_factory=list)
     rules: list[str] = Field(default_factory=list)
+    # narrative formats this channel may use (engine/variety.py FORMAT_IDS); empty = all of them
+    formats: list[str] = Field(default_factory=list)
     avoid: list[str] = Field(default_factory=list)
     hashtags: list[str] = Field(default_factory=lambda: ["#Shorts"])
     tags: list[str] = Field(default_factory=list)

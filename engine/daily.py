@@ -140,7 +140,7 @@ def build_plan(
                 if not item["reserve"] and pool:
                     item["reserve"] = relpath(pool.pop(0)[0])
             # variety: a narrative format and a visual theme per video, rotating and never the same twice in a row
-            formats = choose_formats(wanted_formats_for_items, recent_formats)
+            formats = choose_formats(wanted_formats_for_items, recent_formats, channel.formats)
             themes = choose_themes(cid, len(channel_items), [e.theme for e in recent if e.theme])
             for item, fmt, theme in zip(channel_items, formats, themes):
                 item["format"], item["theme"] = fmt, theme

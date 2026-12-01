@@ -98,3 +98,15 @@ def test_production_plans_two_days_ahead(monkeypatch):
     slots = upcoming_slots(channel, now, settings.plan_lead_hours, settings.plan_window_hours)
     # a run that is the last one for a whole day still leaves the next day's slots filled
     assert len({s.date() for s in slots}) >= 2 and len(slots) >= 2 * len(channel.slots) - 1
+
+
+def test_a_channel_can_be_limited_to_some_formats():
+    allowed = ["true_story", "before_after"]
+    picks = choose_formats(["study_or_experiment", "", "myth_vs_reality", ""], [], allowed)
+    assert set(picks) <= set(allowed)
+    money = load_channel("money")  # the frozen test copy may predate the field: the real file is checked below
+    import json
+
+    real = json.loads((Path(__file__).resolve().parent.parent / "channels" / "money.json").read_text(encoding="utf-8"))
+    assert "study_or_experiment" not in real["formats"]  # money: invented studies came from this format
+    assert money.id == "money"

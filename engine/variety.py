@@ -90,16 +90,18 @@ def _least_recent_first(options: tuple[str, ...], recent: list[str]) -> list[str
     return sorted(options, key=lambda o: (last_used(o), options.index(o)))
 
 
-def choose_formats(requested: list[str], recent: list[str]) -> list[str]:
+def choose_formats(requested: list[str], recent: list[str], allowed: list[str] | None = None) -> list[str]:
     """One format per video. Requested ones (the planner's pick for the topic) are kept unless the format was
     used in the channel's last 3 videos (LLMs love myth_vs_reality: it took a quarter of all videos); then the
-    least recently used one is taken. `recent` lists the channel's earlier formats, oldest first."""
+    least recently used one is taken. `recent` lists the channel's earlier formats, oldest first. `allowed` limits
+    the choice to the channel's formats (empty or None = all)."""
+    pool = [f for f in FORMAT_IDS if not allowed or f in allowed] or list(FORMAT_IDS)
     result: list[str] = []
     history = list(recent)
     for want in requested:
         previous = history[-1] if history else ""
-        ok = want in FORMATS and want not in history[-3:]
-        pick = want if ok else next(f for f in _least_recent_first(FORMAT_IDS, history) if f != previous)
+        ok = want in pool and want not in history[-3:]
+        pick = want if ok else next(f for f in _least_recent_first(pool, history) if f != previous)
         result.append(pick)
         history.append(pick)
     return result

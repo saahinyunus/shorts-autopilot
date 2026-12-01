@@ -15,7 +15,8 @@
     "Educational content only. Never recommend buying or selling any specific stock, crypto asset, fund or product.",
     "Never predict prices, returns or the economy. No get-rich-quick framing and no guaranteed outcomes.",
     "Only use numbers that are real and widely documented (historical dates, well-known figures); otherwise describe the mechanism without numbers.",
-    "Explain concepts and history; do not give personal financial, tax or legal advice."
+    "Explain concepts and history; do not give personal financial, tax or legal advice.",
+    "Never build a video on a specific academic study, experiment, paper or researcher (they are easy to get wrong): use well-documented historical events, official statistics and how money mechanisms work."
   ],
   "avoid": [
     "specific investment recommendations",
@@ -53,6 +54,14 @@
     "Bretton Woods system, the gold standard and the 1971 Nixon shock",
     "Panic of 1907 and the founding of the Federal Reserve",
     "money illusion",
-    "payday loan costs"
+    "payday loan costs",
+    "hyperbolic discounting and retirement saving"
+  ],
+  "formats": [
+    "true_story",
+    "before_after",
+    "common_mistake",
+    "spot_the_signs",
+    "myth_vs_reality"
   ]
 }
