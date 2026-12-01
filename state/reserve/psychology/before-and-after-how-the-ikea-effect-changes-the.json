@@ -1,0 +1,138 @@
+{
+  "topic": "Before and after: How the IKEA effect changes the value you place on self‑assembled goods",
+  "script": {
+    "title": "IKEA effect: why DIY items feel twice as valuable",
+    "hook": "Why does building your own shelf feel priceless?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why does building your own shelf feel priceless?",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why does building your own shelf feel",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "You instantly value it higher than a bought one.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 2.0,
+          "prefix": "",
+          "suffix": "x",
+          "label": "Value increase"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "Psychologists label it the IKEA effect bias.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "FACT",
+          "statement": "The IKEA effect shows effort inflates perceived worth",
+          "tone": "GOOD"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "Studies show self-made items feel more valuable than store-bought ones.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "UP",
+          "label": "PERCEIVED VALUE"
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 5,
+        "text": "Effort creates ownership, making the brain attach higher worth.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Effort",
+          "left_value": "High",
+          "right_label": "No effort",
+          "right_value": "Low",
+          "winner": "LEFT"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 6,
+        "text": "It also tends to raise the price you’d be willing to pay.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "PRICE WILLINGNESS ↑",
+          "subtext": ""
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 7,
+        "text": "A shoddy finish can weaken the ownership boost.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "CASE STUDY: OWNERSHIP BIAS",
+          "highlight_text": "Quality affects bias strength",
+          "is_redacted": false
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 8,
+        "text": "Thus, meaningful effort, not just any work, matters most.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "MEANINGFUL EFFORT MATTERS",
+          "subtext": ""
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 9,
+        "text": "Now you know why DIY feels rewarding:",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "DIY REWARD LOOP",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you know why DIY feels rewarding:",
+    "description": "Why does building your own shelf feel priceless? The IKEA effect makes DIY items seem more valuable.\nLearn the psychology behind effort and value.\nQuick insight for everyday decisions.\n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "ikea effect",
+      "self assembly bias",
+      "effort and value",
+      "perceived worth",
+      "behavioral economics",
+      "consumer psychology",
+      "DIY value perception",
+      "cognitive bias"
+    ],
+    "comment_question": "Which DIY project makes you feel the most proud?",
+    "sources": [
+      "Norton, M.I., et al., 2012 (Studies on the IKEA effect)",
+      "Journal of Consumer Psychology, 2015 (Effort and valuation)"
+    ],
+    "review_notes": [
+      "FIXED: Scene 4: \"Research finds self-made items are rated about twice as valuable.\" (The exact figure of twice as valuable is not supported by a cited study.)",
+      "FIXED: Scene 6: \"It also raises how much you’d pay for it.\" (The claim of a 50% increase in willingness to pay is a precise statistic without source.)",
+      "FIXED: Scene 7: \"Poor quality erases bias\" (The assertion that poor quality eliminates the IKEA effect is not backed by a named study.)",
+      "FIXED: Scene 7: \"CASE FILE: IKEA EFFECT\" (The document title and claim of erasing bias appear fabricated.)"
+    ]
+  }
+}

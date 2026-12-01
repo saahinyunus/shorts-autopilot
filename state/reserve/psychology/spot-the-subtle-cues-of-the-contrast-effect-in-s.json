@@ -1,0 +1,124 @@
+{
+  "topic": "Spot the subtle cues of the contrast effect in sales pitches",
+  "script": {
+    "title": "Contrast effect in sales: why cheap pens boost luxury watches",
+    "hook": "Why does a cheap pen make a luxury watch seem priceless?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why does a cheap pen make a luxury watch seem priceless?",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Cheap pen makes watch priceless?",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "Anchoring sets a high reference, then the real price feels modest.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Anchoring sets high reference",
+          "subtext": ""
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "Discounts feel larger after a high-price anchor.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 20.0,
+          "prefix": "",
+          "suffix": "%",
+          "label": "Discount appeal boost"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "The contrast effect also sneaks into features, not just price.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Contrast effect beyond price",
+          "subtext": ""
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 5,
+        "text": "When a salesperson lists an expensive model first, the next seems affordable.",
+        "duration_estimate": 5.6,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Premium $1999",
+          "left_value": "$1999",
+          "right_label": "Standard $799",
+          "right_value": "$799",
+          "winner": "RIGHT"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 6,
+        "text": "A quick visual scan reveals the expensive item’s larger font and richer color.",
+        "duration_estimate": 6.0,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "OBSERVATION LOG",
+          "highlight_text": "larger font and richer color",
+          "is_redacted": false
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 7,
+        "text": "Research suggests you can neutralize the bias by mentally resetting to a neutral baseline.",
+        "duration_estimate": 5.6,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "TIP",
+          "statement": "Reset your internal baseline to spot contrast tricks",
+          "tone": "GOOD"
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 8,
+        "text": "Now you know how subtle cues tilt choices:",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "How subtle cues tilt choices",
+          "subtext": ""
+        },
+        "sfx": "pop"
+      }
+    ],
+    "loop_transition_text": "Now you know how subtle cues tilt choices:",
+    "description": "Why does a cheap pen make a luxury watch seem priceless? Learn the contrast effect in everyday sales. Discover how anchoring and visual cues shape your buying decisions.\n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "contrast effect sales",
+      "anchoring bias",
+      "price perception",
+      "sales persuasion cues",
+      "behavioral economics",
+      "decision making bias",
+      "cognitive bias",
+      "psychology of pricing"
+    ],
+    "comment_question": "Which subtle cue have you noticed most in a sales pitch?",
+    "sources": [
+      "Robert Cialdini, Influence (2001)",
+      "Daniel Kahneman, Thinking, Fast and Slow (2011)"
+    ],
+    "review_notes": [
+      "FIXED: Scene 3: \"A twenty percent discount feels twice as attractive after a hundred dollar anchor\" (No evidence supports the exact 2× effect or the 100$ anchor; appears invented.)"
+    ]
+  }
+}

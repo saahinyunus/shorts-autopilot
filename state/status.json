@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T20:46:33Z",
-  "run_url": "https://github.com/saahinyunus/shorts-autopilot/actions/runs/46739142254",
-  "plan_count": 2,
+  "updated_at": "2026-12-01T20:59:27Z",
+  "run_url": "https://github.com/saahinyunus/shorts-autopilot/actions/runs/46742292378",
+  "plan_count": 1,
   "plan_result": "success",
   "produce_result": "success",
   "reserve": {
     "money": 8,
-    "psychology": 6
+    "psychology": 8
   },
   "llms": [
     "Gemini",
