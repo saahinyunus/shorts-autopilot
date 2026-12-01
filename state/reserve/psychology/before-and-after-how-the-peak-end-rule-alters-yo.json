@@ -1,0 +1,143 @@
+{
+  "topic": "Before and After: How the Peak‑End Rule Alters Your Memory of Events",
+  "script": {
+    "title": "Peak-End Rule: Why Endings Shape Your Memories",
+    "hook": "Why does the ending ruin your best memory?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why does the ending ruin your best memory?",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why does the ending ruin your best",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "Your brain stitches moments into one story",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "SEARCH",
+          "query_text": "why do endings affect memory",
+          "result_headline": "Peak-End Rule explains memory bias"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "Peak-end rule means we recall the peak and the finish",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Peak-End rule",
+          "subtext": ""
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "A dazzling finale can turn a dull event into a highlight",
+        "duration_estimate": 5.2,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "TIP",
+          "statement": "A dazzling finale can turn a dull event into a highlight",
+          "tone": "GOOD"
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 5,
+        "text": "Research finds a strong climax raises overall impressions noticeably",
+        "duration_estimate": 5.2,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Climax boosts impressions",
+          "subtext": ""
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 6,
+        "text": "But the middle minutes barely affect the final judgment",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Middle minutes matter little",
+          "subtext": ""
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 7,
+        "text": "When the ending spikes, satisfaction climbs sharply afterward",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "UP",
+          "label": "Perceived satisfaction over time"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 8,
+        "text": "Add a short surprise at the end",
+        "duration_estimate": 2.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Add a surprise",
+          "subtext": ""
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 9,
+        "text": "Plain wrap gets average scores; surprise lifts them",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Standard ending",
+          "left_value": "average rating",
+          "right_label": "Surprise ending",
+          "right_value": "higher rating",
+          "winner": "RIGHT"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 10,
+        "text": "Now you know the real reason:",
+        "duration_estimate": 2.4,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Now you know the real reason:",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you know the real reason:",
+    "description": "Why the ending can twist your memory of an event – the Peak-End Rule explained.\nLearn how a single climax changes perception.\nUse this bias to remember moments better.\n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "peak end rule",
+      "memory bias",
+      "psychology short",
+      "cognitive bias",
+      "how memory works",
+      "decision making bias",
+      "behavioral economics",
+      "kahneman"
+    ],
+    "comment_question": "Which ending left you with the strongest memory?",
+    "sources": [
+      "Harvard Business Review, Peak-End Rule summary",
+      "Daniel Kahneman, Thinking, Fast and Slow"
+    ],
+    "review_notes": [
+      "FIXED: Scene 5: \"Studies show a memorable climax boosts overall rating by about thirty percent\" (No cited study and the specific 30% figure is unverified)"
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "topic": "Spot the signs of hidden inflation in grocery store loyalty discounts",
+  "script": {
+    "title": "Hidden inflation in grocery loyalty discounts revealed",
+    "hook": "Why loyalty discounts might be hiding inflation?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why loyalty discounts might be hiding inflation?",
+        "duration_estimate": 2.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Hidden Inflation?",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "Supermarkets boost points while quietly raising shelf prices.",
+        "duration_estimate": 3.2,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 5.0,
+          "prefix": "$",
+          "suffix": "",
+          "label": "Coupon value"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "Overall grocery prices keep rising, eroding coupon value.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "UP",
+          "label": "GROCERY PRICE INDEX"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "Data shows average grocery price index up each year.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "LOYALTY PROGRAM REPORT",
+          "highlight_text": "Points inflate spend",
+          "is_redacted": false
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 5,
+        "text": "Loyalty programs can lead to higher overall spend for shoppers.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Sticker price",
+          "left_value": "Current",
+          "right_label": "Effective cost",
+          "right_value": "Higher",
+          "winner": "RIGHT"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 6,
+        "text": "Consumers think they save, but net outlay actually climbs.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "SEARCH",
+          "query_text": "how loyalty discounts affect inflation",
+          "result_headline": "Studies show hidden price hikes"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 7,
+        "text": "The trick works because discounts apply to a shrinking basket.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "MYTH",
+          "statement": "Loyalty points equal savings",
+          "tone": "BAD"
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 8,
+        "text": "If you track weekly receipts, hidden cost spikes appear.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "STEPS",
+          "title": "Track Your Spend",
+          "steps": [
+            "Save receipts",
+            "Calculate weekly total",
+            "Compare with discount value"
+          ]
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 9,
+        "text": "Now you know the real reason:",
+        "duration_estimate": 2.4,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Now you know the real reason:",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you know the real reason:",
+    "description": "Hidden inflation grocery loyalty discounts explained in seconds.\nLearn why points can cost more and how prices keep rising.\nWatch the quick breakdown of hidden price hikes.\n\n#Shorts #money #economics #finance",
+    "tags": [
+      "hidden inflation grocery",
+      "loyalty discount price hike",
+      "grocery price index",
+      "consumer spending tricks",
+      "inflation hidden costs",
+      "economic education short",
+      "money basics video",
+      "finance explained"
+    ],
+    "comment_question": "What hidden cost have you spotted in your loyalty program?",
+    "sources": [
+      "U.S. Bureau of Labor Statistics, CPI data",
+      "Nielsen, grocery price trends"
+    ],
+    "review_notes": [
+      "FIXED: Scene 3: \"$5 coupon now costs you about fifteen cents more.\" (The precise figure of fifteen cents more is likely fabricated and not supported by cited data.)",
+      "FIXED: Scene 5: \"Meanwhile loyalty programs inflate total spend by roughly twenty percent.\" (The claim of a 20% increase in total spend due to loyalty programs is an invented specific statistic without evidence.)"
+    ]
+  }
+}

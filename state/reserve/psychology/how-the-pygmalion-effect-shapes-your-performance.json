@@ -1,0 +1,148 @@
+{
+  "topic": "How the Pygmalion Effect Shapes Your Performance at Work",
+  "script": {
+    "title": "Pygmalion Effect at Work: How Belief Boosts Your Performance",
+    "hook": "Why does a manager's belief boost your output?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why does a manager's belief boost your output?",
+        "duration_estimate": 2.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why does a manager's belief boost your",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "When leaders expect excellence, your brain mirrors that expectation.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "SEARCH",
+          "query_text": "how manager expectations affect employee performance",
+          "result_headline": "Higher expectations improve output"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "Students improved by about twenty percent when teachers anticipated success.",
+        "duration_estimate": 5.2,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 20.0,
+          "prefix": "",
+          "suffix": "%",
+          "label": "Score increase with praise"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "Positive expectations improve focus and confidence.",
+        "duration_estimate": 2.4,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "FACT",
+          "statement": "Positive expectations improve focus and confidence",
+          "tone": "GOOD"
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 5,
+        "text": "If expectations drop, performance slips just as fast.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "DOWN",
+          "label": "Performance with low expectations"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 6,
+        "text": "Your own self-talk counts as an internal manager.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Self-talk as a manager",
+          "subtext": ""
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 7,
+        "text": "Set a personal goal and affirm confidence daily.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "STEPS",
+          "title": "",
+          "steps": [
+            "Define clear goal",
+            "Write confidence affirmation",
+            "Repeat each morning"
+          ]
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 8,
+        "text": "Self-expectancy can lift productivity modestly.",
+        "duration_estimate": 2.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Self-expectancy can lift productivity",
+          "subtext": ""
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 9,
+        "text": "But over-pressure can trigger anxiety, negating gains.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "WARNING",
+          "statement": "Too much pressure creates anxiety, undoing benefits",
+          "tone": "BAD"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 10,
+        "text": "Now you know why belief shapes work results:",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Now you know why belief shapes work",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you know why belief shapes work results:",
+    "description": "Why does a manager's belief boost your output? The Pygmalion Effect explained.\nHow expectations influence performance.\nBoost productivity with mindset tricks.\n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "pygmalion effect work",
+      "manager expectations performance",
+      "self efficacy boost",
+      "employee motivation",
+      "psychology short",
+      "behavioral science",
+      "workplace psychology",
+      "mindset tips"
+    ],
+    "comment_question": "Have you ever felt a manager's confidence lift your work performance?",
+    "sources": [
+      "Rosenthal and Jacobson, 1968 (Pygmalion in the classroom)",
+      "American Psychological Association, research on self-efficacy"
+    ],
+    "review_notes": [
+      "FIXED: Scene 4: \"Positive expectations trigger dopamine, boosting concentration\" (No evidence that manager expectations directly release dopamine in employees)",
+      "FIXED: Scene 8: \"Research links this self-expectancy boost to a ten-point rise in productivity ratings\" (No cited study supports a specific ten‑point productivity gain from self‑expectancy)"
+    ]
+  }
+}

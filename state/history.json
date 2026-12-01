@@ -1101,7 +1101,7 @@
       "url": "https://www.youtube.com/shorts/e8Cn4KiV3HY",
       "publish_at": "2026-12-01T00:00:00Z",
       "comment_text": "Do you think .99 pricing really changes your buying habits?",
-      "comment_id": "",
+      "comment_id": "UgyMQsD2GbT22fBvUCN4AaABAg",
       "format": "myth_vs_reality",
       "theme": "lime-diagonal"
     },
@@ -1114,7 +1114,7 @@
       "url": "https://www.youtube.com/shorts/ImeVlDeSkh0",
       "publish_at": "2026-12-01T13:00:00Z",
       "comment_text": "Which tiny fee do you think traps you the most?",
-      "comment_id": "",
+      "comment_id": "UgwkVLsortdzMQvPUop4AaABAg",
       "format": "study_or_experiment",
       "theme": "teal-rings"
     },
@@ -1127,7 +1127,7 @@
       "url": "https://www.youtube.com/shorts/H3kmpFaPH78",
       "publish_at": "2026-12-01T00:00:00Z",
       "comment_text": "Have you ever caught yourself trusting someone just because they smiled?",
-      "comment_id": "",
+      "comment_id": "UgxtxL4zBJF7-BNaLg14AaABAg",
       "format": "myth_vs_reality",
       "theme": "sky-diagonal"
     },
@@ -1140,7 +1140,7 @@
       "url": "https://www.youtube.com/shorts/fzRlEC_Z4yo",
       "publish_at": "2026-12-01T13:00:00Z",
       "comment_text": "Which of these anchoring signs have you noticed most in everyday deals?",
-      "comment_id": "",
+      "comment_id": "UgzIcPXoj-HjfsfqBwd4AaABAg",
       "format": "spot_the_signs",
       "theme": "yellow-grid"
     },
@@ -1169,6 +1169,110 @@
       "comment_id": "",
       "format": "true_story",
       "theme": "violet-rings"
+    },
+    {
+      "plan_id": "money-20261202T1300Z",
+      "channel": "money",
+      "topic": "How the 1968 Bretton Woods Collapse Reset Global Exchange Rates",
+      "title": "1968 Bretton Woods Collapse Reset Global Exchange Rates",
+      "video_id": "VPt8NWbH270",
+      "url": "https://www.youtube.com/shorts/VPt8NWbH270",
+      "publish_at": "2026-12-02T13:00:00Z",
+      "comment_text": "Which part of the 1968 shift surprised you the most?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "gold-dots"
+    },
+    {
+      "plan_id": "money-20261203T0000Z",
+      "channel": "money",
+      "topic": "Why the \"$1.00\" price point doesn’t guarantee higher sales volumes",
+      "title": "One-dollar price myth: why it doesn’t boost sales",
+      "video_id": "XePn_ACghko",
+      "url": "https://www.youtube.com/shorts/XePn_ACghko",
+      "publish_at": "2026-12-03T00:00:00Z",
+      "comment_text": "Do you think ending prices in .99 really changes your buying?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "emerald-waves"
+    },
+    {
+      "plan_id": "money-20261203T1300Z",
+      "channel": "money",
+      "topic": "The 1992 European Exchange Rate Mechanism Crisis and its lessons",
+      "title": "1992 ERM crisis: why fixed currency pegs fail",
+      "video_id": "xHuMy0k0EXc",
+      "url": "https://www.youtube.com/shorts/xHuMy0k0EXc",
+      "publish_at": "2026-12-03T13:00:00Z",
+      "comment_text": "Which fixed peg would you trust today?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "lime-diagonal"
+    },
+    {
+      "plan_id": "money-20261204T0000Z",
+      "channel": "money",
+      "topic": "Spot the hidden cost of “free” credit card rewards programs",
+      "title": "Free credit card rewards cost you more than you think?",
+      "video_id": "qzSd9AALZDI",
+      "url": "https://www.youtube.com/shorts/qzSd9AALZDI",
+      "publish_at": "2026-12-04T00:00:00Z",
+      "comment_text": "Which hidden fee surprised you the most?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "teal-rings"
+    },
+    {
+      "plan_id": "psychology-20261202T1300Z",
+      "channel": "psychology",
+      "topic": "Why the availability heuristic makes rare risks feel common",
+      "title": "Availability heuristic: Why rare dangers feel common",
+      "video_id": "HOURAvAaqaA",
+      "url": "https://www.youtube.com/shorts/HOURAvAaqaA",
+      "publish_at": "2026-12-02T13:00:00Z",
+      "comment_text": "Which rare risk scares you more than it should?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "amber-dots"
+    },
+    {
+      "plan_id": "psychology-20261203T0000Z",
+      "channel": "psychology",
+      "topic": "The classic study that revealed the bystander effect",
+      "title": "Bystander Effect study reveals why strangers freeze",
+      "video_id": "REEJyI_WgDI",
+      "url": "https://www.youtube.com/shorts/REEJyI_WgDI",
+      "publish_at": "2026-12-03T00:00:00Z",
+      "comment_text": "Which situation makes you most likely to stay silent: a busy street or a small gathering?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "rose-waves"
+    },
+    {
+      "plan_id": "psychology-20261203T1300Z",
+      "channel": "psychology",
+      "topic": "The hidden mistake of over‑choosing: why too many options paralyze you",
+      "title": "Too many options freeze your brain – the hidden mistake",
+      "video_id": "zPD6WT_XNoo",
+      "url": "https://www.youtube.com/shorts/zPD6WT_XNoo",
+      "publish_at": "2026-12-03T13:00:00Z",
+      "comment_text": "Which habit helps you keep your choices simple?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "sky-diagonal"
+    },
+    {
+      "plan_id": "psychology-20261204T0000Z",
+      "channel": "psychology",
+      "topic": "Before and after the endowment effect: how ownership skews value",
+      "title": "Endowment Effect: Why Ownership Skews Value",
+      "video_id": "bYJoYqPC98E",
+      "url": "https://www.youtube.com/shorts/bYJoYqPC98E",
+      "publish_at": "2026-12-04T00:00:00Z",
+      "comment_text": "Have you ever priced something you already owned higher than a similar new one?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "yellow-grid"
     }
   ]
 }

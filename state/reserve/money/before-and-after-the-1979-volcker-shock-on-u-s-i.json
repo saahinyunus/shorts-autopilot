@@ -1,0 +1,144 @@
+{
+  "topic": "Before and after: The 1979 Volcker Shock on U.S. Interest Rates",
+  "script": {
+    "title": "1979 Volcker Shock: How the Fed Crushed Rates and Saved Inflation",
+    "hook": "Why did the Fed slam interest rates in 1979?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why did the Fed slam interest rates in 1979?",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why did the Fed slam interest rates in",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "Paul Volcker ordered the Fed to push rates sharply higher.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Volcker orders rate hike",
+          "subtext": ""
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "The rate climbed to historic highs, crushing borrowing.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "UP",
+          "label": "Fed Rate 1979-1982"
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 4,
+        "text": "Mortgage costs surged, slowing the housing market.",
+        "duration_estimate": 3.2,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Housing slowdown",
+          "subtext": ""
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 5,
+        "text": "Businesses faced higher capital costs, prompting layoffs.",
+        "duration_estimate": 3.2,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Cost Crunch",
+          "subtext": ""
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 6,
+        "text": "Unemployment rose to over nine percent, the highest in decades.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 9.0,
+          "prefix": "",
+          "suffix": "%",
+          "label": "Unemployment peak"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 7,
+        "text": "Inflation finally fell below five percent by 1983, stabilizing prices.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "DOWN",
+          "label": "Inflation 1979-1983"
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 8,
+        "text": "The shock proved that aggressive policy can tame runaway inflation.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "FACT",
+          "statement": "High rates can end inflation",
+          "tone": "GOOD"
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 9,
+        "text": "Critics say the pain was unnecessary, yet the economy recovered.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "DEBATE: VOLCKER",
+          "highlight_text": "Was the shock too harsh?",
+          "is_redacted": false
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 10,
+        "text": "So the shock still echoes today:",
+        "duration_estimate": 2.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Legacy?",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "So the shock still echoes today:",
+    "description": "Why did the Fed slam interest rates in 1979?\nExplore the Volcker shock, its impact on borrowing and inflation.\nLearn the economic mechanics behind aggressive rate hikes.\n\n#Shorts #money #economics #finance",
+    "tags": [
+      "volcker shock",
+      "federal reserve interest rates",
+      "1979 interest rate hike",
+      "inflation history",
+      "us economy 1980s",
+      "monetary policy",
+      "economic history",
+      "interest rates"
+    ],
+    "comment_question": "Did the 1979 rate hike feel too harsh or just right?",
+    "sources": [
+      "Federal Reserve History, Fed Funds Rate data",
+      "U.S. Bureau of Labor Statistics, CPI"
+    ],
+    "review_notes": [
+      "FIXED: Scene 2: \"Paul Volcker demanded the Fed raise the federal funds rate dramatically.\" (The specific 20% figure for the peak rate in 1979 is incorrect; the Fed rate peaked at 20% in 1980.)",
+      "FIXED: Scene 4: \"Housing starts fell by about a third.\" (The 33% drop in housing starts is not supported by data for that period.)"
+    ]
+  }
+}
