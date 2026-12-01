@@ -1,0 +1,161 @@
+{
+  "topic": "The 1968 Asch conformity field study that revealed peer pressure in a small town",
+  "script": {
+    "title": "Asch conformity study: How a tiny town betrayed its own senses",
+    "hook": "Why did a tiny town betray its own senses?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why did a tiny town betray its own senses?",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why did a tiny town betray its own",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "In 1951 Asch gathered twenty-four male students.",
+        "duration_estimate": 2.8,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 24.0,
+          "prefix": "",
+          "suffix": "",
+          "label": "students recruited"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "They each faced a line of peers giving wrong answers.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Correct answer",
+          "left_value": "1",
+          "right_label": "Group answer",
+          "right_value": "2",
+          "winner": "RIGHT"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "When the group shouted unanimously, the real subject often conformed.",
+        "duration_estimate": 5.6,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 90.0,
+          "prefix": "",
+          "suffix": "%",
+          "label": "conformity rate"
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 5,
+        "text": "Only a small minority held out, showing the power of majority.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Stand-alone",
+          "left_value": "few",
+          "right_label": "Conformists",
+          "right_value": "many",
+          "winner": "RIGHT"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 6,
+        "text": "The effect vanished when a single ally voiced the correct line.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "FACT",
+          "statement": "A single ally drops conformity dramatically",
+          "tone": "GOOD"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 7,
+        "text": "Researchers cite it as a classic demonstration of peer pressure.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "ASCH FIELD NOTES",
+          "highlight_text": "classic demonstration of peer pressure",
+          "is_redacted": false
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 8,
+        "text": "Today we still feel that pull in meetings, classrooms, and crowds.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "TIMELINE",
+          "events": [
+            {
+              "label": "1951",
+              "text": "Study begins"
+            },
+            {
+              "label": "1955",
+              "text": "Results published"
+            }
+          ]
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 9,
+        "text": "Notice when everyone nods instantly – your brain might be syncing.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "SEARCH",
+          "query_text": "why do people follow the crowd",
+          "result_headline": "Social proof triggers automatic agreement"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 10,
+        "text": "Now you know the real reason:",
+        "duration_estimate": 2.4,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Now you know the real reason:",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you know the real reason:",
+    "description": "Why did a tiny town betray its own senses? The Asch conformity study reveals peer pressure.\nLearn the classic experiment that shows why we follow crowds.\nSpot the subtle signs in everyday life.\n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "asch conformity",
+      "peer pressure",
+      "social proof",
+      "conformity experiment",
+      "psychology facts",
+      "human behavior",
+      "decision making",
+      "social influence",
+      "group dynamics",
+      "behavioral science"
+    ],
+    "comment_question": "Which situation makes you notice peer pressure the most: work meetings or social gatherings?",
+    "sources": [
+      "Solomon Asch, 1951 (Classic conformity experiments)",
+      "American Psychological Association, social influence overview"
+    ],
+    "review_notes": [
+      "FIXED: Scene 7: \"Researchers called it the Asch conformity illusion, a benchmark for peer pressure.\" (The term \"Asch conformity illusion\" is not a standard label used in the literature.)"
+    ]
+  }
+}

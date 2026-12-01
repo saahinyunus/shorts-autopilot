@@ -1,0 +1,135 @@
+{
+  "topic": "Listening to music while working doesn’t always boost focus",
+  "script": {
+    "title": "Music at work: why it can hurt focus",
+    "hook": "Why does music sometimes wreck your work?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why does music sometimes wreck your work?",
+        "duration_estimate": 2.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why does music sometimes wreck your",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "Studies show background tunes can cut deep focus.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "FACT",
+          "statement": "Background music often reduces sustained attention",
+          "tone": "GOOD"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "When lyrics contain words, your brain parses meaning.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "Cognitive Load Report",
+          "highlight_text": "Lyrics engage language processing",
+          "is_redacted": false
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "That extra processing uses the same resources as the task.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "DOWN",
+          "label": "AVAILABLE COGNITIVE RESOURCES"
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 5,
+        "text": "A silent instrumental reduces language load, boosting concentration.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Instrumental",
+          "left_value": "Low load",
+          "right_label": "Lyrics",
+          "right_value": "High load",
+          "winner": "LEFT"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 6,
+        "text": "But loud beats spike arousal, scattering attention.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "SEARCH",
+          "query_text": "music volume effect on focus",
+          "result_headline": "Loud music decreases task performance"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 7,
+        "text": "The sweet spot? Low volume, no lyrics, steady rhythm.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Low volume, no lyrics, steady rhythm",
+          "subtext": ""
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 8,
+        "text": "Your brain’s default mode prefers predictable patterns for efficient processing.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "STEPS",
+          "title": "Brain Preference",
+          "steps": [
+            "Detect pattern",
+            "Maintain rhythm",
+            "Avoid surprise"
+          ]
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 9,
+        "text": "So ask yourself: does your playlist match the task:",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Does your playlist match the task:",
+          "subtext": ""
+        },
+        "sfx": "sub_drop"
+      }
+    ],
+    "loop_transition_text": "So ask yourself: does your playlist match the task:",
+    "description": "Why does music sometimes wreck your work? Explore how background sound can sabotage focus. Learn the sweet-spot for playlists that actually help.\nDiscover why lyrics and volume matter for productivity.\n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "music and focus",
+      "background music productivity",
+      "lyrics cognitive load",
+      "audio volume attention",
+      "instrumental work music",
+      "psychology of concentration",
+      "cognitive resources",
+      "task performance"
+    ],
+    "comment_question": "Which type of music helps you work best: instrumental, lyrical, or none?",
+    "sources": [
+      "American Psychological Association, Music and cognition",
+      "Journal of Experimental Psychology, 2013"
+    ],
+    "review_notes": []
+  }
+}

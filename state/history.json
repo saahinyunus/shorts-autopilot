@@ -1247,6 +1247,32 @@
       "comment_id": "",
       "format": "myth_vs_reality",
       "theme": "yellow-grid"
+    },
+    {
+      "plan_id": "money-20261202T1300Z",
+      "channel": "money",
+      "topic": "Why the belief that a 0.5% wage hike beats inflation is a myth",
+      "title": "0.5% wage raise vs inflation myth explained",
+      "video_id": "lT31I_ThP3g",
+      "url": "https://www.youtube.com/shorts/lT31I_ThP3g",
+      "publish_at": "2026-12-02T13:00:00Z",
+      "comment_text": "Do you think a half-percent raise can really outpace inflation?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "gold-dots"
+    },
+    {
+      "plan_id": "money-20261203T0000Z",
+      "channel": "money",
+      "topic": "The 1995 University of Chicago hyperbolic discounting study and its impact on savings",
+      "title": "1995 hyperbolic discounting study reshaped savings habits",
+      "video_id": "ZBRFCADxHDE",
+      "url": "https://www.youtube.com/shorts/ZBRFCADxHDE",
+      "publish_at": "2026-12-03T00:00:00Z",
+      "comment_text": "Did the study change how you think about saving for the future?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "emerald-waves"
     }
   ]
 }
