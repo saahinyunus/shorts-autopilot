@@ -19,10 +19,12 @@ from .config import ROOT_DIR, Settings, get_settings
 from .generator import ScriptSpec
 
 # Requested at login. "upload" publishes videos; "force-ssl" additionally lets the bot read statistics, verify
-# that uploads are scheduled and post the first comment. Tokens made before still work for uploading.
+# that uploads are scheduled and post the first comment; "yt-analytics.readonly" reads watch time and the share of
+# each video that viewers watch (topic planning feedback). Tokens made before still work for everything else.
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.force-ssl",
+    "https://www.googleapis.com/auth/yt-analytics.readonly",
 ]
 MAX_TAG_CHARS = 450  # YouTube allows 500 in total; stay safely below
 MAX_HASHTAGS = 5  # the first three are shown above the title; many more look spammy
