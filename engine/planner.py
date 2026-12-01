@@ -56,6 +56,7 @@ _GENERIC = {
     "technique", "techniques", "theory", "principle", "crisis", "panic", "trick", "tricks", "rule", "law",
     "fallacy", "paradox", "syndrome", "history", "explained", "truth", "real", "reality", "signs", "sign", "mistake",
     "mistakes", "story", "true", "hidden", "secret", "science", "psychology", "money", "great", "famous",
+    "collapse", "birth", "rise", "fall", "boom", "bust", "shock", "impact",
 }
 # One of these alone is a whole field, not a subject: on its own it never blocks a topic.
 _BROAD = {
@@ -88,8 +89,13 @@ def subject_terms(subject: str) -> set[str]:
 
 
 def covers_subject(terms: set[str], text: str) -> bool:
-    """True if an earlier topic or title mentions every distinctive word of the subject."""
-    return bool(terms) and terms <= _stems(text)
+    """True if an earlier topic or title mentions every distinctive word of the subject (all but one when the
+    subject has three or more: "Bretton Woods collapse" is the Bretton Woods subject)."""
+    if not terms:
+        return False
+    missing = terms - _stems(text)
+    found_specific = terms - missing - _BROAD  # "credit card rewards" vs "credit card payments": only "card" is specific
+    return not missing or (len(terms) >= 3 and len(missing) <= 1 and len(found_specific) >= 2)
 
 
 def is_duplicate(a: str, b: str) -> bool:

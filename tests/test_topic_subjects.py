@@ -33,6 +33,8 @@ def test_a_new_angle_on_an_old_subject_is_a_repeat():
     ]
     for subject in ("foot in the door technique", "the Milgram experiment", "gold standard", "payday loans"):
         assert any(covers_subject(subject_terms(subject), p) for p in published), subject
+    assert covers_subject(subject_terms("Bretton Woods collapse of 1971"), "Bretton Woods system and the gold standard")
+    assert not covers_subject(subject_terms("credit card rewards"), "Credit-card minimum payments: the hidden cost")
     for subject in ("door-in-the-face technique", "Asch conformity experiment", "compound interest", "inflation"):
         assert not any(covers_subject(subject_terms(subject), p) for p in published), subject
 

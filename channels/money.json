@@ -47,5 +47,12 @@
   "edge_tts_voice": "en-US-AndrewNeural",
   "kokoro_voice": "am_adam",
   "kokoro_speed": 0.92,
-  "accent_color": "#00E58F"
+  "accent_color": "#00E58F",
+  "already_covered": [
+    "charm pricing and price endings ($0.99, $1.00, left-digit effect)",
+    "Bretton Woods system, the gold standard and the 1971 Nixon shock",
+    "Panic of 1907 and the founding of the Federal Reserve",
+    "money illusion",
+    "payday loan costs"
+  ]
 }
