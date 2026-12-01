@@ -30,6 +30,7 @@ from engine.generator import get_llm_provider
 from engine.history import HistoryEntry, load_history, save_history
 from engine.planner import PlannedTopic, plan_topics_detailed
 from engine.reserve import available, prune, relpath
+from engine.performance import channel_feedback
 from engine.variety import choose_formats, choose_themes
 
 app = typer.Typer(add_completion=False, help="Daily planning and bookkeeping for the autopilot.")
@@ -60,10 +61,12 @@ def youtube_scheduled_slots(settings, channel_id: str, youtube=None) -> set[str]
 
 
 def build_plan(
-    channel_ids: list[str], now: datetime, settings, history, provider_factory, scheduled_lookup=None
+    channel_ids: list[str], now: datetime, settings, history, provider_factory, scheduled_lookup=None,
+    performance_lookup=None,
 ) -> tuple[list[dict], list[str]]:
     """Returns (items to produce, error messages). A failing channel never blocks the others.
-    `scheduled_lookup(channel_id)` -> publish times that already exist on YouTube (slots that are skipped)."""
+    `scheduled_lookup(channel_id)` -> publish times that already exist on YouTube (slots that are skipped).
+    `performance_lookup(channel_id)` -> audience-data text for the planner (channels with performance_feedback)."""
     items: list[dict] = []
     errors: list[str] = []
     provider = None
@@ -100,7 +103,10 @@ def build_plan(
             planned: list[PlannedTopic] = []
             try:
                 provider = provider or provider_factory()
-                planned = plan_topics_detailed(channel, len(slots), previous, provider, recent_formats=recent_formats)
+                audience = performance_lookup(cid) if performance_lookup and channel.performance_feedback else ""
+                planned = plan_topics_detailed(
+                    channel, len(slots), previous, provider, recent_formats=recent_formats, audience=audience
+                )
             except Exception as exc:  # noqa: BLE001 - the reserve below keeps every slot filled
                 print(f"[plan] {cid}: the LLM could not plan topics ({str(exc)[:200]}); using the reserve")
             topics = [p.topic for p in planned]
@@ -166,6 +172,7 @@ def plan(
     items, errors = build_plan(
         ids, now_dt, settings, history, lambda: get_llm_provider(settings),
         scheduled_lookup=lambda cid: youtube_scheduled_slots(settings, cid),
+        performance_lookup=lambda cid: channel_feedback(settings, cid, history),
     )
 
     typer.echo(json.dumps(items, indent=2, ensure_ascii=False))

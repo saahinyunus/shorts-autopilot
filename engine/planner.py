@@ -41,7 +41,9 @@ well-established facts, and answerable in ~40 seconds. Spread the topics across 
 niche; no two topics may cover the same idea. Respect the channel's rules and exclusions.
 A new angle on an old subject is NOT a new topic: if a published video already covered a concept, study, event
 or person (for example the foot-in-the-door technique, the Milgram experiment or the gold standard), never
-pick that subject again, whatever the format or wording. Pick a different subject instead."""
+pick that subject again, whatever the format or wording. Pick a different subject instead.
+Never put a year, date or number into a topic unless you are certain of it (Silver Thursday was 1980, not 1978):
+a wrong year in the topic becomes a wrong year in the video. When unsure, leave the year out."""
 
 _STOP = {"the", "a", "an", "of", "to", "in", "on", "for", "and", "why", "how", "what", "is", "are", "you", "your", "do", "does", "that", "this", "it", "with"}
 
@@ -138,6 +140,7 @@ def plan_topics_detailed(
     provider: LLMProvider,
     max_attempts: int = 4,
     recent_formats: list[str] | None = None,
+    audience: str = "",
 ) -> list[PlannedTopic]:
     """Like plan_topics, but every topic comes with the narrative format the planner chose for it."""
     seed = "\n".join(f"- {t}" for t in channel.topic_ideas)
@@ -148,6 +151,7 @@ def plan_topics_detailed(
             f"Example topics in this niche (for style only, do not reuse):\n{seed or '- (none)'}\n\n"
             "Already published (do NOT repeat or rephrase any of these):\n"
             + ("\n".join(f"- {t}" for t in previous[-300:]) or "- (nothing yet)")
+            + audience
             + f"\n\nSuggest {count + 4} NEW topics, each about a subject none of the above covered."
             + f"{_format_block(recent_formats or [], channel.formats)}{feedback}"
         )

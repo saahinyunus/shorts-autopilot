@@ -26,6 +26,8 @@ class ChannelConfig(BaseModel):
     rules: list[str] = Field(default_factory=list)
     # narrative formats this channel may use (engine/variety.py FORMAT_IDS); empty = all of them
     formats: list[str] = Field(default_factory=list)
+    # steer topic planning by the channel's own view counts (engine/performance.py)
+    performance_feedback: bool = False
     avoid: list[str] = Field(default_factory=list)
     hashtags: list[str] = Field(default_factory=lambda: ["#Shorts"])
     tags: list[str] = Field(default_factory=list)

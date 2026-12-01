@@ -63,5 +63,6 @@
     "common_mistake",
     "spot_the_signs",
     "myth_vs_reality"
-  ]
+  ],
+  "performance_feedback": true
 }
