@@ -60,7 +60,7 @@ def stats(n=12):
 
 def test_the_block_shows_best_and_weakest_and_format_medians():
     block = feedback_block(stats(), allowed_formats=["true_story", "common_mistake"])
-    best, weakest = block.split("Best performers:")[1].split("Weakest:")
+    best, weakest = block.split("Most viewed:")[1].split("Least viewed:")
     assert "110 views: Video 11" in best and "0 views: Video 0" in weakest and "Video 11" not in weakest
     assert "true_story" in block and "common_mistake" in block
     assert "study_or_experiment" not in block  # a format the channel no longer uses is not advertised
@@ -109,3 +109,58 @@ def test_both_real_channels_use_audience_data():
     for channel in ("money", "psychology"):
         real = json.loads((Path(__file__).resolve().parent.parent / "channels" / f"{channel}.json").read_text(encoding="utf-8"))
         assert real["performance_feedback"] is True, channel
+
+
+class FakeAnalytics:
+    def __init__(self, rows, fail=None):
+        self.rows, self.fail, self.queries = rows, fail, []
+
+    def reports(self):
+        def query(**kw):
+            self.queries.append(kw)
+            if self.fail:
+                raise self.fail
+            start = kw["startIndex"] - 1
+            page = self.rows[start : start + kw["maxResults"]]
+            headers = [{"name": n} for n in ("video", "views", "averageViewDuration", "averageViewPercentage")]
+            return types.SimpleNamespace(execute=lambda: {"columnHeaders": headers, "rows": page})
+
+        return types.SimpleNamespace(query=query)
+
+
+def test_watch_time_is_added_when_analytics_is_available():
+    entries = [entry(n, 1 + n) for n in range(12)]
+    yt = FakeYouTube({f"v{n}": (30 + n, 0, "public") for n in range(12)})
+    analytics = FakeAnalytics([[f"v{n}", 30 + n, 10 + n, 20.0 + 5 * n] for n in range(12)])
+    stats = collect(yt, entries, now=NOW, analytics=analytics)
+    assert stats[0].watched_pct == 20.0 and stats[0].watched_sec == 10.0
+    assert analytics.queries[0]["startDate"] == "2026-11-01" and analytics.queries[0]["ids"] == "channel==MINE"
+    block = feedback_block(stats)
+    furthest, soonest = block.split("Watched furthest")[1].split("Swiped away soonest:")
+    assert "75% watched" in furthest and "Title 11" in furthest
+    assert "20% watched" in soonest.split("Median per format")[0] and "Title 0" in soonest
+    assert "% watched" in block.split("Median per format:")[1] and "watched to the end" in block
+
+
+def test_more_than_two_hundred_videos_are_paged():
+    rows = [[f"v{n}", 1, 1, 1.0] for n in range(450)]
+    from engine.performance import watch_data
+
+    analytics = FakeAnalytics(rows)
+    assert len(watch_data(analytics, "2026-11-01", "2026-12-01")) == 450 and len(analytics.queries) == 3
+
+
+def test_an_analytics_failure_keeps_the_view_counts():
+    entries = [entry(n, 1 + n) for n in range(12)]
+    yt = FakeYouTube({f"v{n}": (30 + n, 0, "public") for n in range(12)})
+    stats = collect(yt, entries, now=NOW, analytics=FakeAnalytics([], fail=RuntimeError("forbidden")))
+    assert len(stats) == 12 and all(s.watched_pct is None for s in stats)
+    block = feedback_block(stats)
+    assert block and "Watched furthest" not in block and "watched to the end" not in block
+
+
+def test_watch_lists_ignore_videos_with_too_few_views():
+    stats = [VideoStat(f"V{i}", "true_story", views=100 + i, likes=0, age_days=5, watched_pct=40.0, watched_sec=12) for i in range(10)]
+    stats.append(VideoStat("Tiny", "true_story", views=3, likes=0, age_days=5, watched_pct=125.0, watched_sec=40))
+    furthest = feedback_block(stats).split("Watched furthest")[1].split("Swiped away soonest:")[0]
+    assert "Tiny" not in furthest
