@@ -11,7 +11,8 @@
       "comment_text": "",
       "comment_id": "",
       "format": "",
-      "theme": ""
+      "theme": "",
+      "hook": ""
     },
     {
       "plan_id": "money-20261111T0000Z",
@@ -24,7 +25,8 @@
       "comment_text": "",
       "comment_id": "",
       "format": "",
-      "theme": ""
+      "theme": "",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261110T1300Z",
@@ -37,7 +39,8 @@
       "comment_text": "",
       "comment_id": "",
       "format": "",
-      "theme": ""
+      "theme": "",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261110T1800Z",
@@ -50,7 +53,8 @@
       "comment_text": "",
       "comment_id": "",
       "format": "",
-      "theme": ""
+      "theme": "",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261111T0000Z",
@@ -63,7 +67,8 @@
       "comment_text": "",
       "comment_id": "",
       "format": "",
-      "theme": ""
+      "theme": "",
+      "hook": ""
     },
     {
       "plan_id": "money-20261110T1300Z",
@@ -76,7 +81,8 @@
       "comment_text": "",
       "comment_id": "",
       "format": "",
-      "theme": ""
+      "theme": "",
+      "hook": ""
     },
     {
       "plan_id": "money-20261111T1300Z",
@@ -89,7 +95,8 @@
       "comment_text": "",
       "comment_id": "",
       "format": "",
-      "theme": ""
+      "theme": "",
+      "hook": ""
     },
     {
       "plan_id": "money-20261112T0000Z",
@@ -102,7 +109,8 @@
       "comment_text": "Do you think wages really keep up with inflation?",
       "comment_id": "Ugzi3aLsdBvq3gt9oTt4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "mint-grid"
+      "theme": "mint-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261111T1300Z",
@@ -115,7 +123,8 @@
       "comment_text": "Which tiny request have you noticed leading to a bigger ask?",
       "comment_id": "UgzSFr6cs01KNNNaI5N4AaABAg",
       "format": "spot_the_signs",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261112T0000Z",
@@ -128,7 +137,8 @@
       "comment_text": "Do you notice yourself multitasking at work?",
       "comment_id": "UgzIb9eZzzCLHWua4ct4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "violet-rings"
+      "theme": "violet-rings",
+      "hook": ""
     },
     {
       "plan_id": "money-20261112T1300Z",
@@ -141,7 +151,8 @@
       "comment_text": "Which moment in the Nixon Shock surprised you most?",
       "comment_id": "Ugx8NQH_7jBwCQYAHkR4AaABAg",
       "format": "true_story",
-      "theme": "gold-dots"
+      "theme": "gold-dots",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261112T1300Z",
@@ -154,7 +165,8 @@
       "comment_text": "Which Stroop trick helps you notice when your brain is being misled?",
       "comment_id": "UgxLwacpwng6d2-RjoJ4AaABAg",
       "format": "study_or_experiment",
-      "theme": "amber-dots"
+      "theme": "amber-dots",
+      "hook": ""
     },
     {
       "plan_id": "money-20261113T0000Z",
@@ -167,7 +179,8 @@
       "comment_text": "Which part of the 1907 panic surprises you the most?",
       "comment_id": "Ugwg6cj_QHLW1ctC9yh4AaABAg",
       "format": "study_or_experiment",
-      "theme": "emerald-waves"
+      "theme": "emerald-waves",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261113T0000Z",
@@ -180,7 +193,8 @@
       "comment_text": "Which posture change makes you feel instantly more confident?",
       "comment_id": "UgyTQO514IuDehyaPv94AaABAg",
       "format": "before_after",
-      "theme": "rose-waves"
+      "theme": "rose-waves",
+      "hook": ""
     },
     {
       "plan_id": "money-20261113T1300Z",
@@ -193,7 +207,8 @@
       "comment_text": "Which hidden price hike surprised you the most?",
       "comment_id": "UgywQpUnAv7eAIL8gWN4AaABAg",
       "format": "spot_the_signs",
-      "theme": "lime-diagonal"
+      "theme": "lime-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261113T1300Z",
@@ -206,7 +221,8 @@
       "comment_text": "Which small habit do you think could change your future the most?",
       "comment_id": "UgzOBk9G_HwOtdOrn2R4AaABAg",
       "format": "true_story",
-      "theme": "sky-diagonal"
+      "theme": "sky-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "money-20261114T0000Z",
@@ -219,7 +235,8 @@
       "comment_text": "Which part of the 1920s installment craze surprises you the most?",
       "comment_id": "UgwESjKsdfYIXJ_a9P14AaABAg",
       "format": "before_after",
-      "theme": "teal-rings"
+      "theme": "teal-rings",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261114T0000Z",
@@ -232,7 +249,8 @@
       "comment_text": "Which explanation of empathy feels most convincing to you?",
       "comment_id": "Ugw66tARcBag6q0yLCp4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "money-20261114T1300Z",
@@ -245,7 +263,8 @@
       "comment_text": "Do you think a high-yield savings account can beat a low-fee index fund over decades?",
       "comment_id": "Ugwb0O6Sl87KfwYT6Cx4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "mint-grid"
+      "theme": "mint-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261114T1300Z",
@@ -258,7 +277,8 @@
       "comment_text": "Which recent headline swayed your opinion more than the facts?",
       "comment_id": "Ugwl5-rdzodvEszQkwh4AaABAg",
       "format": "common_mistake",
-      "theme": "violet-rings"
+      "theme": "violet-rings",
+      "hook": ""
     },
     {
       "plan_id": "money-20261115T0000Z",
@@ -271,7 +291,8 @@
       "comment_text": "Have you ever tried the bi-weekly payment method on your mortgage?",
       "comment_id": "UgzYguMJDtPPUqVINaJ4AaABAg",
       "format": "common_mistake",
-      "theme": "gold-dots"
+      "theme": "gold-dots",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261115T0000Z",
@@ -284,7 +305,8 @@
       "comment_text": "Which of these bias signs catches you off guard most often?",
       "comment_id": "Ugw1t3jVP5mbd64ZPuN4AaABAg",
       "format": "spot_the_signs",
-      "theme": "amber-dots"
+      "theme": "amber-dots",
+      "hook": ""
     },
     {
       "plan_id": "money-20261115T1300Z",
@@ -297,7 +319,8 @@
       "comment_text": "Which factor surprised you more: the flood of venture money or the Fed’s low rates?",
       "comment_id": "UgxErb7VzxPpEcRsvc94AaABAg",
       "format": "myth_vs_reality",
-      "theme": "emerald-waves"
+      "theme": "emerald-waves",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261115T1300Z",
@@ -310,7 +333,8 @@
       "comment_text": "Which situation have you noticed the door-in-the-face trick being used?",
       "comment_id": "UgzefwWzOjkGvJQm2Sx4AaABAg",
       "format": "study_or_experiment",
-      "theme": "rose-waves"
+      "theme": "rose-waves",
+      "hook": ""
     },
     {
       "plan_id": "money-20261116T0000Z",
@@ -323,7 +347,8 @@
       "comment_text": "Which part of the Fed’s early power surprises you the most?",
       "comment_id": "UgzMuBxTFsqir7H4rEN4AaABAg",
       "format": "true_story",
-      "theme": "lime-diagonal"
+      "theme": "lime-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261116T0000Z",
@@ -336,7 +361,8 @@
       "comment_text": "Do you feel a mood lift after taking a quick selfie?",
       "comment_id": "Ugw30crEzoURfEOl87J4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "sky-diagonal"
+      "theme": "sky-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "money-20261116T1300Z",
@@ -349,7 +375,8 @@
       "comment_text": "Which factor do you think matters most for an IPO’s first-day pop?",
       "comment_id": "Ugz7WYWWl1xKn7gHLMZ4AaABAg",
       "format": "study_or_experiment",
-      "theme": "teal-rings"
+      "theme": "teal-rings",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261116T1300Z",
@@ -362,7 +389,8 @@
       "comment_text": "Which mistake have you caught yourself making when reading micro-expressions?",
       "comment_id": "Ugy303NJUD042SXBRkd4AaABAg",
       "format": "common_mistake",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "money-20261117T0000Z",
@@ -375,7 +403,8 @@
       "comment_text": "What would you rather buy with a $3 loaf: a sandwich or a savings account?",
       "comment_id": "UgyHLmuPIDiG6fFzphN4AaABAg",
       "format": "before_after",
-      "theme": "mint-grid"
+      "theme": "mint-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261117T0000Z",
@@ -388,7 +417,8 @@
       "comment_text": "Which of your ideas have you caught the warm-glow bias on?",
       "comment_id": "UgxnPmy5s020_43fB8F4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "violet-rings"
+      "theme": "violet-rings",
+      "hook": ""
     },
     {
       "plan_id": "money-20261117T1300Z",
@@ -401,7 +431,8 @@
       "comment_text": "Has inflation ever helped you pay off a loan faster?",
       "comment_id": "UgwA8aT1fHPIHI8o2jF4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "gold-dots"
+      "theme": "gold-dots",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261117T1300Z",
@@ -414,7 +445,8 @@
       "comment_text": "Which situation in your life shows how environment can change behavior?",
       "comment_id": "UgygRWn1W5kWGhtJaTJ4AaABAg",
       "format": "true_story",
-      "theme": "amber-dots"
+      "theme": "amber-dots",
+      "hook": ""
     },
     {
       "plan_id": "money-20261118T0000Z",
@@ -427,7 +459,8 @@
       "comment_text": "Which hidden fee surprised you the most: monthly fee, ATM surcharge, foreign fee, or overdraft charge?",
       "comment_id": "Ugw56zaJ381SmCawYbR4AaABAg",
       "format": "spot_the_signs",
-      "theme": "emerald-waves"
+      "theme": "emerald-waves",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261118T0000Z",
@@ -440,7 +473,8 @@
       "comment_text": "What part of a story do you notice disappears the second time you hear it?",
       "comment_id": "Ugz_hpkSfHDagcyOvT94AaABAg",
       "format": "before_after",
-      "theme": "rose-waves"
+      "theme": "rose-waves",
+      "hook": ""
     },
     {
       "plan_id": "money-20261118T1300Z",
@@ -453,7 +487,8 @@
       "comment_text": "Which part of the 1994 crisis surprised you the most?",
       "comment_id": "UgzkRUAsvY5X1UMuyhx4AaABAg",
       "format": "true_story",
-      "theme": "lime-diagonal"
+      "theme": "lime-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261118T1300Z",
@@ -466,7 +501,8 @@
       "comment_text": "Which part of a story do you remember best, the start or the end?",
       "comment_id": "UgwPp9HXXcv9gPmaulZ4AaABAg",
       "format": "study_or_experiment",
-      "theme": "sky-diagonal"
+      "theme": "sky-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "money-20261119T0000Z",
@@ -479,7 +515,8 @@
       "comment_text": "What’s the biggest surprise you learned about home equity?",
       "comment_id": "UgxuDVrbtlTgiZDcsXx4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "teal-rings"
+      "theme": "teal-rings",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261119T0000Z",
@@ -492,7 +529,8 @@
       "comment_text": "Do you ever notice yourself mirroring someone's posture without realizing?",
       "comment_id": "UgxMhiPo2reVLc4vPFZ4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "money-20261119T1300Z",
@@ -505,7 +543,8 @@
       "comment_text": "Which framing trap have you noticed affecting your spending?",
       "comment_id": "UgwRxKlyGvPS0dUABe14AaABAg",
       "format": "study_or_experiment",
-      "theme": "mint-grid"
+      "theme": "mint-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261119T1300Z",
@@ -518,7 +557,8 @@
       "comment_text": "Have you ever trusted someone just because they kept steady eye contact?",
       "comment_id": "UgxQ8TnURC4EugXI7gJ4AaABAg",
       "format": "common_mistake",
-      "theme": "violet-rings"
+      "theme": "violet-rings",
+      "hook": ""
     },
     {
       "plan_id": "money-20261120T0000Z",
@@ -531,7 +571,8 @@
       "comment_text": "Which new lending rule surprised you the most?",
       "comment_id": "UgzlXgjJETgldpvJ6bR4AaABAg",
       "format": "before_after",
-      "theme": "gold-dots"
+      "theme": "gold-dots",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261120T0000Z",
@@ -544,7 +585,8 @@
       "comment_text": "Which tiny request have you noticed turning into a bigger ask?",
       "comment_id": "UgwVFG0skGkqkYvzhEp4AaABAg",
       "format": "spot_the_signs",
-      "theme": "amber-dots"
+      "theme": "amber-dots",
+      "hook": ""
     },
     {
       "plan_id": "money-20261120T1300Z",
@@ -557,7 +599,8 @@
       "comment_text": "What’s the biggest loss you’ve felt from following a hot stock tip?",
       "comment_id": "UgwHfU2IsE_d0FNUoyV4AaABAg",
       "format": "common_mistake",
-      "theme": "emerald-waves"
+      "theme": "emerald-waves",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261120T1300Z",
@@ -570,7 +613,8 @@
       "comment_text": "Which everyday situation have you noticed the halo effect changing your judgment?",
       "comment_id": "UgwviWlebOtiIFBtvHZ4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "rose-waves"
+      "theme": "rose-waves",
+      "hook": ""
     },
     {
       "plan_id": "money-20261121T0000Z",
@@ -583,7 +627,8 @@
       "comment_text": "Which Maastricht rule surprised you the most?",
       "comment_id": "UgxDZFbnkl6ertMSmlN4AaABAg",
       "format": "true_story",
-      "theme": "lime-diagonal"
+      "theme": "lime-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261121T0000Z",
@@ -596,7 +641,8 @@
       "comment_text": "Which part of the Milgram experiment surprises you the most?",
       "comment_id": "UgzLwrSHf611KtzEzvZ4AaABAg",
       "format": "true_story",
-      "theme": "sky-diagonal"
+      "theme": "sky-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "money-20261121T1300Z",
@@ -609,7 +655,8 @@
       "comment_text": "Which factor do you think hurts wages the most: policy or global competition?",
       "comment_id": "UgyjJWJ0iIny7J6o-Dx4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "teal-rings"
+      "theme": "teal-rings",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261121T1300Z",
@@ -622,7 +669,8 @@
       "comment_text": "What’s a first impression you wish you could rewrite?",
       "comment_id": "UgyPqQ4ycfTd_GdRUhd4AaABAg",
       "format": "before_after",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "money-20261122T0000Z",
@@ -635,7 +683,8 @@
       "comment_text": "Which hidden price trick have you noticed most at the store?",
       "comment_id": "Ugy9MvfR7ZNm-svyv114AaABAg",
       "format": "spot_the_signs",
-      "theme": "mint-grid"
+      "theme": "mint-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261122T0000Z",
@@ -648,7 +697,8 @@
       "comment_text": "Have you ever assumed most people felt the same way you do?",
       "comment_id": "UgyFvY5UPeskYwO12vp4AaABAg",
       "format": "study_or_experiment",
-      "theme": "violet-rings"
+      "theme": "violet-rings",
+      "hook": ""
     },
     {
       "plan_id": "money-20261122T1300Z",
@@ -661,7 +711,8 @@
       "comment_text": "Which change in money creation surprises you the most?",
       "comment_id": "UgwUXNRT8cosrVzmcEx4AaABAg",
       "format": "before_after",
-      "theme": "gold-dots"
+      "theme": "gold-dots",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261122T1300Z",
@@ -674,7 +725,8 @@
       "comment_text": "Do you often assume others think like you? Share a time it surprised you!",
       "comment_id": "Ugxy1LxZ-fzdBfMUBMN4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "amber-dots"
+      "theme": "amber-dots",
+      "hook": ""
     },
     {
       "plan_id": "money-20261123T0000Z",
@@ -687,7 +739,8 @@
       "comment_text": "Which myth about pandemic economics surprised you the most?",
       "comment_id": "Ugw5-O8f-BkIFXV-CU94AaABAg",
       "format": "myth_vs_reality",
-      "theme": "emerald-waves"
+      "theme": "emerald-waves",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261123T0000Z",
@@ -700,7 +753,8 @@
       "comment_text": "Which feels more natural to you: a quick glance or a longer stare?",
       "comment_id": "UgxSdaVR4pPX4_51TUN4AaABAg",
       "format": "before_after",
-      "theme": "rose-waves"
+      "theme": "rose-waves",
+      "hook": ""
     },
     {
       "plan_id": "money-20261123T1300Z",
@@ -713,7 +767,8 @@
       "comment_text": "Have you ever noticed a product tasting better just because it seemed cheaper?",
       "comment_id": "Ugw4zfujAo9w-lkOD754AaABAg",
       "format": "study_or_experiment",
-      "theme": "lime-diagonal"
+      "theme": "lime-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261123T1300Z",
@@ -726,7 +781,8 @@
       "comment_text": "Which recency bias sign shows up most in your scrolling?",
       "comment_id": "Ugx1GRChaqvXg_SqqAl4AaABAg",
       "format": "spot_the_signs",
-      "theme": "sky-diagonal"
+      "theme": "sky-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "money-20261124T0000Z",
@@ -739,7 +795,8 @@
       "comment_text": "Which hidden fee in payday loans surprised you the most?",
       "comment_id": "UgwEQmvygRsDuIjAo8t4AaABAg",
       "format": "spot_the_signs",
-      "theme": "teal-rings"
+      "theme": "teal-rings",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261124T0000Z",
@@ -752,7 +809,8 @@
       "comment_text": "Have you ever tried mirroring in a conversation and felt it backfire?",
       "comment_id": "UgzNAne4zkWeE6Dw8_d4AaABAg",
       "format": "common_mistake",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "money-20261124T1300Z",
@@ -765,7 +823,8 @@
       "comment_text": "Which impact of the 1971 gold shock surprises you the most?",
       "comment_id": "Ugx0N1-TA2m_mTIuj1d4AaABAg",
       "format": "true_story",
-      "theme": "mint-grid"
+      "theme": "mint-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261124T1300Z",
@@ -778,7 +837,8 @@
       "comment_text": "Have you ever been fooled by a fake smile? Share your story!",
       "comment_id": "UgwURF-Uv24B8XopJPN4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "violet-rings"
+      "theme": "violet-rings",
+      "hook": ""
     },
     {
       "plan_id": "money-20261125T0000Z",
@@ -791,7 +851,8 @@
       "comment_text": "Have you ever bought something just because it was priced at $0.99?",
       "comment_id": "UgxTIAbfKUBjNsV-o3N4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "gold-dots"
+      "theme": "gold-dots",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261125T0000Z",
@@ -804,7 +865,8 @@
       "comment_text": "Which daily habit have you tried to improve your self-control?",
       "comment_id": "UgxYretsUlGGjFwLJM14AaABAg",
       "format": "true_story",
-      "theme": "amber-dots"
+      "theme": "amber-dots",
+      "hook": ""
     },
     {
       "plan_id": "money-20261125T1300Z",
@@ -817,7 +879,8 @@
       "comment_text": "What’s the biggest surprise you learned about credit-card minimum payments?",
       "comment_id": "Ugz2CBigIdWCUVlyhzN4AaABAg",
       "format": "common_mistake",
-      "theme": "emerald-waves"
+      "theme": "emerald-waves",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261125T1300Z",
@@ -830,7 +893,8 @@
       "comment_text": "When have you noticed your brain tripping on conflicting words?",
       "comment_id": "UgzRwsn-0N5R0cVkMKl4AaABAg",
       "format": "study_or_experiment",
-      "theme": "rose-waves"
+      "theme": "rose-waves",
+      "hook": ""
     },
     {
       "plan_id": "money-20261126T0000Z",
@@ -843,7 +907,8 @@
       "comment_text": "Did you ever feel a higher price tag made something seem more valuable?",
       "comment_id": "UgxE507ld_dwx5IZl2h4AaABAg",
       "format": "study_or_experiment",
-      "theme": "lime-diagonal"
+      "theme": "lime-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261126T0000Z",
@@ -856,7 +921,8 @@
       "comment_text": "Which limited-time deal have you bought just because it seemed scarce?",
       "comment_id": "UgzurL8I1rUeLBAZONN4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "sky-diagonal"
+      "theme": "sky-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "money-20261126T1300Z",
@@ -869,7 +935,8 @@
       "comment_text": "Do you think your savings account is actually beating inflation?",
       "comment_id": "Ugz7ZXDYLdOKH_WDxbV4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "teal-rings"
+      "theme": "teal-rings",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261126T1300Z",
@@ -882,7 +949,8 @@
       "comment_text": "Which tiny request have you noticed changes your willingness to say yes?",
       "comment_id": "Ugx0QhyMdLi42wk-pZl4AaABAg",
       "format": "before_after",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "money-20261127T0000Z",
@@ -895,7 +963,8 @@
       "comment_text": "Which era would surprise you more: the 1970s or today’s prices?",
       "comment_id": "Ugx7NtB_jac1bZ1aCJh4AaABAg",
       "format": "before_after",
-      "theme": "mint-grid"
+      "theme": "mint-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261127T0000Z",
@@ -908,7 +977,8 @@
       "comment_text": "What’s the biggest price anchor you’ve ever fallen for?",
       "comment_id": "Ugx_heNei0EY0P1Uu3Z4AaABAg",
       "format": "spot_the_signs",
-      "theme": "violet-rings"
+      "theme": "violet-rings",
+      "hook": ""
     },
     {
       "plan_id": "money-20261127T1300Z",
@@ -921,7 +991,8 @@
       "comment_text": "Which part of the gold-standard story surprises you the most?",
       "comment_id": "Ugz9Evd4hcY1H-XMK1N4AaABAg",
       "format": "true_story",
-      "theme": "gold-dots"
+      "theme": "gold-dots",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261127T1300Z",
@@ -934,7 +1005,8 @@
       "comment_text": "Have you ever agreed to a small favor that later led to a bigger ask?",
       "comment_id": "UgxED95JkDVJf3tZgY14AaABAg",
       "format": "true_story",
-      "theme": "amber-dots"
+      "theme": "amber-dots",
+      "hook": ""
     },
     {
       "plan_id": "money-20261128T0000Z",
@@ -947,7 +1019,8 @@
       "comment_text": "Did you ever think margin could protect your capital?",
       "comment_id": "Ugywqk9c0qSXqHCgbQV4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "emerald-waves"
+      "theme": "emerald-waves",
+      "hook": ""
     },
     {
       "plan_id": "money-20261128T1300Z",
@@ -960,7 +1033,8 @@
       "comment_text": "Which part of the 1893 panic surprises you the most?",
       "comment_id": "UgztgHrF9MkmwRRO0Zt4AaABAg",
       "format": "true_story",
-      "theme": "lime-diagonal"
+      "theme": "lime-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261128T0000Z",
@@ -973,7 +1047,8 @@
       "comment_text": "Have you ever walked away from a limited-time offer because it felt too pushy?",
       "comment_id": "UgzeCIuOU8o80n-o32B4AaABAg",
       "format": "common_mistake",
-      "theme": "rose-waves"
+      "theme": "rose-waves",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261128T1300Z",
@@ -986,7 +1061,8 @@
       "comment_text": "Have you ever said yes after a big “no”? Share your story!",
       "comment_id": "UgwkdhewnmnQ-WiOGSF4AaABAg",
       "format": "study_or_experiment",
-      "theme": "sky-diagonal"
+      "theme": "sky-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "money-20261129T0000Z",
@@ -999,7 +1075,8 @@
       "comment_text": "Which sign would you notice first when a banking holiday ends: cash deposits or headline buzz?",
       "comment_id": "Ugy84DiCKtE3P7HurcV4AaABAg",
       "format": "spot_the_signs",
-      "theme": "teal-rings"
+      "theme": "teal-rings",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261129T0000Z",
@@ -1012,7 +1089,8 @@
       "comment_text": "Which eye-contact habit has helped you feel more confident?",
       "comment_id": "UgwgIcnNKU1hwlvvw_N4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "money-20261129T1300Z",
@@ -1025,7 +1103,8 @@
       "comment_text": "What inflation-adjusted retirement goal would you set for yourself?",
       "comment_id": "UgwVuuEia6hC8z0_dj14AaABAg",
       "format": "common_mistake",
-      "theme": "mint-grid"
+      "theme": "mint-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261129T1300Z",
@@ -1038,7 +1117,8 @@
       "comment_text": "Have you ever tried a power pose before a big moment?",
       "comment_id": "UgzZUZTQkypnC5G0s1N4AaABAg",
       "format": "before_after",
-      "theme": "violet-rings"
+      "theme": "violet-rings",
+      "hook": ""
     },
     {
       "plan_id": "money-20261130T0000Z",
@@ -1051,7 +1131,8 @@
       "comment_text": "Did the 1973 embargo change your view on how supply shocks affect prices?",
       "comment_id": "UgyP26_auAl-R9MmZUN4AaABAg",
       "format": "before_after",
-      "theme": "gold-dots"
+      "theme": "gold-dots",
+      "hook": ""
     },
     {
       "plan_id": "money-20261130T1300Z",
@@ -1064,7 +1145,8 @@
       "comment_text": "Which part of the 1907 panic surprises you the most?",
       "comment_id": "UgzykkPZD1Yn6h2CpO94AaABAg",
       "format": "true_story",
-      "theme": "emerald-waves"
+      "theme": "emerald-waves",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261130T0000Z",
@@ -1077,7 +1159,8 @@
       "comment_text": "What’s the smallest favor you’ve given that led to a bigger request?",
       "comment_id": "Ugz1ui05nBSoexqi7M14AaABAg",
       "format": "study_or_experiment",
-      "theme": "amber-dots"
+      "theme": "amber-dots",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261130T1300Z",
@@ -1090,7 +1173,8 @@
       "comment_text": "Honest answer: do you think you would have walked out, or pulled the switch?",
       "comment_id": "UgwBedYyg6trbv2PHvp4AaABAg",
       "format": "common_mistake",
-      "theme": "rose-waves"
+      "theme": "rose-waves",
+      "hook": ""
     },
     {
       "plan_id": "money-20261201T0000Z",
@@ -1103,7 +1187,8 @@
       "comment_text": "Do you think .99 pricing really changes your buying habits?",
       "comment_id": "UgyMQsD2GbT22fBvUCN4AaABAg",
       "format": "myth_vs_reality",
-      "theme": "lime-diagonal"
+      "theme": "lime-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "money-20261201T1300Z",
@@ -1116,7 +1201,8 @@
       "comment_text": "Which tiny fee do you think traps you the most?",
       "comment_id": "UgwkVLsortdzMQvPUop4AaABAg",
       "format": "study_or_experiment",
-      "theme": "teal-rings"
+      "theme": "teal-rings",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261201T0000Z",
@@ -1129,7 +1215,8 @@
       "comment_text": "Have you ever caught yourself trusting someone just because they smiled?",
       "comment_id": "UgxtxL4zBJF7-BNaLg14AaABAg",
       "format": "myth_vs_reality",
-      "theme": "sky-diagonal"
+      "theme": "sky-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261201T1300Z",
@@ -1142,7 +1229,8 @@
       "comment_text": "Which of these anchoring signs have you noticed most in everyday deals?",
       "comment_id": "UgzIcPXoj-HjfsfqBwd4AaABAg",
       "format": "spot_the_signs",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "money-20261202T0000Z",
@@ -1153,9 +1241,10 @@
       "url": "https://www.youtube.com/shorts/NexsGQ8YJuY",
       "publish_at": "2026-12-02T00:00:00Z",
       "comment_text": "What’s the biggest surprise you’ve had when your raise didn’t keep up with inflation?",
-      "comment_id": "",
+      "comment_id": "Ugwfpe26kHPrlSN-I7N4AaABAg",
       "format": "common_mistake",
-      "theme": "mint-grid"
+      "theme": "mint-grid",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261202T0000Z",
@@ -1166,9 +1255,10 @@
       "url": "https://www.youtube.com/shorts/NCNkwa3fjts",
       "publish_at": "2026-12-02T00:00:00Z",
       "comment_text": "Which authority cue makes you most likely to obey?",
-      "comment_id": "",
+      "comment_id": "Ugz-jEAebkC-on6KbT54AaABAg",
       "format": "true_story",
-      "theme": "violet-rings"
+      "theme": "violet-rings",
+      "hook": ""
     },
     {
       "plan_id": "money-20261203T1300Z",
@@ -1181,7 +1271,8 @@
       "comment_text": "Which fixed peg would you trust today?",
       "comment_id": "",
       "format": "study_or_experiment",
-      "theme": "lime-diagonal"
+      "theme": "lime-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "money-20261204T0000Z",
@@ -1194,7 +1285,8 @@
       "comment_text": "Which hidden fee surprised you the most?",
       "comment_id": "",
       "format": "spot_the_signs",
-      "theme": "teal-rings"
+      "theme": "teal-rings",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261202T1300Z",
@@ -1207,7 +1299,8 @@
       "comment_text": "Which rare risk scares you more than it should?",
       "comment_id": "",
       "format": "before_after",
-      "theme": "amber-dots"
+      "theme": "amber-dots",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261203T0000Z",
@@ -1220,7 +1313,8 @@
       "comment_text": "Which situation makes you most likely to stay silent: a busy street or a small gathering?",
       "comment_id": "",
       "format": "study_or_experiment",
-      "theme": "rose-waves"
+      "theme": "rose-waves",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261203T1300Z",
@@ -1233,7 +1327,8 @@
       "comment_text": "Which habit helps you keep your choices simple?",
       "comment_id": "",
       "format": "common_mistake",
-      "theme": "sky-diagonal"
+      "theme": "sky-diagonal",
+      "hook": ""
     },
     {
       "plan_id": "psychology-20261204T0000Z",
@@ -1246,7 +1341,8 @@
       "comment_text": "Have you ever priced something you already owned higher than a similar new one?",
       "comment_id": "",
       "format": "myth_vs_reality",
-      "theme": "yellow-grid"
+      "theme": "yellow-grid",
+      "hook": ""
     },
     {
       "plan_id": "money-20261202T1300Z",
@@ -1259,7 +1355,8 @@
       "comment_text": "Do you think a half-percent raise can really outpace inflation?",
       "comment_id": "",
       "format": "myth_vs_reality",
-      "theme": "gold-dots"
+      "theme": "gold-dots",
+      "hook": ""
     },
     {
       "plan_id": "money-20261203T0000Z",
@@ -1272,7 +1369,36 @@
       "comment_text": "Which part of the 1998 crisis surprised you the most?",
       "comment_id": "",
       "format": "true_story",
-      "theme": "emerald-waves"
+      "theme": "emerald-waves",
+      "hook": ""
+    },
+    {
+      "plan_id": "money-20261204T1300Z",
+      "channel": "money",
+      "topic": "Bank interest rates before and after the 2008 financial crisis",
+      "title": "Bank interest rates before vs after 2008 crisis – the hidden driver",
+      "video_id": "nQUwhHXmG3U",
+      "url": "https://www.youtube.com/shorts/nQUwhHXmG3U",
+      "publish_at": "2026-12-04T13:00:00Z",
+      "comment_text": "Which part of the rate jump surprised you the most?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "mint-grid",
+      "hook": "Why did mortgage rates skyrocket after 2008?"
+    },
+    {
+      "plan_id": "psychology-20261204T1300Z",
+      "channel": "psychology",
+      "topic": "True story of the Robbers Cave experiment and how group rivalry forms",
+      "title": "Robbers Cave experiment shows how shared goals end rivalries",
+      "video_id": "3qzVyPEw8xg",
+      "url": "https://www.youtube.com/shorts/3qzVyPEw8xg",
+      "publish_at": "2026-12-04T13:00:00Z",
+      "comment_text": "Which shared goal have you used to ease a personal rivalry?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "violet-rings",
+      "hook": "Why did two scout groups turn hostile?"
     }
   ]
 }
