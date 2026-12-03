@@ -1297,7 +1297,7 @@
       "url": "https://www.youtube.com/shorts/HOURAvAaqaA",
       "publish_at": "2026-12-02T13:00:00Z",
       "comment_text": "Which rare risk scares you more than it should?",
-      "comment_id": "",
+      "comment_id": "UgwIK4PH_qMCj-_XmRJ4AaABAg",
       "format": "before_after",
       "theme": "amber-dots",
       "hook": ""
@@ -1353,7 +1353,7 @@
       "url": "https://www.youtube.com/shorts/lT31I_ThP3g",
       "publish_at": "2026-12-02T13:00:00Z",
       "comment_text": "Do you think a half-percent raise can really outpace inflation?",
-      "comment_id": "",
+      "comment_id": "Ugx6Ufqsz9uPeOwltqd4AaABAg",
       "format": "myth_vs_reality",
       "theme": "gold-dots",
       "hook": ""
@@ -1399,6 +1399,34 @@
       "format": "true_story",
       "theme": "violet-rings",
       "hook": "Why did two scout groups turn hostile?"
+    },
+    {
+      "plan_id": "money-20261205T0000Z",
+      "channel": "money",
+      "topic": "How the 1990 Savings and Loan Crisis reshaped U.S. banking rules",
+      "title": "1990 Savings and Loan Crisis: How It Forced New Banking Rules",
+      "video_id": "WUZNCvUokJY",
+      "url": "https://www.youtube.com/shorts/WUZNCvUokJY",
+      "publish_at": "2026-12-05T00:00:00Z",
+      "comment_text": "Which rule change from the S&L era do you think matters most today?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "lime-diagonal",
+      "hook": "Why did the 1990s S&L crash rewrite banking?"
+    },
+    {
+      "plan_id": "psychology-20261205T0000Z",
+      "channel": "psychology",
+      "topic": "Myth vs reality: Writing things down doesn’t always boost your memory",
+      "title": "Writing things down can hurt memory – why it happens",
+      "video_id": "HBM1IPlULvU",
+      "url": "https://www.youtube.com/shorts/HBM1IPlULvU",
+      "publish_at": "2026-12-05T00:00:00Z",
+      "comment_text": "Do you ever notice forgetting details after taking notes?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "amber-dots",
+      "hook": "Why writing things down can hurt your memory?"
     }
   ]
 }
