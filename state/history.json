@@ -1269,7 +1269,7 @@
       "url": "https://www.youtube.com/shorts/xHuMy0k0EXc",
       "publish_at": "2026-12-03T13:00:00Z",
       "comment_text": "Which fixed peg would you trust today?",
-      "comment_id": "",
+      "comment_id": "UgygD0nyB7LTvB9Nns54AaABAg",
       "format": "study_or_experiment",
       "theme": "lime-diagonal",
       "hook": ""
@@ -1325,7 +1325,7 @@
       "url": "https://www.youtube.com/shorts/zPD6WT_XNoo",
       "publish_at": "2026-12-03T13:00:00Z",
       "comment_text": "Which habit helps you keep your choices simple?",
-      "comment_id": "",
+      "comment_id": "Ugyx2EPlWp2uoTkXq4R4AaABAg",
       "format": "common_mistake",
       "theme": "sky-diagonal",
       "hook": ""
@@ -1455,6 +1455,34 @@
       "format": "before_after",
       "theme": "rose-waves",
       "hook": "Do visual learners really ace everything?"
+    },
+    {
+      "plan_id": "money-20261206T0000Z",
+      "channel": "money",
+      "topic": "1992 Japanese asset bubble burst: how a market crash reshaped the economy",
+      "title": "Japan 1992 asset bubble crash reshaped the economy",
+      "video_id": "-FCIR3N-Lak",
+      "url": "https://www.youtube.com/shorts/-FCIR3N-Lak",
+      "publish_at": "2026-12-06T00:00:00Z",
+      "comment_text": "Which part of the bubble’s aftermath surprised you the most?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "gold-dots",
+      "hook": "Why did Japan’s 1990s crash shatter the world’s economy?"
+    },
+    {
+      "plan_id": "psychology-20261206T0000Z",
+      "channel": "psychology",
+      "topic": "The classic cognitive dissonance experiment that reveals why we justify choices",
+      "title": "Cognitive Dissonance Experiment Shows Why You Justify Choices",
+      "video_id": "y3apew6UEXA",
+      "url": "https://www.youtube.com/shorts/y3apew6UEXA",
+      "publish_at": "2026-12-06T00:00:00Z",
+      "comment_text": "Which everyday choice have you ever re-justified after the fact?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "sky-diagonal",
+      "hook": "Why do you love the option you chose?"
     }
   ]
 }
