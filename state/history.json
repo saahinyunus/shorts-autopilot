@@ -1311,7 +1311,7 @@
       "url": "https://www.youtube.com/shorts/REEJyI_WgDI",
       "publish_at": "2026-12-03T00:00:00Z",
       "comment_text": "Which situation makes you most likely to stay silent: a busy street or a small gathering?",
-      "comment_id": "",
+      "comment_id": "UgygyGGGswGI3l5cTVR4AaABAg",
       "format": "study_or_experiment",
       "theme": "rose-waves",
       "hook": ""
@@ -1367,7 +1367,7 @@
       "url": "https://www.youtube.com/shorts/4O7A8sVtLkk",
       "publish_at": "2026-12-03T00:00:00Z",
       "comment_text": "Which part of the 1998 crisis surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgwQNsu0rtreJwovfM94AaABAg",
       "format": "true_story",
       "theme": "emerald-waves",
       "hook": ""
@@ -1427,6 +1427,34 @@
       "format": "spot_the_signs",
       "theme": "amber-dots",
       "hook": "Why writing things down can hurt your memory?"
+    },
+    {
+      "plan_id": "money-20261205T1300Z",
+      "channel": "money",
+      "topic": "Weimar Republic hyperinflation: how money became worthless overnight",
+      "title": "Weimar hyperinflation: why money vanished overnight",
+      "video_id": "v7vXM5lVquc",
+      "url": "https://www.youtube.com/shorts/v7vXM5lVquc",
+      "publish_at": "2026-12-05T13:00:00Z",
+      "comment_text": "Which warning sign would you notice first in a price surge?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "teal-rings",
+      "hook": "Why did a loaf of bread cost a trillion marks overnight?"
+    },
+    {
+      "plan_id": "psychology-20261205T1300Z",
+      "channel": "psychology",
+      "topic": "Why the belief that visual learners dominate is a myth",
+      "title": "Why the Visual Learner Myth Fails (Science Explains)",
+      "video_id": "DX_pGUrqDrM",
+      "url": "https://www.youtube.com/shorts/DX_pGUrqDrM",
+      "publish_at": "2026-12-05T13:00:00Z",
+      "comment_text": "Which study method has helped you remember information better: visuals alone or a mix?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "rose-waves",
+      "hook": "Do visual learners really ace everything?"
     }
   ]
 }
