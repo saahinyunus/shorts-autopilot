@@ -1381,7 +1381,7 @@
       "url": "https://www.youtube.com/shorts/nQUwhHXmG3U",
       "publish_at": "2026-12-04T13:00:00Z",
       "comment_text": "Which part of the rate jump surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgzLSRQuvjNtOzz1KHV4AaABAg",
       "format": "before_after",
       "theme": "mint-grid",
       "hook": "Why did mortgage rates skyrocket after 2008?"
@@ -1395,7 +1395,7 @@
       "url": "https://www.youtube.com/shorts/3qzVyPEw8xg",
       "publish_at": "2026-12-04T13:00:00Z",
       "comment_text": "Which shared goal have you used to ease a personal rivalry?",
-      "comment_id": "",
+      "comment_id": "UgzCnlT_h821e3JKUL94AaABAg",
       "format": "true_story",
       "theme": "violet-rings",
       "hook": "Why did two scout groups turn hostile?"
@@ -1511,6 +1511,34 @@
       "format": "myth_vs_reality",
       "theme": "yellow-grid",
       "hook": "Willpower is a finite tank you can empty?"
+    },
+    {
+      "plan_id": "money-20261207T0000Z",
+      "channel": "money",
+      "topic": "Why the first ATMs didn’t reduce bank visits – the surprising reality",
+      "title": "Did ATMs really shrink bank traffic? The surprising truth",
+      "video_id": "5Jaj7y4-8p4",
+      "url": "https://www.youtube.com/shorts/5Jaj7y4-8p4",
+      "publish_at": "2026-12-07T00:00:00Z",
+      "comment_text": "Did you ever think an ATM could actually increase your bank visits?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "mint-grid",
+      "hook": "Did banks ever lose customers to ATMs?"
+    },
+    {
+      "plan_id": "psychology-20261207T0000Z",
+      "channel": "psychology",
+      "topic": "Why the negativity bias makes bad news stick in your mind",
+      "title": "Negativity bias: why bad news sticks in your mind",
+      "video_id": "FGwnHkh-rOA",
+      "url": "https://www.youtube.com/shorts/FGwnHkh-rOA",
+      "publish_at": "2026-12-07T00:00:00Z",
+      "comment_text": "Do you notice bad headlines lingering longer than good ones?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "violet-rings",
+      "hook": "Why does bad news haunt you forever?"
     }
   ]
 }
