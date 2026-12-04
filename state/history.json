@@ -1283,7 +1283,7 @@
       "url": "https://www.youtube.com/shorts/qzSd9AALZDI",
       "publish_at": "2026-12-04T00:00:00Z",
       "comment_text": "Which hidden fee surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgyNdWw6iQyhPSMvdrt4AaABAg",
       "format": "spot_the_signs",
       "theme": "teal-rings",
       "hook": ""
@@ -1339,7 +1339,7 @@
       "url": "https://www.youtube.com/shorts/bYJoYqPC98E",
       "publish_at": "2026-12-04T00:00:00Z",
       "comment_text": "Have you ever priced something you already owned higher than a similar new one?",
-      "comment_id": "",
+      "comment_id": "UgyorEc53bbE38ZXk-54AaABAg",
       "format": "myth_vs_reality",
       "theme": "yellow-grid",
       "hook": ""
@@ -1483,6 +1483,34 @@
       "format": "study_or_experiment",
       "theme": "sky-diagonal",
       "hook": "Why do you love the option you chose?"
+    },
+    {
+      "plan_id": "money-20261206T1300Z",
+      "channel": "money",
+      "topic": "Why the LTCM collapse didn’t just ruin a hedge fund",
+      "title": "LTCM collapse: why it didn’t crash the whole market",
+      "video_id": "91q6z34GW7g",
+      "url": "https://www.youtube.com/shorts/91q6z34GW7g",
+      "publish_at": "2026-12-06T13:00:00Z",
+      "comment_text": "Do you think a single hedge fund could still trigger a global crisis today?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "emerald-waves",
+      "hook": "Why didn’t LTCM’s collapse ruin the entire financial system?"
+    },
+    {
+      "plan_id": "psychology-20261206T1300Z",
+      "channel": "psychology",
+      "topic": "Why willpower isn’t the limited resource you think it is",
+      "title": "Willpower myth debunked: why it's not a limited resource",
+      "video_id": "CF14ODoURoQ",
+      "url": "https://www.youtube.com/shorts/CF14ODoURoQ",
+      "publish_at": "2026-12-06T13:00:00Z",
+      "comment_text": "Which habit helps you protect your willpower the most?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "yellow-grid",
+      "hook": "Willpower is a finite tank you can empty?"
     }
   ]
 }
