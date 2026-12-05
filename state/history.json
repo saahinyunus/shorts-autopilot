@@ -1437,7 +1437,7 @@
       "url": "https://www.youtube.com/shorts/v7vXM5lVquc",
       "publish_at": "2026-12-05T13:00:00Z",
       "comment_text": "Which warning sign would you notice first in a price surge?",
-      "comment_id": "",
+      "comment_id": "Ugwvy1cXo-Q1KzC5xsR4AaABAg",
       "format": "spot_the_signs",
       "theme": "teal-rings",
       "hook": "Why did a loaf of bread cost a trillion marks overnight?"
@@ -1451,7 +1451,7 @@
       "url": "https://www.youtube.com/shorts/DX_pGUrqDrM",
       "publish_at": "2026-12-05T13:00:00Z",
       "comment_text": "Which study method has helped you remember information better: visuals alone or a mix?",
-      "comment_id": "",
+      "comment_id": "UgwXB6-E2BD5yCK-6114AaABAg",
       "format": "before_after",
       "theme": "rose-waves",
       "hook": "Do visual learners really ace everything?"
@@ -1567,6 +1567,34 @@
       "format": "true_story",
       "theme": "amber-dots",
       "hook": "Ever wonder why you think you're brilliant?"
+    },
+    {
+      "plan_id": "money-20261208T0000Z",
+      "channel": "money",
+      "topic": "Consumer credit‑card interest before vs after the 2020 pandemic",
+      "title": "Credit Card APR Jump After 2020 – Spot the Warning Signs",
+      "video_id": "qUwdX8BMG8w",
+      "url": "https://www.youtube.com/shorts/qUwdX8BMG8w",
+      "publish_at": "2026-12-08T00:00:00Z",
+      "comment_text": "Which sign on your statement tells you rates are rising?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "teal-rings",
+      "hook": "Your credit card rate exploded in 2021?"
+    },
+    {
+      "plan_id": "psychology-20261208T0000Z",
+      "channel": "psychology",
+      "topic": "Why doing a favor makes you like the requester more – the Ben Franklin effect explained",
+      "title": "Ben Franklin effect: why doing favors makes you like them more",
+      "video_id": "qd7_HYAyeME",
+      "url": "https://www.youtube.com/shorts/qd7_HYAyeME",
+      "publish_at": "2026-12-08T00:00:00Z",
+      "comment_text": "Which of the three signs have you noticed after helping someone?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "rose-waves",
+      "hook": "Why does doing a favor make you like them more?"
     }
   ]
 }
