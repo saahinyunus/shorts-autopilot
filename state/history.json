@@ -1409,7 +1409,7 @@
       "url": "https://www.youtube.com/shorts/WUZNCvUokJY",
       "publish_at": "2026-12-05T00:00:00Z",
       "comment_text": "Which rule change from the S&L era do you think matters most today?",
-      "comment_id": "",
+      "comment_id": "UgwCMxAKYkqpofziNuF4AaABAg",
       "format": "common_mistake",
       "theme": "lime-diagonal",
       "hook": "Why did the 1990s S&L crash rewrite banking?"
@@ -1423,7 +1423,7 @@
       "url": "https://www.youtube.com/shorts/HBM1IPlULvU",
       "publish_at": "2026-12-05T00:00:00Z",
       "comment_text": "Do you ever notice forgetting details after taking notes?",
-      "comment_id": "",
+      "comment_id": "Ugz4VBwArz4CiLDMETJ4AaABAg",
       "format": "spot_the_signs",
       "theme": "amber-dots",
       "hook": "Why writing things down can hurt your memory?"
@@ -1539,6 +1539,34 @@
       "format": "common_mistake",
       "theme": "violet-rings",
       "hook": "Why does bad news haunt you forever?"
+    },
+    {
+      "plan_id": "money-20261207T1300Z",
+      "channel": "money",
+      "topic": "Before and after: 2008 Quantitative Easing’s impact on mortgage rates",
+      "title": "2008 QE and mortgage rates: the hidden cost",
+      "video_id": "sTJDT9-cFOc",
+      "url": "https://www.youtube.com/shorts/sTJDT9-cFOc",
+      "publish_at": "2026-12-07T13:00:00Z",
+      "comment_text": "Which hidden cost of the 2008 QE surprised you the most?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "lime-diagonal",
+      "hook": "Did the Fed’s 2008 QE really crush mortgage rates?"
+    },
+    {
+      "plan_id": "psychology-20261207T1300Z",
+      "channel": "psychology",
+      "topic": "The Dunning‑Kruger effect study reveals why low performers overestimate ability",
+      "title": "Dunning-Kruger Explained: Why You Overestimate Your Brilliance",
+      "video_id": "pP2KLoZkiUM",
+      "url": "https://www.youtube.com/shorts/pP2KLoZkiUM",
+      "publish_at": "2026-12-07T13:00:00Z",
+      "comment_text": "Which one feels more accurate: feeling confident or measuring skill?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "amber-dots",
+      "hook": "Ever wonder why you think you're brilliant?"
     }
   ]
 }
