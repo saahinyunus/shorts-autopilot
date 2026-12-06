@@ -1465,7 +1465,7 @@
       "url": "https://www.youtube.com/shorts/-FCIR3N-Lak",
       "publish_at": "2026-12-06T00:00:00Z",
       "comment_text": "Which part of the bubble’s aftermath surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgwlTCBEefM50lHvN4R4AaABAg",
       "format": "true_story",
       "theme": "gold-dots",
       "hook": "Why did Japan’s 1990s crash shatter the world’s economy?"
@@ -1479,7 +1479,7 @@
       "url": "https://www.youtube.com/shorts/y3apew6UEXA",
       "publish_at": "2026-12-06T00:00:00Z",
       "comment_text": "Which everyday choice have you ever re-justified after the fact?",
-      "comment_id": "",
+      "comment_id": "UgwDLobleC5arNFd3YF4AaABAg",
       "format": "study_or_experiment",
       "theme": "sky-diagonal",
       "hook": "Why do you love the option you chose?"
@@ -1595,6 +1595,34 @@
       "format": "spot_the_signs",
       "theme": "rose-waves",
       "hook": "Why does doing a favor make you like them more?"
+    },
+    {
+      "plan_id": "money-20261208T1300Z",
+      "channel": "money",
+      "topic": "Most Borrowers Forget to Factor Compounding in Loan Payments",
+      "title": "Compound interest trap in mortgages – hidden cost explained",
+      "video_id": "hI-1l2-EHVY",
+      "url": "https://www.youtube.com/shorts/hI-1l2-EHVY",
+      "publish_at": "2026-12-08T13:00:00Z",
+      "comment_text": "Did you ever notice your mortgage balance growing faster than expected?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "gold-dots",
+      "hook": "Why do most borrowers miss the hidden cost?"
+    },
+    {
+      "plan_id": "psychology-20261208T1300Z",
+      "channel": "psychology",
+      "topic": "Before and after: How the self‑serving bias colors your successes and failures",
+      "title": "Self-Serving Bias: Why You Own Wins and Dodge Losses",
+      "video_id": "rJBjrmBQ8OE",
+      "url": "https://www.youtube.com/shorts/rJBjrmBQ8OE",
+      "publish_at": "2026-12-08T13:00:00Z",
+      "comment_text": "When was the last time you blamed luck for a failure?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "sky-diagonal",
+      "hook": "Why do you claim every win is yours?"
     }
   ]
 }
