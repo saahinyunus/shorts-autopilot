@@ -1493,7 +1493,7 @@
       "url": "https://www.youtube.com/shorts/91q6z34GW7g",
       "publish_at": "2026-12-06T13:00:00Z",
       "comment_text": "Do you think a single hedge fund could still trigger a global crisis today?",
-      "comment_id": "",
+      "comment_id": "Ugyx7xN-ZpwXI_jdnTR4AaABAg",
       "format": "myth_vs_reality",
       "theme": "emerald-waves",
       "hook": "Why didn’t LTCM’s collapse ruin the entire financial system?"
@@ -1507,7 +1507,7 @@
       "url": "https://www.youtube.com/shorts/CF14ODoURoQ",
       "publish_at": "2026-12-06T13:00:00Z",
       "comment_text": "Which habit helps you protect your willpower the most?",
-      "comment_id": "",
+      "comment_id": "Ugzj9Z-Z_m6iv3l2DO14AaABAg",
       "format": "myth_vs_reality",
       "theme": "yellow-grid",
       "hook": "Willpower is a finite tank you can empty?"
@@ -1623,6 +1623,34 @@
       "format": "before_after",
       "theme": "sky-diagonal",
       "hook": "Why do you claim every win is yours?"
+    },
+    {
+      "plan_id": "money-20261209T0000Z",
+      "channel": "money",
+      "topic": "The 1857 Panic: How a railroad failure triggered a nationwide banking collapse",
+      "title": "1857 Panic: How One Railroad Collapse Crashed America’s Banks",
+      "video_id": "s0VS_kPJdEU",
+      "url": "https://www.youtube.com/shorts/s0VS_kPJdEU",
+      "publish_at": "2026-12-09T00:00:00Z",
+      "comment_text": "Which part of the collapse chain surprised you the most?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "emerald-waves",
+      "hook": "Why did one railroad collapse wreck America’s banks?"
+    },
+    {
+      "plan_id": "psychology-20261209T0000Z",
+      "channel": "psychology",
+      "topic": "Spot the signs of the illusion of control in everyday decisions",
+      "title": "Illusion of control signs you miss in daily choices",
+      "video_id": "2hcXupkUGd0",
+      "url": "https://www.youtube.com/shorts/2hcXupkUGd0",
+      "publish_at": "2026-12-09T00:00:00Z",
+      "comment_text": "Which everyday decision made you feel most in control, even if it was random?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "yellow-grid",
+      "hook": "Do you really control your choices?"
     }
   ]
 }
