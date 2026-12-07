@@ -1521,7 +1521,7 @@
       "url": "https://www.youtube.com/shorts/5Jaj7y4-8p4",
       "publish_at": "2026-12-07T00:00:00Z",
       "comment_text": "Did you ever think an ATM could actually increase your bank visits?",
-      "comment_id": "",
+      "comment_id": "UgxSIr6M06Hgb1JWz4p4AaABAg",
       "format": "before_after",
       "theme": "mint-grid",
       "hook": "Did banks ever lose customers to ATMs?"
@@ -1535,7 +1535,7 @@
       "url": "https://www.youtube.com/shorts/FGwnHkh-rOA",
       "publish_at": "2026-12-07T00:00:00Z",
       "comment_text": "Do you notice bad headlines lingering longer than good ones?",
-      "comment_id": "",
+      "comment_id": "Ugyh8CLA7WXKoRVrjPl4AaABAg",
       "format": "common_mistake",
       "theme": "violet-rings",
       "hook": "Why does bad news haunt you forever?"
@@ -1651,6 +1651,34 @@
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Do you really control your choices?"
+    },
+    {
+      "plan_id": "money-20261209T1300Z",
+      "channel": "money",
+      "topic": "Why the South Sea Bubble isn’t the first stock market crash myth",
+      "title": "South Sea Bubble vs 1929 Collapse: The True First Market Crash",
+      "video_id": "e_dUu6r-5Ic",
+      "url": "https://www.youtube.com/shorts/e_dUu6r-5Ic",
+      "publish_at": "2026-12-09T13:00:00Z",
+      "comment_text": "Which crash reshaped investing more: tulip mania or 1929?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "mint-grid",
+      "hook": "Why do people call the South Sea Bubble the first crash?"
+    },
+    {
+      "plan_id": "psychology-20261209T1300Z",
+      "channel": "psychology",
+      "topic": "How your choices differ under stress versus calm conditions",
+      "title": "Stress vs Calm: How Decisions Change",
+      "video_id": "20igqzfeutw",
+      "url": "https://www.youtube.com/shorts/20igqzfeutw",
+      "publish_at": "2026-12-09T13:00:00Z",
+      "comment_text": "Do you notice you choose fewer options when stressed?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "violet-rings",
+      "hook": "Stress makes you a reckless decision-maker?"
     }
   ]
 }
