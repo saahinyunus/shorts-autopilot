@@ -1549,7 +1549,7 @@
       "url": "https://www.youtube.com/shorts/sTJDT9-cFOc",
       "publish_at": "2026-12-07T13:00:00Z",
       "comment_text": "Which hidden cost of the 2008 QE surprised you the most?",
-      "comment_id": "",
+      "comment_id": "Ugz-TYxjHprbmsmcIml4AaABAg",
       "format": "common_mistake",
       "theme": "lime-diagonal",
       "hook": "Did the Fed’s 2008 QE really crush mortgage rates?"
@@ -1563,7 +1563,7 @@
       "url": "https://www.youtube.com/shorts/pP2KLoZkiUM",
       "publish_at": "2026-12-07T13:00:00Z",
       "comment_text": "Which one feels more accurate: feeling confident or measuring skill?",
-      "comment_id": "",
+      "comment_id": "Ugy-13Rh96nSHX3VgHt4AaABAg",
       "format": "true_story",
       "theme": "amber-dots",
       "hook": "Ever wonder why you think you're brilliant?"
@@ -1679,6 +1679,34 @@
       "format": "myth_vs_reality",
       "theme": "violet-rings",
       "hook": "Stress makes you a reckless decision-maker?"
+    },
+    {
+      "plan_id": "money-20261210T0000Z",
+      "channel": "money",
+      "topic": "Why the belief that high‑interest credit cards are always bad is wrong",
+      "title": "Why high-interest credit cards aren’t always a trap",
+      "video_id": "Ak3BP0LxyjY",
+      "url": "https://www.youtube.com/shorts/Ak3BP0LxyjY",
+      "publish_at": "2026-12-10T00:00:00Z",
+      "comment_text": "What’s the biggest surprise you learned about credit card interest?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "lime-diagonal",
+      "hook": "Credit cards are always a financial death trap?"
+    },
+    {
+      "plan_id": "psychology-20261210T0000Z",
+      "channel": "psychology",
+      "topic": "Before and after: How the IKEA effect changes the value you place on self‑assembled goods",
+      "title": "IKEA effect: why DIY items feel twice as valuable",
+      "video_id": "PKORfraraK8",
+      "url": "https://www.youtube.com/shorts/PKORfraraK8",
+      "publish_at": "2026-12-10T00:00:00Z",
+      "comment_text": "Which DIY project makes you feel the most proud?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "amber-dots",
+      "hook": "Why does building your own shelf feel priceless?"
     }
   ]
 }

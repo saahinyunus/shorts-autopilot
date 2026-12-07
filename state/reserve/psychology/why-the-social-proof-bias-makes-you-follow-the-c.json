@@ -1,0 +1,136 @@
+{
+  "topic": "Why the social proof bias makes you follow the crowd, even when wrong",
+  "script": {
+    "title": "Social proof bias: why the crowd overrides your gut",
+    "hook": "Why does everyone’s opinion feel louder than your gut?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why does everyone’s opinion feel louder than your gut?",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why does everyone’s opinion feel louder",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "Our brains treat others’ actions as safety cues.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 0.0,
+          "prefix": "",
+          "suffix": "",
+          "label": "Safety cues"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "Asch showed about seventy-five percent conform to an obviously wrong majority.",
+        "duration_estimate": 6.0,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "ASCH CONFORMITY STUDY",
+          "highlight_text": "75% conformity",
+          "is_redacted": false
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 4,
+        "text": "That’s social proof bias: we mimic what seems popular.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "MYTH",
+          "statement": "Crowds are always right",
+          "tone": "BAD"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 5,
+        "text": "It likely helped ancestors stay safe by copying group members who seemed to know danger.",
+        "duration_estimate": 5.2,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "UP",
+          "label": "EVOLUTIONARY SAFETY SIGNALS"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 6,
+        "text": "Today it can push you toward poor decisions.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Ancient danger",
+          "left_value": "high",
+          "right_label": "Modern choices",
+          "right_value": "low",
+          "winner": "LEFT"
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 7,
+        "text": "Notice when you check a five-star review first.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Five-star review check",
+          "subtext": ""
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 8,
+        "text": "Search results often show that many five-star reviews are promotional.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "SEARCH",
+          "query_text": "authentic reviews vs fake",
+          "result_headline": "Many five-star reviews are promotional"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 9,
+        "text": "Now you know why the herd pulls you in:",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Now you know why the herd pulls you in:",
+          "subtext": ""
+        },
+        "sfx": "sub_drop"
+      }
+    ],
+    "loop_transition_text": "Now you know why the herd pulls you in:",
+    "description": "Why does everyone’s opinion feel louder than your gut? Discover the social proof bias that drives you to follow the crowd. Learn how this ancient safety mechanism can mislead modern choices.\n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "social proof bias",
+      "conformity experiments",
+      "asch conformity",
+      "crowd influence",
+      "psychology short",
+      "human behavior",
+      "decision making bias",
+      "social influence"
+    ],
+    "comment_question": "Have you ever followed a crowd and later realized it was the wrong move?",
+    "sources": [
+      "Solomon Asch, 1950s conformity experiments",
+      "U.S. National Institute of Mental Health, social cognition overview"
+    ],
+    "review_notes": [
+      "FIXED: Scene 5: \"It helped ancestors avoid predators, assuming the crowd knows danger.\" (No empirical evidence supports that social proof evolved specifically to avoid predators.)",
+      "FIXED: Scene 8: \"Most 5-star reviews are marketing.\" (The statement cites a specific statistic that is not supported by a verifiable study.)"
+    ]
+  }
+}
