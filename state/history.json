@@ -1577,7 +1577,7 @@
       "url": "https://www.youtube.com/shorts/qUwdX8BMG8w",
       "publish_at": "2026-12-08T00:00:00Z",
       "comment_text": "Which sign on your statement tells you rates are rising?",
-      "comment_id": "",
+      "comment_id": "UgzqLgDimFkW2EFvtah4AaABAg",
       "format": "spot_the_signs",
       "theme": "teal-rings",
       "hook": "Your credit card rate exploded in 2021?"
@@ -1591,7 +1591,7 @@
       "url": "https://www.youtube.com/shorts/qd7_HYAyeME",
       "publish_at": "2026-12-08T00:00:00Z",
       "comment_text": "Which of the three signs have you noticed after helping someone?",
-      "comment_id": "",
+      "comment_id": "Ugy2RW9gfp9r7jQfTpx4AaABAg",
       "format": "spot_the_signs",
       "theme": "rose-waves",
       "hook": "Why does doing a favor make you like them more?"
@@ -1707,6 +1707,34 @@
       "format": "common_mistake",
       "theme": "amber-dots",
       "hook": "Why does building your own shelf feel priceless?"
+    },
+    {
+      "plan_id": "money-20261210T1300Z",
+      "channel": "money",
+      "topic": "How to spot hidden currency devaluation signs before the market reacts",
+      "title": "How to Spot Hidden Currency Devaluation Signs Before the Market Reacts",
+      "video_id": "jRXqBu1SwWg",
+      "url": "https://www.youtube.com/shorts/jRXqBu1SwWg",
+      "publish_at": "2026-12-10T13:00:00Z",
+      "comment_text": "Which of these devaluation signs have you noticed lately?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "teal-rings",
+      "hook": "Why your wallet feels lighter today?"
+    },
+    {
+      "plan_id": "psychology-20261210T1300Z",
+      "channel": "psychology",
+      "topic": "Why the sunk cost fallacy keeps you stuck in bad decisions",
+      "title": "Why you keep paying for a losing habit – sunk cost fallacy explained",
+      "video_id": "6P4IqJ4Dsvs",
+      "url": "https://www.youtube.com/shorts/6P4IqJ4Dsvs",
+      "publish_at": "2026-12-10T13:00:00Z",
+      "comment_text": "Which sunk cost have you finally let go of?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "rose-waves",
+      "hook": "Why do you keep paying for a losing habit?"
     }
   ]
 }
