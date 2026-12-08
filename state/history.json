@@ -1605,7 +1605,7 @@
       "url": "https://www.youtube.com/shorts/hI-1l2-EHVY",
       "publish_at": "2026-12-08T13:00:00Z",
       "comment_text": "Did you ever notice your mortgage balance growing faster than expected?",
-      "comment_id": "",
+      "comment_id": "UgwTTER3g19OHGnUVtt4AaABAg",
       "format": "true_story",
       "theme": "gold-dots",
       "hook": "Why do most borrowers miss the hidden cost?"
@@ -1619,7 +1619,7 @@
       "url": "https://www.youtube.com/shorts/rJBjrmBQ8OE",
       "publish_at": "2026-12-08T13:00:00Z",
       "comment_text": "When was the last time you blamed luck for a failure?",
-      "comment_id": "",
+      "comment_id": "UgyK95z9Zgo9zdknnF54AaABAg",
       "format": "before_after",
       "theme": "sky-diagonal",
       "hook": "Why do you claim every win is yours?"
@@ -1735,6 +1735,34 @@
       "format": "true_story",
       "theme": "rose-waves",
       "hook": "Why do you keep paying for a losing habit?"
+    },
+    {
+      "plan_id": "money-20261211T0000Z",
+      "channel": "money",
+      "topic": "Gold isn’t a guaranteed hedge against inflation – the real performance data",
+      "title": "Gold vs inflation: why the hedge myth fails",
+      "video_id": "kaca21XK32A",
+      "url": "https://www.youtube.com/shorts/kaca21XK32A",
+      "publish_at": "2026-12-11T00:00:00Z",
+      "comment_text": "Do you think gold is a safe inflation hedge?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "gold-dots",
+      "hook": "Gold protects your money from inflation, right?"
+    },
+    {
+      "plan_id": "psychology-20261211T0000Z",
+      "channel": "psychology",
+      "topic": "The sleeper effect study: why messages gain credibility over time",
+      "title": "Sleeper Effect Explained: Why Forgotten Arguments Gain Credibility",
+      "video_id": "5xu1fVDgc10",
+      "url": "https://www.youtube.com/shorts/5xu1fVDgc10",
+      "publish_at": "2026-12-11T00:00:00Z",
+      "comment_text": "Have you ever noticed a forgotten tip suddenly feeling more true?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "sky-diagonal",
+      "hook": "Why do forgotten arguments suddenly sound convincing?"
     }
   ]
 }
