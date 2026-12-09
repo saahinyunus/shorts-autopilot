@@ -1633,7 +1633,7 @@
       "url": "https://www.youtube.com/shorts/s0VS_kPJdEU",
       "publish_at": "2026-12-09T00:00:00Z",
       "comment_text": "Which part of the collapse chain surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgyWvij7dusbBy2C2W14AaABAg",
       "format": "myth_vs_reality",
       "theme": "emerald-waves",
       "hook": "Why did one railroad collapse wreck America’s banks?"
@@ -1647,7 +1647,7 @@
       "url": "https://www.youtube.com/shorts/2hcXupkUGd0",
       "publish_at": "2026-12-09T00:00:00Z",
       "comment_text": "Which everyday decision made you feel most in control, even if it was random?",
-      "comment_id": "",
+      "comment_id": "UgwKvgpZH8sFidgj7ph4AaABAg",
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Do you really control your choices?"
@@ -1763,6 +1763,62 @@
       "format": "study_or_experiment",
       "theme": "sky-diagonal",
       "hook": "Why do forgotten arguments suddenly sound convincing?"
+    },
+    {
+      "plan_id": "money-20261211T1300Z",
+      "channel": "money",
+      "topic": "The 1914 Bank Holiday that Stabilized the U.S. Money Supply",
+      "title": "1914 Bank Holiday: How a Four-Day Pause Saved the U.S. Money Supply",
+      "video_id": "iQ9suF7hQ0Y",
+      "url": "https://www.youtube.com/shorts/iQ9suF7hQ0Y",
+      "publish_at": "2026-12-11T13:00:00Z",
+      "comment_text": "Which historic pause would you trust to calm a modern financial panic?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "emerald-waves",
+      "hook": "Why did a single holiday freeze America’s money?"
+    },
+    {
+      "plan_id": "money-20261212T0000Z",
+      "channel": "money",
+      "topic": "Higher wages don’t always mean higher purchasing power",
+      "title": "Higher wages vs buying power: why $70k feels poorer",
+      "video_id": "5KX2mFqopjQ",
+      "url": "https://www.youtube.com/shorts/5KX2mFqopjQ",
+      "publish_at": "2026-12-12T00:00:00Z",
+      "comment_text": "Do you think your salary keeps up with everyday costs?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "mint-grid",
+      "hook": "Why a seventy-thousand dollar salary feels poorer today?"
+    },
+    {
+      "plan_id": "psychology-20261211T1300Z",
+      "channel": "psychology",
+      "topic": "How a 1960s music exposure study shaped our song preferences",
+      "title": "Mere exposure effect: How 1960s music still shapes your taste",
+      "video_id": "8DRso0ZUnYg",
+      "url": "https://www.youtube.com/shorts/8DRso0ZUnYg",
+      "publish_at": "2026-12-11T13:00:00Z",
+      "comment_text": "Which everyday moment makes you realize a song suddenly feels more likable?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "yellow-grid",
+      "hook": "Why does a single 1960s song haunt your playlists?"
+    },
+    {
+      "plan_id": "psychology-20261212T0000Z",
+      "channel": "psychology",
+      "topic": "Too many choices vs few choices – why options overload kills decisions",
+      "title": "Why Too Many Choices Paralyze You – Decision Overload Explained",
+      "video_id": "GnStwGPlhRY",
+      "url": "https://www.youtube.com/shorts/GnStwGPlhRY",
+      "publish_at": "2026-12-12T00:00:00Z",
+      "comment_text": "Do you notice you freeze when faced with too many options?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "violet-rings",
+      "hook": "Who would choose a menu with a hundred items?"
     }
   ]
 }
