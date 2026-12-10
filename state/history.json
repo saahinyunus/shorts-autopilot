@@ -1847,6 +1847,34 @@
       "format": "myth_vs_reality",
       "theme": "amber-dots",
       "hook": "Why can you hear your name in a noisy room?"
+    },
+    {
+      "plan_id": "money-20261213T0000Z",
+      "channel": "money",
+      "topic": "Spot the hidden signs of price bundling in retail promotions",
+      "title": "Hidden price bundling signs retailers use – spot the extra cost",
+      "video_id": "AErlcZ7i7ZE",
+      "url": "https://www.youtube.com/shorts/AErlcZ7i7ZE",
+      "publish_at": "2026-12-13T00:00:00Z",
+      "comment_text": "Which hidden bundle have you caught in a store?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "teal-rings",
+      "hook": "Why retailers love hidden bundles?"
+    },
+    {
+      "plan_id": "psychology-20261213T0000Z",
+      "channel": "psychology",
+      "topic": "Why reading aloud doesn’t actually improve memory: the myth explained",
+      "title": "Reading aloud memory myth explained – why it doesn’t work",
+      "video_id": "NE4H-f38EZI",
+      "url": "https://www.youtube.com/shorts/NE4H-f38EZI",
+      "publish_at": "2026-12-13T00:00:00Z",
+      "comment_text": "Which memory tip works best for you: self-quiz or rereading?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "rose-waves",
+      "hook": "Reading aloud boosts your memory, right?"
     }
   ]
 }
