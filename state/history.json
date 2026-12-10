@@ -1661,7 +1661,7 @@
       "url": "https://www.youtube.com/shorts/e_dUu6r-5Ic",
       "publish_at": "2026-12-09T13:00:00Z",
       "comment_text": "Which crash reshaped investing more: tulip mania or 1929?",
-      "comment_id": "",
+      "comment_id": "UgzmwC2EsPVXxx1OhmV4AaABAg",
       "format": "before_after",
       "theme": "mint-grid",
       "hook": "Why do people call the South Sea Bubble the first crash?"
@@ -1675,7 +1675,7 @@
       "url": "https://www.youtube.com/shorts/20igqzfeutw",
       "publish_at": "2026-12-09T13:00:00Z",
       "comment_text": "Do you notice you choose fewer options when stressed?",
-      "comment_id": "",
+      "comment_id": "UgzET-IMa31Pts2JxgR4AaABAg",
       "format": "myth_vs_reality",
       "theme": "violet-rings",
       "hook": "Stress makes you a reckless decision-maker?"
@@ -1689,7 +1689,7 @@
       "url": "https://www.youtube.com/shorts/Ak3BP0LxyjY",
       "publish_at": "2026-12-10T00:00:00Z",
       "comment_text": "What’s the biggest surprise you learned about credit card interest?",
-      "comment_id": "",
+      "comment_id": "UgwUpPnJQMaCid8XEt94AaABAg",
       "format": "common_mistake",
       "theme": "lime-diagonal",
       "hook": "Credit cards are always a financial death trap?"
@@ -1703,7 +1703,7 @@
       "url": "https://www.youtube.com/shorts/PKORfraraK8",
       "publish_at": "2026-12-10T00:00:00Z",
       "comment_text": "Which DIY project makes you feel the most proud?",
-      "comment_id": "",
+      "comment_id": "UgxwtjixMStCzKcj6Q14AaABAg",
       "format": "common_mistake",
       "theme": "amber-dots",
       "hook": "Why does building your own shelf feel priceless?"
@@ -1819,6 +1819,34 @@
       "format": "before_after",
       "theme": "violet-rings",
       "hook": "Who would choose a menu with a hundred items?"
+    },
+    {
+      "plan_id": "money-20261212T1300Z",
+      "channel": "money",
+      "topic": "Why rent often rises slower than inflation – the hidden truth",
+      "title": "Why rent rises slower than inflation – the hidden truth",
+      "video_id": "Ullu2cl8Fsc",
+      "url": "https://www.youtube.com/shorts/Ullu2cl8Fsc",
+      "publish_at": "2026-12-12T13:00:00Z",
+      "comment_text": "What’s the biggest rent surprise you’ve experienced?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "lime-diagonal",
+      "hook": "Why does rent barely outrun inflation?"
+    },
+    {
+      "plan_id": "psychology-20261212T1300Z",
+      "channel": "psychology",
+      "topic": "The cocktail party effect: how your brain isolates a single voice in noise",
+      "title": "Cocktail party effect: why you hear your name in noise",
+      "video_id": "xGeASvWGKNU",
+      "url": "https://www.youtube.com/shorts/xGeASvWGKNU",
+      "publish_at": "2026-12-12T13:00:00Z",
+      "comment_text": "What’s the most surprising sound you’ve ever picked out in a crowd?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "amber-dots",
+      "hook": "Why can you hear your name in a noisy room?"
     }
   ]
 }
