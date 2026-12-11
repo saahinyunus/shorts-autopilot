@@ -1717,7 +1717,7 @@
       "url": "https://www.youtube.com/shorts/jRXqBu1SwWg",
       "publish_at": "2026-12-10T13:00:00Z",
       "comment_text": "Which of these devaluation signs have you noticed lately?",
-      "comment_id": "",
+      "comment_id": "UgxpavkdC5LmXkKQduB4AaABAg",
       "format": "spot_the_signs",
       "theme": "teal-rings",
       "hook": "Why your wallet feels lighter today?"
@@ -1731,7 +1731,7 @@
       "url": "https://www.youtube.com/shorts/6P4IqJ4Dsvs",
       "publish_at": "2026-12-10T13:00:00Z",
       "comment_text": "Which sunk cost have you finally let go of?",
-      "comment_id": "",
+      "comment_id": "UgzTt3AhWsJ0lu0D8314AaABAg",
       "format": "true_story",
       "theme": "rose-waves",
       "hook": "Why do you keep paying for a losing habit?"
@@ -1745,7 +1745,7 @@
       "url": "https://www.youtube.com/shorts/kaca21XK32A",
       "publish_at": "2026-12-11T00:00:00Z",
       "comment_text": "Do you think gold is a safe inflation hedge?",
-      "comment_id": "",
+      "comment_id": "UgwS_bzEJ-b8ZJsE5Tt4AaABAg",
       "format": "myth_vs_reality",
       "theme": "gold-dots",
       "hook": "Gold protects your money from inflation, right?"
@@ -1759,7 +1759,7 @@
       "url": "https://www.youtube.com/shorts/5xu1fVDgc10",
       "publish_at": "2026-12-11T00:00:00Z",
       "comment_text": "Have you ever noticed a forgotten tip suddenly feeling more true?",
-      "comment_id": "",
+      "comment_id": "UgxnQRhsapk6aHl9lp14AaABAg",
       "format": "study_or_experiment",
       "theme": "sky-diagonal",
       "hook": "Why do forgotten arguments suddenly sound convincing?"
@@ -1875,6 +1875,34 @@
       "format": "common_mistake",
       "theme": "rose-waves",
       "hook": "Reading aloud boosts your memory, right?"
+    },
+    {
+      "plan_id": "money-20261213T1300Z",
+      "channel": "money",
+      "topic": "Before and after the Euro’s debut: price rounding and consumer perception",
+      "title": "Why the Euro Didn't Inflate Prices Overnight",
+      "video_id": "ZeclgyilrHA",
+      "url": "https://www.youtube.com/shorts/ZeclgyilrHA",
+      "publish_at": "2026-12-13T13:00:00Z",
+      "comment_text": "Did you ever notice a price change after the euro launch?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "gold-dots",
+      "hook": "Did the Euro really make every price round up?"
+    },
+    {
+      "plan_id": "psychology-20261213T1300Z",
+      "channel": "psychology",
+      "topic": "The true story of the 1970s \"Stanford Cardiac Stress\" study that revealed how stress impairs memory",
+      "title": "Why Stanford Stress Test Erased Memories (1976 Study)",
+      "video_id": "3IBS_cT-lP0",
+      "url": "https://www.youtube.com/shorts/3IBS_cT-lP0",
+      "publish_at": "2026-12-13T13:00:00Z",
+      "comment_text": "Which stress-triggered memory slip have you noticed most often?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "sky-diagonal",
+      "hook": "Why does a simple math test ruin your memory?"
     }
   ]
 }
