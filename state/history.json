@@ -1773,7 +1773,7 @@
       "url": "https://www.youtube.com/shorts/iQ9suF7hQ0Y",
       "publish_at": "2026-12-11T13:00:00Z",
       "comment_text": "Which historic pause would you trust to calm a modern financial panic?",
-      "comment_id": "",
+      "comment_id": "Ugyf3afxdBVilfiYXlx4AaABAg",
       "format": "true_story",
       "theme": "emerald-waves",
       "hook": "Why did a single holiday freeze America’s money?"
@@ -1801,7 +1801,7 @@
       "url": "https://www.youtube.com/shorts/8DRso0ZUnYg",
       "publish_at": "2026-12-11T13:00:00Z",
       "comment_text": "Which everyday moment makes you realize a song suddenly feels more likable?",
-      "comment_id": "",
+      "comment_id": "Ugw4756_-5LQdw3GJAR4AaABAg",
       "format": "spot_the_signs",
       "theme": "yellow-grid",
       "hook": "Why does a single 1960s song haunt your playlists?"
@@ -1903,6 +1903,34 @@
       "format": "true_story",
       "theme": "sky-diagonal",
       "hook": "Why does a simple math test ruin your memory?"
+    },
+    {
+      "plan_id": "money-20261214T0000Z",
+      "channel": "money",
+      "topic": "Before and after: How the Euro’s launch changed price rounding for everyday goods",
+      "title": "Euro launch reshaped price rounding – before vs after",
+      "video_id": "DyYO-N5n12o",
+      "url": "https://www.youtube.com/shorts/DyYO-N5n12o",
+      "publish_at": "2026-12-14T00:00:00Z",
+      "comment_text": "Did you notice price changes in your own shopping after the euro?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "emerald-waves",
+      "hook": "Did the euro erase the penny?"
+    },
+    {
+      "plan_id": "psychology-20261214T0000Z",
+      "channel": "psychology",
+      "topic": "Common mistake: making big purchases while hungry skews your choices",
+      "title": "Why hunger makes you splurge on big purchases",
+      "video_id": "98i9j19Oo60",
+      "url": "https://www.youtube.com/shorts/98i9j19Oo60",
+      "publish_at": "2026-12-14T00:00:00Z",
+      "comment_text": "Have you ever noticed a pricey purchase right after a meal?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "yellow-grid",
+      "hook": "Why does a growling stomach make you splurge?"
     }
   ]
 }
