@@ -1787,7 +1787,7 @@
       "url": "https://www.youtube.com/shorts/5KX2mFqopjQ",
       "publish_at": "2026-12-12T00:00:00Z",
       "comment_text": "Do you think your salary keeps up with everyday costs?",
-      "comment_id": "",
+      "comment_id": "UgxEsEesrSLmtoLfiiR4AaABAg",
       "format": "before_after",
       "theme": "mint-grid",
       "hook": "Why a seventy-thousand dollar salary feels poorer today?"
@@ -1815,7 +1815,7 @@
       "url": "https://www.youtube.com/shorts/GnStwGPlhRY",
       "publish_at": "2026-12-12T00:00:00Z",
       "comment_text": "Do you notice you freeze when faced with too many options?",
-      "comment_id": "",
+      "comment_id": "UgzE732OPMrJ7FlfgPd4AaABAg",
       "format": "before_after",
       "theme": "violet-rings",
       "hook": "Who would choose a menu with a hundred items?"
@@ -1931,6 +1931,34 @@
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Why does a growling stomach make you splurge?"
+    },
+    {
+      "plan_id": "money-20261214T1300Z",
+      "channel": "money",
+      "topic": "Why the belief that buying on credit always improves your credit score is wrong",
+      "title": "Credit cards don't instantly boost your score – the truth",
+      "video_id": "q3HKUruABK4",
+      "url": "https://www.youtube.com/shorts/q3HKUruABK4",
+      "publish_at": "2026-12-14T13:00:00Z",
+      "comment_text": "What’s the biggest surprise you learned about credit scores?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "mint-grid",
+      "hook": "Credit cards boost your score instantly?"
+    },
+    {
+      "plan_id": "psychology-20261214T1300Z",
+      "channel": "psychology",
+      "topic": "Before and after: How stress vs calm changes your decision making",
+      "title": "Stress vs Calm: How Decision Making Changes",
+      "video_id": "mdpEeQ3bv2o",
+      "url": "https://www.youtube.com/shorts/mdpEeQ3bv2o",
+      "publish_at": "2026-12-14T13:00:00Z",
+      "comment_text": "Which calm technique helps you make better choices?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "violet-rings",
+      "hook": "Stress hijacks your choices, calm restores them?"
     }
   ]
 }
