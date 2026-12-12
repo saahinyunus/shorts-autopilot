@@ -1959,6 +1959,34 @@
       "format": "before_after",
       "theme": "violet-rings",
       "hook": "Stress hijacks your choices, calm restores them?"
+    },
+    {
+      "plan_id": "money-20261215T0000Z",
+      "channel": "money",
+      "topic": "Spot the hidden traps in bank overdraft fees",
+      "title": "Hidden overdraft fee traps banks use every day",
+      "video_id": "zsvdf1PVSkw",
+      "url": "https://www.youtube.com/shorts/zsvdf1PVSkw",
+      "publish_at": "2026-12-15T00:00:00Z",
+      "comment_text": "Which hidden overdraft fee surprise shocked you the most?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "lime-diagonal",
+      "hook": "Why banks love to trap you with overdraft fees?"
+    },
+    {
+      "plan_id": "psychology-20261215T0000Z",
+      "channel": "psychology",
+      "topic": "Common mistake: trusting the familiarity heuristic over actual quality in product reviews",
+      "title": "Familiar brand bias costs you money – why you should trust ratings",
+      "video_id": "Jic2dvtUmnI",
+      "url": "https://www.youtube.com/shorts/Jic2dvtUmnI",
+      "publish_at": "2026-12-15T00:00:00Z",
+      "comment_text": "Which tip will you try first to beat brand bias when shopping?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "amber-dots",
+      "hook": "Why do you trust a familiar brand over better reviews?"
     }
   ]
 }
