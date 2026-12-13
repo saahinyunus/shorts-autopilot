@@ -1829,7 +1829,7 @@
       "url": "https://www.youtube.com/shorts/Ullu2cl8Fsc",
       "publish_at": "2026-12-12T13:00:00Z",
       "comment_text": "What’s the biggest rent surprise you’ve experienced?",
-      "comment_id": "",
+      "comment_id": "UgyG0wyzRJh-bXRW-5l4AaABAg",
       "format": "common_mistake",
       "theme": "lime-diagonal",
       "hook": "Why does rent barely outrun inflation?"
@@ -1843,7 +1843,7 @@
       "url": "https://www.youtube.com/shorts/xGeASvWGKNU",
       "publish_at": "2026-12-12T13:00:00Z",
       "comment_text": "What’s the most surprising sound you’ve ever picked out in a crowd?",
-      "comment_id": "",
+      "comment_id": "Ugx9OAU3QOnyDhOGYxR4AaABAg",
       "format": "myth_vs_reality",
       "theme": "amber-dots",
       "hook": "Why can you hear your name in a noisy room?"
@@ -1857,7 +1857,7 @@
       "url": "https://www.youtube.com/shorts/AErlcZ7i7ZE",
       "publish_at": "2026-12-13T00:00:00Z",
       "comment_text": "Which hidden bundle have you caught in a store?",
-      "comment_id": "",
+      "comment_id": "UgyCrWWeago8SNGt_s54AaABAg",
       "format": "spot_the_signs",
       "theme": "teal-rings",
       "hook": "Why retailers love hidden bundles?"
@@ -1871,7 +1871,7 @@
       "url": "https://www.youtube.com/shorts/NE4H-f38EZI",
       "publish_at": "2026-12-13T00:00:00Z",
       "comment_text": "Which memory tip works best for you: self-quiz or rereading?",
-      "comment_id": "",
+      "comment_id": "UgzpZ3fuU0HfCj5WSGJ4AaABAg",
       "format": "common_mistake",
       "theme": "rose-waves",
       "hook": "Reading aloud boosts your memory, right?"
@@ -1987,6 +1987,34 @@
       "format": "common_mistake",
       "theme": "amber-dots",
       "hook": "Why do you trust a familiar brand over better reviews?"
+    },
+    {
+      "plan_id": "money-20261215T1300Z",
+      "channel": "money",
+      "topic": "Why the belief that prices always adjust instantly is wrong",
+      "title": "Why prices don’t adjust instantly – the sticky truth",
+      "video_id": "VjLmmuiP7QQ",
+      "url": "https://www.youtube.com/shorts/VjLmmuiP7QQ",
+      "publish_at": "2026-12-15T13:00:00Z",
+      "comment_text": "Which price lag surprised you the most: oil shocks or menu-costs?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "teal-rings",
+      "hook": "Prices snap to new levels the instant demand shifts?"
+    },
+    {
+      "plan_id": "psychology-20261215T1300Z",
+      "channel": "psychology",
+      "topic": "Common mistake: trusting your gut feeling over statistical odds in decisions",
+      "title": "Gut feeling vs odds: why intuition fails the stats",
+      "video_id": "vMUqTTqh3rk",
+      "url": "https://www.youtube.com/shorts/vMUqTTqh3rk",
+      "publish_at": "2026-12-15T13:00:00Z",
+      "comment_text": "Which gut cue have you caught most often?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "rose-waves",
+      "hook": "Why does your gut betray the odds?"
     }
   ]
 }
