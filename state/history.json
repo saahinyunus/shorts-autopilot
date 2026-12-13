@@ -2015,6 +2015,34 @@
       "format": "spot_the_signs",
       "theme": "rose-waves",
       "hook": "Why does your gut betray the odds?"
+    },
+    {
+      "plan_id": "money-20261216T0000Z",
+      "channel": "money",
+      "topic": "How the 1985 Plaza Accord forced the dollar down and sent the yen soaring",
+      "title": "Plaza Accord 1985: Dollar Crash and Yen Surge Explained",
+      "video_id": "S5jKQmfneSU",
+      "url": "https://www.youtube.com/shorts/S5jKQmfneSU",
+      "publish_at": "2026-12-16T00:00:00Z",
+      "comment_text": "Did you ever notice how a forced currency move hurts everyone?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "gold-dots",
+      "hook": "Why did the dollar crash in 1985?"
+    },
+    {
+      "plan_id": "psychology-20261216T0000Z",
+      "channel": "psychology",
+      "topic": "Why the mirror‑neuron myth that we automatically empathize is wrong",
+      "title": "Mirror neuron myth: Why we don’t automatically empathize",
+      "video_id": "3v8mFFELqnM",
+      "url": "https://www.youtube.com/shorts/3v8mFFELqnM",
+      "publish_at": "2026-12-16T00:00:00Z",
+      "comment_text": "Which myth about mirror neurons surprised you the most?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "sky-diagonal",
+      "hook": "Do mirrors really copy your feelings?"
     }
   ]
 }
