@@ -1885,7 +1885,7 @@
       "url": "https://www.youtube.com/shorts/ZeclgyilrHA",
       "publish_at": "2026-12-13T13:00:00Z",
       "comment_text": "Did you ever notice a price change after the euro launch?",
-      "comment_id": "",
+      "comment_id": "UgytS_SMeyMRgYx1L9p4AaABAg",
       "format": "myth_vs_reality",
       "theme": "gold-dots",
       "hook": "Did the Euro really make every price round up?"
@@ -1899,7 +1899,7 @@
       "url": "https://www.youtube.com/shorts/3IBS_cT-lP0",
       "publish_at": "2026-12-13T13:00:00Z",
       "comment_text": "Which stress-triggered memory slip have you noticed most often?",
-      "comment_id": "",
+      "comment_id": "Ugyx4dQabdGu6wBAAWd4AaABAg",
       "format": "true_story",
       "theme": "sky-diagonal",
       "hook": "Why does a simple math test ruin your memory?"
@@ -1913,7 +1913,7 @@
       "url": "https://www.youtube.com/shorts/DyYO-N5n12o",
       "publish_at": "2026-12-14T00:00:00Z",
       "comment_text": "Did you notice price changes in your own shopping after the euro?",
-      "comment_id": "",
+      "comment_id": "UgzmHsz0ifqFDRVBSd54AaABAg",
       "format": "before_after",
       "theme": "emerald-waves",
       "hook": "Did the euro erase the penny?"
@@ -1927,7 +1927,7 @@
       "url": "https://www.youtube.com/shorts/98i9j19Oo60",
       "publish_at": "2026-12-14T00:00:00Z",
       "comment_text": "Have you ever noticed a pricey purchase right after a meal?",
-      "comment_id": "",
+      "comment_id": "UgxqSxy9MJ627RgPUn94AaABAg",
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Why does a growling stomach make you splurge?"
@@ -2043,6 +2043,34 @@
       "format": "myth_vs_reality",
       "theme": "sky-diagonal",
       "hook": "Do mirrors really copy your feelings?"
+    },
+    {
+      "plan_id": "money-20261216T1300Z",
+      "channel": "money",
+      "topic": "How the 1929 Bank Run in Chicago sparked the first federal deposit insurance",
+      "title": "Chicago Bank Run 1929: How It Created Federal Deposit Insurance",
+      "video_id": "5tv9Odt96bU",
+      "url": "https://www.youtube.com/shorts/5tv9Odt96bU",
+      "publish_at": "2026-12-16T13:00:00Z",
+      "comment_text": "Which part of the 1929 panic surprises you the most?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "emerald-waves",
+      "hook": "Why did a single Chicago bank run rewrite America’s money safety?"
+    },
+    {
+      "plan_id": "psychology-20261216T1300Z",
+      "channel": "psychology",
+      "topic": "The ‘Lost in the Mall’ study shows how false memories form",
+      "title": "Lost in the Mall experiment reveals how false memories form",
+      "video_id": "21r27HsOaog",
+      "url": "https://www.youtube.com/shorts/21r27HsOaog",
+      "publish_at": "2026-12-16T13:00:00Z",
+      "comment_text": "Which false memory have you caught yourself believing?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "yellow-grid",
+      "hook": "Your mind can invent a whole childhood you never lived."
     }
   ]
 }
