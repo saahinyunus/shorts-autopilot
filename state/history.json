@@ -1941,7 +1941,7 @@
       "url": "https://www.youtube.com/shorts/q3HKUruABK4",
       "publish_at": "2026-12-14T13:00:00Z",
       "comment_text": "What’s the biggest surprise you learned about credit scores?",
-      "comment_id": "",
+      "comment_id": "Ugyg2NQOfOHs_1y393l4AaABAg",
       "format": "true_story",
       "theme": "mint-grid",
       "hook": "Credit cards boost your score instantly?"
@@ -1955,7 +1955,7 @@
       "url": "https://www.youtube.com/shorts/mdpEeQ3bv2o",
       "publish_at": "2026-12-14T13:00:00Z",
       "comment_text": "Which calm technique helps you make better choices?",
-      "comment_id": "",
+      "comment_id": "Ugzvo2h1WQg4uToqo3Z4AaABAg",
       "format": "before_after",
       "theme": "violet-rings",
       "hook": "Stress hijacks your choices, calm restores them?"
@@ -2071,6 +2071,34 @@
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Your mind can invent a whole childhood you never lived."
+    },
+    {
+      "plan_id": "money-20261217T0000Z",
+      "channel": "money",
+      "topic": "Common mistake: ignoring compound interest when paying off credit‑card debt",
+      "title": "Credit Card Debt: Why Ignoring Compound Interest Costs You Hundreds",
+      "video_id": "XnM0LreopBQ",
+      "url": "https://www.youtube.com/shorts/XnM0LreopBQ",
+      "publish_at": "2026-12-17T00:00:00Z",
+      "comment_text": "Which payment plan saved you the most money on credit-card debt?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "mint-grid",
+      "hook": "Paying credit cards? You're losing money daily."
+    },
+    {
+      "plan_id": "psychology-20261217T0000Z",
+      "channel": "psychology",
+      "topic": "Before and After: How the Peak‑End Rule Alters Your Memory of Events",
+      "title": "Peak-End Rule: Why Endings Shape Your Memories",
+      "video_id": "f5-TVTEOPfU",
+      "url": "https://www.youtube.com/shorts/f5-TVTEOPfU",
+      "publish_at": "2026-12-17T00:00:00Z",
+      "comment_text": "Which ending left you with the strongest memory?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "violet-rings",
+      "hook": "Why does the ending ruin your best memory?"
     }
   ]
 }

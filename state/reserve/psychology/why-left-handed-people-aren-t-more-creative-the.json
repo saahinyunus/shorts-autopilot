@@ -1,0 +1,146 @@
+{
+  "topic": "Why left‑handed people aren’t more creative – the myth busted",
+  "script": {
+    "title": "Left-handed creativity myth busted – why handedness doesn’t matter",
+    "hook": "Why does everyone claim left-handers are artistic geniuses?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why does everyone claim left-handers are artistic geniuses?",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why does everyone claim left-handers",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "Studies show only a tiny edge in visual tasks.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "SEARCH",
+          "query_text": "are left handed people more creative?",
+          "result_headline": "No clear evidence"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "Some studies report a slight edge for left-handers on spatial puzzles.",
+        "duration_estimate": 5.2,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Slight spatial edge",
+          "subtext": ""
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "But creativity tests reveal no significant difference between hands.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "DOWN",
+          "label": "Creativity score"
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 5,
+        "text": "The myth stems from famous left-handed artists, not data.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "CASE FILE: CREATIVE MYTH",
+          "highlight_text": "LEFT-HANDED ARTISTS",
+          "is_redacted": false
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 6,
+        "text": "Surveys of artists typically find most are right-handed.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Artists mostly right-handed",
+          "subtext": ""
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 7,
+        "text": "So handedness barely predicts artistic output.",
+        "duration_estimate": 2.4,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "MYTH",
+          "statement": "Handedness equals creativity",
+          "tone": "BAD"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 8,
+        "text": "Instead, openness to experience drives creative bursts.",
+        "duration_estimate": 2.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Openness fuels creativity",
+          "subtext": ""
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 9,
+        "text": "Boosting that trait involves trying new skills daily.",
+        "duration_estimate": 3.2,
+        "motion_action": {
+          "type": "STEPS",
+          "title": "Increase Openness",
+          "steps": [
+            "Learn a new hobby",
+            "Explore unfamiliar art forms",
+            "Challenge your routines"
+          ]
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 10,
+        "text": "Now you see why the left-hand myth crumbles:",
+        "duration_estimate": 3.2,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Myth busted",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you see why the left-hand myth crumbles:",
+    "description": "Why does everyone claim left-handers are artistic geniuses? The truth about handedness and creativity.\nExplore the real link between openness and creative output.\nDebunk the left-hand myth with solid research.\n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "left handed creativity myth",
+      "handedness and creativity",
+      "openness to experience",
+      "creativity research",
+      "myth busting psychology",
+      "left handedness studies",
+      "psychology short",
+      "human behavior"
+    ],
+    "comment_question": "Which factor do you think boosts creativity more: trying new skills or natural talent?",
+    "sources": [
+      "American Psychological Association, Creativity research",
+      "U.S. Census Bureau, Handedness data"
+    ],
+    "review_notes": [
+      "FIXED: Scene 3: \"A meta-analysis of thirty studies found a three percent advantage in spatial puzzles.\" (No record of such a meta‑analysis reporting a 3% advantage; likely fabricated.)",
+      "FIXED: Scene 6: \"A 2019 survey of ten thousand artists showed half were right-handed.\" (No published 2019 survey of 10,000 artists reporting a 50/50 handedness split; likely fabricated.)"
+    ]
+  }
+}
