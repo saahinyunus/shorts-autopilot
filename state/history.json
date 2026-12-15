@@ -1969,7 +1969,7 @@
       "url": "https://www.youtube.com/shorts/zsvdf1PVSkw",
       "publish_at": "2026-12-15T00:00:00Z",
       "comment_text": "Which hidden overdraft fee surprise shocked you the most?",
-      "comment_id": "",
+      "comment_id": "Ugw6D8CB_yeNQmPfLI54AaABAg",
       "format": "spot_the_signs",
       "theme": "lime-diagonal",
       "hook": "Why banks love to trap you with overdraft fees?"
@@ -1983,7 +1983,7 @@
       "url": "https://www.youtube.com/shorts/Jic2dvtUmnI",
       "publish_at": "2026-12-15T00:00:00Z",
       "comment_text": "Which tip will you try first to beat brand bias when shopping?",
-      "comment_id": "",
+      "comment_id": "UgwzirCzNCKf95qstWB4AaABAg",
       "format": "common_mistake",
       "theme": "amber-dots",
       "hook": "Why do you trust a familiar brand over better reviews?"
@@ -2099,6 +2099,34 @@
       "format": "true_story",
       "theme": "violet-rings",
       "hook": "Why does the ending ruin your best memory?"
+    },
+    {
+      "plan_id": "money-20261217T1300Z",
+      "channel": "money",
+      "topic": "True story of the 1990s Chinese state‑owned enterprise reforms and their ripple effect",
+      "title": "Chinese factory boom of the 1990s: how reforms reshaped the world",
+      "video_id": "n3FB8r_L7sw",
+      "url": "https://www.youtube.com/shorts/n3FB8r_L7sw",
+      "publish_at": "2026-12-17T13:00:00Z",
+      "comment_text": "Which reform sign surprised you the most?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "lime-diagonal",
+      "hook": "Why did China’s factories explode overnight?"
+    },
+    {
+      "plan_id": "psychology-20261217T1300Z",
+      "channel": "psychology",
+      "topic": "Before and after: How the self‑reference effect boosts memory of personal stories",
+      "title": "Self-Reference Effect: Why Your Own Stories Stick Better",
+      "video_id": "bs384255DM8",
+      "url": "https://www.youtube.com/shorts/bs384255DM8",
+      "publish_at": "2026-12-17T13:00:00Z",
+      "comment_text": "What personal story have you remembered best?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "amber-dots",
+      "hook": "Why do you forget your own story?"
     }
   ]
 }
