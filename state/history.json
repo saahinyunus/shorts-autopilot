@@ -1997,7 +1997,7 @@
       "url": "https://www.youtube.com/shorts/VjLmmuiP7QQ",
       "publish_at": "2026-12-15T13:00:00Z",
       "comment_text": "Which price lag surprised you the most: oil shocks or menu-costs?",
-      "comment_id": "",
+      "comment_id": "UgwLnggRJX0ZuJXhTTV4AaABAg",
       "format": "myth_vs_reality",
       "theme": "teal-rings",
       "hook": "Prices snap to new levels the instant demand shifts?"
@@ -2011,7 +2011,7 @@
       "url": "https://www.youtube.com/shorts/vMUqTTqh3rk",
       "publish_at": "2026-12-15T13:00:00Z",
       "comment_text": "Which gut cue have you caught most often?",
-      "comment_id": "",
+      "comment_id": "UgxB4v-N8tvGEP_JuWd4AaABAg",
       "format": "spot_the_signs",
       "theme": "rose-waves",
       "hook": "Why does your gut betray the odds?"
@@ -2127,6 +2127,34 @@
       "format": "before_after",
       "theme": "amber-dots",
       "hook": "Why do you forget your own story?"
+    },
+    {
+      "plan_id": "money-20261218T0000Z",
+      "channel": "money",
+      "topic": "Why low interest rates don’t always jump‑start the economy",
+      "title": "Low interest rates don’t automatically boost the economy – myth vs reality",
+      "video_id": "e3dj2CWbMic",
+      "url": "https://www.youtube.com/shorts/e3dj2CWbMic",
+      "publish_at": "2026-12-18T00:00:00Z",
+      "comment_text": "Which matters more for growth: confidence or cheap money?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "teal-rings",
+      "hook": "Low rates automatically boost growth?"
+    },
+    {
+      "plan_id": "psychology-20261218T0000Z",
+      "channel": "psychology",
+      "topic": "Spot the signs of the affect heuristic when you judge risks by emotions",
+      "title": "Affect heuristic signs you can spot in daily life",
+      "video_id": "IZQuNPqAeKA",
+      "url": "https://www.youtube.com/shorts/IZQuNPqAeKA",
+      "publish_at": "2026-12-18T00:00:00Z",
+      "comment_text": "Which of these signs has tripped you up the most?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "rose-waves",
+      "hook": "Your gut decides danger faster than facts."
     }
   ]
 }
