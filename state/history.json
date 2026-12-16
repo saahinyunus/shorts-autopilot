@@ -2183,6 +2183,34 @@
       "format": "myth_vs_reality",
       "theme": "sky-diagonal",
       "hook": "Do pupils really betray hidden desire?"
+    },
+    {
+      "plan_id": "money-20261219T0000Z",
+      "channel": "money",
+      "topic": "Inflation myth: prices rise only in groceries – the hidden service cost surge",
+      "title": "Service inflation hidden behind grocery prices – the real surge",
+      "video_id": "8jdiCdeH08g",
+      "url": "https://www.youtube.com/shorts/8jdiCdeH08g",
+      "publish_at": "2026-12-19T00:00:00Z",
+      "comment_text": "Which hidden cost surprised you the most: housing, healthcare, or education?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "emerald-waves",
+      "hook": "Why grocery bills hide a silent price explosion?"
+    },
+    {
+      "plan_id": "psychology-20261219T0000Z",
+      "channel": "psychology",
+      "topic": "How the misattribution of arousal experiment reveals why fear feels like attraction",
+      "title": "Misattributed Arousal: Why Fear Feels Like Attraction",
+      "video_id": "-veuQa5hhMg",
+      "url": "https://www.youtube.com/shorts/-veuQa5hhMg",
+      "publish_at": "2026-12-19T00:00:00Z",
+      "comment_text": "Which situation has you confused fear with attraction the most?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "yellow-grid",
+      "hook": "Why does your heart race when you stare at strangers?"
     }
   ]
 }
