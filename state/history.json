@@ -2053,7 +2053,7 @@
       "url": "https://www.youtube.com/shorts/5tv9Odt96bU",
       "publish_at": "2026-12-16T13:00:00Z",
       "comment_text": "Which part of the 1929 panic surprises you the most?",
-      "comment_id": "",
+      "comment_id": "UgyHAvfZ9ct0iQx95IJ4AaABAg",
       "format": "true_story",
       "theme": "emerald-waves",
       "hook": "Why did a single Chicago bank run rewrite America’s money safety?"
@@ -2067,7 +2067,7 @@
       "url": "https://www.youtube.com/shorts/21r27HsOaog",
       "publish_at": "2026-12-16T13:00:00Z",
       "comment_text": "Which false memory have you caught yourself believing?",
-      "comment_id": "",
+      "comment_id": "UgyAXoYSzI19uMwV_314AaABAg",
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Your mind can invent a whole childhood you never lived."
@@ -2081,7 +2081,7 @@
       "url": "https://www.youtube.com/shorts/XnM0LreopBQ",
       "publish_at": "2026-12-17T00:00:00Z",
       "comment_text": "Which payment plan saved you the most money on credit-card debt?",
-      "comment_id": "",
+      "comment_id": "UgyJV8axrbHAgeBzB894AaABAg",
       "format": "before_after",
       "theme": "mint-grid",
       "hook": "Paying credit cards? You're losing money daily."
@@ -2095,7 +2095,7 @@
       "url": "https://www.youtube.com/shorts/f5-TVTEOPfU",
       "publish_at": "2026-12-17T00:00:00Z",
       "comment_text": "Which ending left you with the strongest memory?",
-      "comment_id": "",
+      "comment_id": "Ugwu5E6xiSSiOwXMH3d4AaABAg",
       "format": "true_story",
       "theme": "violet-rings",
       "hook": "Why does the ending ruin your best memory?"
@@ -2211,6 +2211,34 @@
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Why does your heart race when you stare at strangers?"
+    },
+    {
+      "plan_id": "money-20261219T1300Z",
+      "channel": "money",
+      "topic": "Before and after: The 1979 Volcker Shock on U.S. Interest Rates",
+      "title": "1979 Volcker Shock: How the Fed Crushed Rates and Saved Inflation",
+      "video_id": "bA8cuE0_III",
+      "url": "https://www.youtube.com/shorts/bA8cuE0_III",
+      "publish_at": "2026-12-19T13:00:00Z",
+      "comment_text": "Did the 1979 rate hike feel too harsh or just right?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "mint-grid",
+      "hook": "Why did the Fed slam interest rates in 1979?"
+    },
+    {
+      "plan_id": "psychology-20261219T1300Z",
+      "channel": "psychology",
+      "topic": "Before and after: how overconfidence inflates your predictions versus reality",
+      "title": "Overconfidence vs Reality: Why Your Predictions Miss the Mark",
+      "video_id": "kttJsEke9SE",
+      "url": "https://www.youtube.com/shorts/kttJsEke9SE",
+      "publish_at": "2026-12-19T13:00:00Z",
+      "comment_text": "What’s the biggest time you overestimated your guess?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "violet-rings",
+      "hook": "Why does your confidence explode when you guess the future?"
     }
   ]
 }

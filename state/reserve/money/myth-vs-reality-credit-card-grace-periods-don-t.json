@@ -1,0 +1,137 @@
+{
+  "topic": "Myth vs reality: Credit card grace periods don’t actually give you free money",
+  "script": {
+    "title": "Credit card grace periods: why they aren’t free money",
+    "hook": "Why credit cards aren’t handing you free cash?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why credit cards aren’t handing you free cash?",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why credit cards aren’t handing you",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "Grace period equals free money, but that’s a myth.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "MYTH",
+          "statement": "Grace period equals free money",
+          "tone": "BAD"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "Credit card APRs often exceed fifteen percent annually.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Credit card APRs often exceed fifteen",
+          "subtext": ""
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 4,
+        "text": "When does interest start on credit cards? It begins the day after the statement date if you carry a balance.",
+        "duration_estimate": 6.0,
+        "motion_action": {
+          "type": "SEARCH",
+          "query_text": "when does interest start on credit cards?",
+          "result_headline": "Interest begins accruing the day after the statement date if balance isn’t paid"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 5,
+        "text": "Paying in full costs nothing; carrying a balance adds interest.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Pay in full",
+          "left_value": "$0",
+          "right_label": "Carry balance",
+          "right_value": "Interest",
+          "winner": "LEFT"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 6,
+        "text": "Grace periods became common in the late twentieth century to attract shoppers.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Grace periods became common in the late",
+          "subtext": ""
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 7,
+        "text": "Follow three steps to truly use the grace period.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "STEPS",
+          "title": "",
+          "steps": [
+            "Check statement date",
+            "Pay before due date",
+            "Avoid new purchases until after due"
+          ]
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 8,
+        "text": "Most people lose those free days because they miss the deadline.",
+        "duration_estimate": 5.2,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "DOWN",
+          "label": "Effective free-money days per year"
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 9,
+        "text": "Now you know the real reason:",
+        "duration_estimate": 2.8,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Now you know the real reason:",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you know the real reason:",
+    "description": "Why credit cards aren’t handing you free cash? Learn the truth behind grace periods and interest. Find out why most users miss the free-money window.\n\n#Shorts #money #economics #finance",
+    "tags": [
+      "credit card grace period",
+      "credit card interest",
+      "average credit card apr",
+      "grace period myth",
+      "paying credit card balance",
+      "interest accrual timing",
+      "financial education",
+      "credit card fees"
+    ],
+    "comment_question": "What’s the biggest mistake you’ve made with a credit-card grace period?",
+    "sources": [
+      "Federal Reserve, Consumer Credit Statistics",
+      "Major credit-card issuer terms and conditions"
+    ],
+    "review_notes": [
+      "FIXED: Scene 3: \"Average credit card APR hovers around twenty percent annually.\" (The stated 20% figure is an approximate estimate that may not match current average APRs reported by the Federal Reserve.)",
+      "FIXED: Scene 6: \"Grace periods appeared in the seventies to attract shoppers.\" (The claim that grace periods were introduced in 1975 lacks a verifiable source and the exact year is likely inaccurate.)"
+    ]
+  }
+}
