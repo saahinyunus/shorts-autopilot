@@ -2239,6 +2239,34 @@
       "format": "before_after",
       "theme": "violet-rings",
       "hook": "Why does your confidence explode when you guess the future?"
+    },
+    {
+      "plan_id": "money-20261220T0000Z",
+      "channel": "money",
+      "topic": "Spot the signs of an upcoming bank run in everyday headlines",
+      "title": "Bank run signs: Spot the early warnings in headlines",
+      "video_id": "n9wRrQ-3q9o",
+      "url": "https://www.youtube.com/shorts/n9wRrQ-3q9o",
+      "publish_at": "2026-12-20T00:00:00Z",
+      "comment_text": "Which red flag would you notice first in the news?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "lime-diagonal",
+      "hook": "Banks are about to lose your money?"
+    },
+    {
+      "plan_id": "psychology-20261220T0000Z",
+      "channel": "psychology",
+      "topic": "Why perfection makes you less likable – the pratfall effect explained",
+      "title": "Perfection kills likability: the pratfall effect explained",
+      "video_id": "sxBJX6uzO0c",
+      "url": "https://www.youtube.com/shorts/sxBJX6uzO0c",
+      "publish_at": "2026-12-20T00:00:00Z",
+      "comment_text": "What tiny mistake have you used to break the ice?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "amber-dots",
+      "hook": "Why does flawless charm push people away?"
     }
   ]
 }
