@@ -2109,7 +2109,7 @@
       "url": "https://www.youtube.com/shorts/n3FB8r_L7sw",
       "publish_at": "2026-12-17T13:00:00Z",
       "comment_text": "Which reform sign surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgyE7reUGr58EcxRSvJ4AaABAg",
       "format": "spot_the_signs",
       "theme": "lime-diagonal",
       "hook": "Why did China’s factories explode overnight?"
@@ -2123,7 +2123,7 @@
       "url": "https://www.youtube.com/shorts/bs384255DM8",
       "publish_at": "2026-12-17T13:00:00Z",
       "comment_text": "What personal story have you remembered best?",
-      "comment_id": "",
+      "comment_id": "UgzSDCSijkUeSQ87IvB4AaABAg",
       "format": "before_after",
       "theme": "amber-dots",
       "hook": "Why do you forget your own story?"
@@ -2137,7 +2137,7 @@
       "url": "https://www.youtube.com/shorts/e3dj2CWbMic",
       "publish_at": "2026-12-18T00:00:00Z",
       "comment_text": "Which matters more for growth: confidence or cheap money?",
-      "comment_id": "",
+      "comment_id": "UgxtkG50E6agVi893v14AaABAg",
       "format": "myth_vs_reality",
       "theme": "teal-rings",
       "hook": "Low rates automatically boost growth?"
@@ -2151,7 +2151,7 @@
       "url": "https://www.youtube.com/shorts/IZQuNPqAeKA",
       "publish_at": "2026-12-18T00:00:00Z",
       "comment_text": "Which of these signs has tripped you up the most?",
-      "comment_id": "",
+      "comment_id": "Ugygew4ikF8PVXF5L7h4AaABAg",
       "format": "spot_the_signs",
       "theme": "rose-waves",
       "hook": "Your gut decides danger faster than facts."
@@ -2267,6 +2267,34 @@
       "format": "common_mistake",
       "theme": "amber-dots",
       "hook": "Why does flawless charm push people away?"
+    },
+    {
+      "plan_id": "money-20261220T1300Z",
+      "channel": "money",
+      "topic": "The hidden cost of car loans: why most borrowers overpay by ignoring total interest",
+      "title": "Car loan hidden cost: why borrowers overpay on interest",
+      "video_id": "GQL73JoMNTo",
+      "url": "https://www.youtube.com/shorts/GQL73JoMNTo",
+      "publish_at": "2026-12-20T13:00:00Z",
+      "comment_text": "What’s the biggest surprise you’ve found in a car loan’s total interest?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "teal-rings",
+      "hook": "Why do car loans silently drain your paycheck?"
+    },
+    {
+      "plan_id": "psychology-20261220T1300Z",
+      "channel": "psychology",
+      "topic": "Common mistake: relying on optimism bias when setting personal goals and the better alternative",
+      "title": "Optimism bias ruins goals – the NASA crash lesson",
+      "video_id": "7OW_1HU_ABI",
+      "url": "https://www.youtube.com/shorts/7OW_1HU_ABI",
+      "publish_at": "2026-12-20T13:00:00Z",
+      "comment_text": "Have you ever missed a deadline because you were too optimistic?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "rose-waves",
+      "hook": "Why does optimism blind your goal setting?"
     }
   ]
 }
