@@ -2295,6 +2295,34 @@
       "format": "true_story",
       "theme": "rose-waves",
       "hook": "Why does optimism blind your goal setting?"
+    },
+    {
+      "plan_id": "money-20261221T0000Z",
+      "channel": "money",
+      "topic": "Rent control myth: why limiting rents can backfire on affordability",
+      "title": "Rent control myth: why caps can shrink housing supply",
+      "video_id": "hGOzXQKhdyw",
+      "url": "https://www.youtube.com/shorts/hGOzXQKhdyw",
+      "publish_at": "2026-12-21T00:00:00Z",
+      "comment_text": "Which effect of rent caps surprises you the most?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "gold-dots",
+      "hook": "Why rent caps often make apartments scarcer?"
+    },
+    {
+      "plan_id": "psychology-20261221T0000Z",
+      "channel": "psychology",
+      "topic": "Spot the signs of illusory superiority in everyday conversations",
+      "title": "Illusory Superiority Signs You Miss in Conversations",
+      "video_id": "pWA8MbOakUI",
+      "url": "https://www.youtube.com/shorts/pWA8MbOakUI",
+      "publish_at": "2026-12-21T00:00:00Z",
+      "comment_text": "Which of these signs have you caught yourself doing?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "sky-diagonal",
+      "hook": "Why do you think you’re better at listening than anyone else?"
     }
   ]
 }
