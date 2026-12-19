@@ -2165,7 +2165,7 @@
       "url": "https://www.youtube.com/shorts/ljavTYqBvgU",
       "publish_at": "2026-12-18T13:00:00Z",
       "comment_text": "Which strategy do you think protects jobs best: gradual raises or tax credits?",
-      "comment_id": "",
+      "comment_id": "UgxIn0RB5fvF3KN9-0B4AaABAg",
       "format": "common_mistake",
       "theme": "gold-dots",
       "hook": "Does raising the minimum wage really kill jobs?"
@@ -2179,7 +2179,7 @@
       "url": "https://www.youtube.com/shorts/NQuv78WwEfc",
       "publish_at": "2026-12-18T13:00:00Z",
       "comment_text": "Which cue do you trust more than pupil size when reading someone’s interest?",
-      "comment_id": "",
+      "comment_id": "Ugz1rAOmDLLBW_T7sLB4AaABAg",
       "format": "myth_vs_reality",
       "theme": "sky-diagonal",
       "hook": "Do pupils really betray hidden desire?"
@@ -2193,7 +2193,7 @@
       "url": "https://www.youtube.com/shorts/8jdiCdeH08g",
       "publish_at": "2026-12-19T00:00:00Z",
       "comment_text": "Which hidden cost surprised you the most: housing, healthcare, or education?",
-      "comment_id": "",
+      "comment_id": "UgyPSyMVckrH6L2h_xV4AaABAg",
       "format": "true_story",
       "theme": "emerald-waves",
       "hook": "Why grocery bills hide a silent price explosion?"
@@ -2207,7 +2207,7 @@
       "url": "https://www.youtube.com/shorts/-veuQa5hhMg",
       "publish_at": "2026-12-19T00:00:00Z",
       "comment_text": "Which situation has you confused fear with attraction the most?",
-      "comment_id": "",
+      "comment_id": "UgxDbItzz40NCwXLGfF4AaABAg",
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Why does your heart race when you stare at strangers?"
@@ -2323,6 +2323,34 @@
       "format": "spot_the_signs",
       "theme": "sky-diagonal",
       "hook": "Why do you think you’re better at listening than anyone else?"
+    },
+    {
+      "plan_id": "money-20261221T1300Z",
+      "channel": "money",
+      "topic": "Myth: Government printing alone drives inflation – the hidden truth",
+      "title": "Government printing and hyperinflation: the hidden truth",
+      "video_id": "1czeiEPcMfk",
+      "url": "https://www.youtube.com/shorts/1czeiEPcMfk",
+      "publish_at": "2026-12-21T13:00:00Z",
+      "comment_text": "What surprised you most about the Weimar hyperinflation story?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "emerald-waves",
+      "hook": "Did the government really cause that hyperinflation?"
+    },
+    {
+      "plan_id": "psychology-20261221T1300Z",
+      "channel": "psychology",
+      "topic": "Sleep deprivation vs. rested: how your choices get riskier when you’re tired",
+      "title": "Sleep Deprivation vs Rested Decision Risk – Why Choices Get Riskier",
+      "video_id": "xVbq8ye7-X4",
+      "url": "https://www.youtube.com/shorts/xVbq8ye7-X4",
+      "publish_at": "2026-12-21T13:00:00Z",
+      "comment_text": "Which risky choice have you made when you were really tired?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "yellow-grid",
+      "hook": "Why does a simple decision feel impossible after midnight?"
     }
   ]
 }
