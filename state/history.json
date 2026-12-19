@@ -2351,6 +2351,34 @@
       "format": "before_after",
       "theme": "yellow-grid",
       "hook": "Why does a simple decision feel impossible after midnight?"
+    },
+    {
+      "plan_id": "money-20261222T0000Z",
+      "channel": "money",
+      "topic": "Spot the signs of hidden price inflation in subscription services",
+      "title": "Hidden subscription price hikes explained – Spot the signs",
+      "video_id": "Ogd0MR6Gais",
+      "url": "https://www.youtube.com/shorts/Ogd0MR6Gais",
+      "publish_at": "2026-12-22T00:00:00Z",
+      "comment_text": "Which hidden fee has surprised you the most?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "mint-grid",
+      "hook": "Why does your music app cost more each year?"
+    },
+    {
+      "plan_id": "psychology-20261222T0000Z",
+      "channel": "psychology",
+      "topic": "Mistake: assuming projection bias is harmless – how it skews your future plans",
+      "title": "Projection bias: the hidden cost of future planning",
+      "video_id": "qBoF8NGrShg",
+      "url": "https://www.youtube.com/shorts/qBoF8NGrShg",
+      "publish_at": "2026-12-22T00:00:00Z",
+      "comment_text": "What’s a recent decision you wish you’d re-evaluated with your future self in mind?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "violet-rings",
+      "hook": "Why does your future self feel betrayed by today?"
     }
   ]
 }
