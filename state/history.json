@@ -2221,7 +2221,7 @@
       "url": "https://www.youtube.com/shorts/bA8cuE0_III",
       "publish_at": "2026-12-19T13:00:00Z",
       "comment_text": "Did the 1979 rate hike feel too harsh or just right?",
-      "comment_id": "",
+      "comment_id": "UgyFowfD_s6BKnlN2tx4AaABAg",
       "format": "before_after",
       "theme": "mint-grid",
       "hook": "Why did the Fed slam interest rates in 1979?"
@@ -2235,7 +2235,7 @@
       "url": "https://www.youtube.com/shorts/kttJsEke9SE",
       "publish_at": "2026-12-19T13:00:00Z",
       "comment_text": "What’s the biggest time you overestimated your guess?",
-      "comment_id": "",
+      "comment_id": "UgyFKoC92x6l2gApBfZ4AaABAg",
       "format": "before_after",
       "theme": "violet-rings",
       "hook": "Why does your confidence explode when you guess the future?"
@@ -2249,7 +2249,7 @@
       "url": "https://www.youtube.com/shorts/n9wRrQ-3q9o",
       "publish_at": "2026-12-20T00:00:00Z",
       "comment_text": "Which red flag would you notice first in the news?",
-      "comment_id": "",
+      "comment_id": "Ugya7Dt3Z6TP5T9Je514AaABAg",
       "format": "spot_the_signs",
       "theme": "lime-diagonal",
       "hook": "Banks are about to lose your money?"
@@ -2263,7 +2263,7 @@
       "url": "https://www.youtube.com/shorts/sxBJX6uzO0c",
       "publish_at": "2026-12-20T00:00:00Z",
       "comment_text": "What tiny mistake have you used to break the ice?",
-      "comment_id": "",
+      "comment_id": "UgytQbdnST2VIBu3MtZ4AaABAg",
       "format": "common_mistake",
       "theme": "amber-dots",
       "hook": "Why does flawless charm push people away?"
@@ -2379,6 +2379,34 @@
       "format": "common_mistake",
       "theme": "violet-rings",
       "hook": "Why does your future self feel betrayed by today?"
+    },
+    {
+      "plan_id": "money-20261222T1300Z",
+      "channel": "money",
+      "topic": "How the 1982 Latin American debt crisis reshaped global lending",
+      "title": "1982 Latin American debt crisis reshaped global lending – how it forced banks to change forever",
+      "video_id": "v4P_S-ekjH4",
+      "url": "https://www.youtube.com/shorts/v4P_S-ekjH4",
+      "publish_at": "2026-12-22T13:00:00Z",
+      "comment_text": "Which shift surprised you more – banks leaving sovereign loans or charging higher premiums?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "lime-diagonal",
+      "hook": "Why did the world’s banks panic in 1982?"
+    },
+    {
+      "plan_id": "psychology-20261222T1300Z",
+      "channel": "psychology",
+      "topic": "How your memory shifts before versus after a night of no sleep",
+      "title": "Memory after a sleepless night: why recall changes",
+      "video_id": "WOxmvPrSlZY",
+      "url": "https://www.youtube.com/shorts/WOxmvPrSlZY",
+      "publish_at": "2026-12-22T13:00:00Z",
+      "comment_text": "Which memory change surprises you most after a sleepless night?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "amber-dots",
+      "hook": "Why does a night without sleep scramble your memory?"
     }
   ]
 }
