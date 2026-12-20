@@ -2407,6 +2407,34 @@
       "format": "myth_vs_reality",
       "theme": "amber-dots",
       "hook": "Why does a night without sleep scramble your memory?"
+    },
+    {
+      "plan_id": "money-20261223T0000Z",
+      "channel": "money",
+      "topic": "Why the myth that a 0% interest loan saves money is wrong",
+      "title": "Zero percent loan myth explained – hidden fees cost you money",
+      "video_id": "talME9nAV5Y",
+      "url": "https://www.youtube.com/shorts/talME9nAV5Y",
+      "publish_at": "2026-12-23T00:00:00Z",
+      "comment_text": "What hidden fee surprised you most about a zero-percent loan?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "teal-rings",
+      "hook": "Zero percent loans: free money?"
+    },
+    {
+      "plan_id": "psychology-20261223T0000Z",
+      "channel": "psychology",
+      "topic": "Before and after: How recalling a conversation reshapes your memory of it",
+      "title": "How recalling a conversation reshapes memory – the Loftus effect",
+      "video_id": "LqBNzgijeV8",
+      "url": "https://www.youtube.com/shorts/LqBNzgijeV8",
+      "publish_at": "2026-12-23T00:00:00Z",
+      "comment_text": "Have you ever noticed a story change after you retold it?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "rose-waves",
+      "hook": "Why does replaying a chat twist the truth?"
     }
   ]
 }
