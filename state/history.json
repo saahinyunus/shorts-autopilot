@@ -2333,7 +2333,7 @@
       "url": "https://www.youtube.com/shorts/1czeiEPcMfk",
       "publish_at": "2026-12-21T13:00:00Z",
       "comment_text": "What surprised you most about the Weimar hyperinflation story?",
-      "comment_id": "",
+      "comment_id": "UgyWr71nFCcA71bPdDR4AaABAg",
       "format": "true_story",
       "theme": "emerald-waves",
       "hook": "Did the government really cause that hyperinflation?"
@@ -2347,7 +2347,7 @@
       "url": "https://www.youtube.com/shorts/xVbq8ye7-X4",
       "publish_at": "2026-12-21T13:00:00Z",
       "comment_text": "Which risky choice have you made when you were really tired?",
-      "comment_id": "",
+      "comment_id": "Ugy02VEPLKVU5DD6z1R4AaABAg",
       "format": "before_after",
       "theme": "yellow-grid",
       "hook": "Why does a simple decision feel impossible after midnight?"
@@ -2463,6 +2463,34 @@
       "format": "true_story",
       "theme": "sky-diagonal",
       "hook": "Why does Mozart's music fail to boost your IQ?"
+    },
+    {
+      "plan_id": "money-20261224T0000Z",
+      "channel": "money",
+      "topic": "Why low interest rates don’t always lift stock market returns",
+      "title": "Low interest rates and stock market returns – the hidden truth",
+      "video_id": "FdOmactgqTw",
+      "url": "https://www.youtube.com/shorts/FdOmactgqTw",
+      "publish_at": "2026-12-24T00:00:00Z",
+      "comment_text": "Which factor surprised you more: rate cuts or earnings drops?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "emerald-waves",
+      "hook": "Why cheap money never guarantees soaring stocks?"
+    },
+    {
+      "plan_id": "psychology-20261224T0000Z",
+      "channel": "psychology",
+      "topic": "Why the bandwagon effect makes you follow trends blindly",
+      "title": "Bandwagon effect: why you follow trends blindly",
+      "video_id": "pQB6DxpM2oU",
+      "url": "https://www.youtube.com/shorts/pQB6DxpM2oU",
+      "publish_at": "2026-12-24T00:00:00Z",
+      "comment_text": "Which of these signs have you caught yourself doing?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "yellow-grid",
+      "hook": "Why do you chase every new fad?"
     }
   ]
 }
