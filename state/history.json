@@ -2277,7 +2277,7 @@
       "url": "https://www.youtube.com/shorts/GQL73JoMNTo",
       "publish_at": "2026-12-20T13:00:00Z",
       "comment_text": "What’s the biggest surprise you’ve found in a car loan’s total interest?",
-      "comment_id": "",
+      "comment_id": "UgyEnJGTh9Q8tQOd_bF4AaABAg",
       "format": "common_mistake",
       "theme": "teal-rings",
       "hook": "Why do car loans silently drain your paycheck?"
@@ -2291,7 +2291,7 @@
       "url": "https://www.youtube.com/shorts/7OW_1HU_ABI",
       "publish_at": "2026-12-20T13:00:00Z",
       "comment_text": "Have you ever missed a deadline because you were too optimistic?",
-      "comment_id": "",
+      "comment_id": "Ugycm6WkfNvJYD_fkTF4AaABAg",
       "format": "true_story",
       "theme": "rose-waves",
       "hook": "Why does optimism blind your goal setting?"
@@ -2305,7 +2305,7 @@
       "url": "https://www.youtube.com/shorts/hGOzXQKhdyw",
       "publish_at": "2026-12-21T00:00:00Z",
       "comment_text": "Which effect of rent caps surprises you the most?",
-      "comment_id": "",
+      "comment_id": "UgzbzaR8T2yOEI_Jubt4AaABAg",
       "format": "myth_vs_reality",
       "theme": "gold-dots",
       "hook": "Why rent caps often make apartments scarcer?"
@@ -2319,7 +2319,7 @@
       "url": "https://www.youtube.com/shorts/pWA8MbOakUI",
       "publish_at": "2026-12-21T00:00:00Z",
       "comment_text": "Which of these signs have you caught yourself doing?",
-      "comment_id": "",
+      "comment_id": "Ugxla9etXKyRd43U-xl4AaABAg",
       "format": "spot_the_signs",
       "theme": "sky-diagonal",
       "hook": "Why do you think you’re better at listening than anyone else?"
@@ -2435,6 +2435,34 @@
       "format": "study_or_experiment",
       "theme": "rose-waves",
       "hook": "Why does replaying a chat twist the truth?"
+    },
+    {
+      "plan_id": "money-20261223T1300Z",
+      "channel": "money",
+      "topic": "Why the myth that all price increases are passed to consumers is wrong",
+      "title": "Why price hikes don’t fully hit your wallet",
+      "video_id": "RTsCb9yRPtM",
+      "url": "https://www.youtube.com/shorts/RTsCb9yRPtM",
+      "publish_at": "2026-12-23T13:00:00Z",
+      "comment_text": "What’s the biggest price surprise you’ve noticed recently?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "gold-dots",
+      "hook": "Why every price hike never hits your wallet fully?"
+    },
+    {
+      "plan_id": "psychology-20261223T1300Z",
+      "channel": "psychology",
+      "topic": "Why the Mozart Effect doesn't make you smarter",
+      "title": "Mozart Effect myth: why music doesn’t make you smarter",
+      "video_id": "uWDkgH2305g",
+      "url": "https://www.youtube.com/shorts/uWDkgH2305g",
+      "publish_at": "2026-12-23T13:00:00Z",
+      "comment_text": "Did you ever try listening to Mozart before a test? How did it feel?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "sky-diagonal",
+      "hook": "Why does Mozart's music fail to boost your IQ?"
     }
   ]
 }
