@@ -2361,7 +2361,7 @@
       "url": "https://www.youtube.com/shorts/Ogd0MR6Gais",
       "publish_at": "2026-12-22T00:00:00Z",
       "comment_text": "Which hidden fee has surprised you the most?",
-      "comment_id": "",
+      "comment_id": "Ugxx5uWeChm1klxWjl54AaABAg",
       "format": "spot_the_signs",
       "theme": "mint-grid",
       "hook": "Why does your music app cost more each year?"
@@ -2375,7 +2375,7 @@
       "url": "https://www.youtube.com/shorts/qBoF8NGrShg",
       "publish_at": "2026-12-22T00:00:00Z",
       "comment_text": "What’s a recent decision you wish you’d re-evaluated with your future self in mind?",
-      "comment_id": "",
+      "comment_id": "Ugyc_vbjvms1EHl-Z4d4AaABAg",
       "format": "common_mistake",
       "theme": "violet-rings",
       "hook": "Why does your future self feel betrayed by today?"
@@ -2491,6 +2491,34 @@
       "format": "spot_the_signs",
       "theme": "yellow-grid",
       "hook": "Why do you chase every new fad?"
+    },
+    {
+      "plan_id": "money-20261224T1300Z",
+      "channel": "money",
+      "topic": "Why low‑interest rates don’t always boost consumer borrowing",
+      "title": "Low interest rates and why they don’t always boost consumer borrowing",
+      "video_id": "Bj4glwJkSCE",
+      "url": "https://www.youtube.com/shorts/Bj4glwJkSCE",
+      "publish_at": "2026-12-24T13:00:00Z",
+      "comment_text": "Which sign tells you borrowing is stalling: high savings or tighter credit?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "mint-grid",
+      "hook": "Why cheap loans rarely spark a spending spree?"
+    },
+    {
+      "plan_id": "psychology-20261224T1300Z",
+      "channel": "psychology",
+      "topic": "Spaced repetition vs cramming: how memory changes over time",
+      "title": "Spaced repetition vs cramming: why memory fails fast",
+      "video_id": "6xhA3EZBDxE",
+      "url": "https://www.youtube.com/shorts/6xhA3EZBDxE",
+      "publish_at": "2026-12-24T13:00:00Z",
+      "comment_text": "Do you prefer cramming or spaced study sessions?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "violet-rings",
+      "hook": "Why does cramming feel like a shortcut but fail later?"
     }
   ]
 }
