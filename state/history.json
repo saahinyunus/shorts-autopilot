@@ -2389,7 +2389,7 @@
       "url": "https://www.youtube.com/shorts/v4P_S-ekjH4",
       "publish_at": "2026-12-22T13:00:00Z",
       "comment_text": "Which shift surprised you more – banks leaving sovereign loans or charging higher premiums?",
-      "comment_id": "",
+      "comment_id": "UgxMcj2IBrUFfqtmxjx4AaABAg",
       "format": "before_after",
       "theme": "lime-diagonal",
       "hook": "Why did the world’s banks panic in 1982?"
@@ -2403,7 +2403,7 @@
       "url": "https://www.youtube.com/shorts/WOxmvPrSlZY",
       "publish_at": "2026-12-22T13:00:00Z",
       "comment_text": "Which memory change surprises you most after a sleepless night?",
-      "comment_id": "",
+      "comment_id": "Ugx8AJ6SQqKPzrDBLx94AaABAg",
       "format": "myth_vs_reality",
       "theme": "amber-dots",
       "hook": "Why does a night without sleep scramble your memory?"
@@ -2519,6 +2519,34 @@
       "format": "before_after",
       "theme": "violet-rings",
       "hook": "Why does cramming feel like a shortcut but fail later?"
+    },
+    {
+      "plan_id": "money-20261225T0000Z",
+      "channel": "money",
+      "topic": "Myth that paying off your mortgage early always saves money",
+      "title": "Mortgage early payoff myth – does it really save money?",
+      "video_id": "ordn0oBowUo",
+      "url": "https://www.youtube.com/shorts/ordn0oBowUo",
+      "publish_at": "2026-12-25T00:00:00Z",
+      "comment_text": "Have you ever calculated the total interest difference between a 30-year and a 15-year mortgage?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "lime-diagonal",
+      "hook": "Paying off your mortgage early always saves money?"
+    },
+    {
+      "plan_id": "psychology-20261225T0000Z",
+      "channel": "psychology",
+      "topic": "Study of the autokinetic effect: how groups create norms",
+      "title": "Autokinetic Effect: How a Moving Dot Sets Your Social Norms",
+      "video_id": "sIH2sExtL08",
+      "url": "https://www.youtube.com/shorts/sIH2sExtL08",
+      "publish_at": "2026-12-25T00:00:00Z",
+      "comment_text": "Which everyday situation have you noticed invisible group pressure shaping your choice?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "amber-dots",
+      "hook": "Why does a moving dot shape your opinions?"
     }
   ]
 }
