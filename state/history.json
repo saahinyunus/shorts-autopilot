@@ -2417,7 +2417,7 @@
       "url": "https://www.youtube.com/shorts/talME9nAV5Y",
       "publish_at": "2026-12-23T00:00:00Z",
       "comment_text": "What hidden fee surprised you most about a zero-percent loan?",
-      "comment_id": "",
+      "comment_id": "UgxHd4owp7c4_I11b-B4AaABAg",
       "format": "myth_vs_reality",
       "theme": "teal-rings",
       "hook": "Zero percent loans: free money?"
@@ -2431,7 +2431,7 @@
       "url": "https://www.youtube.com/shorts/LqBNzgijeV8",
       "publish_at": "2026-12-23T00:00:00Z",
       "comment_text": "Have you ever noticed a story change after you retold it?",
-      "comment_id": "",
+      "comment_id": "Ugyn7WOQjV0hF_mOGmV4AaABAg",
       "format": "study_or_experiment",
       "theme": "rose-waves",
       "hook": "Why does replaying a chat twist the truth?"
@@ -2547,6 +2547,34 @@
       "format": "study_or_experiment",
       "theme": "amber-dots",
       "hook": "Why does a moving dot shape your opinions?"
+    },
+    {
+      "plan_id": "money-20261225T1300Z",
+      "channel": "money",
+      "topic": "Chain‑weighted CPI: how price index calculation changed after the 1990s",
+      "title": "Chain-weighted CPI explained: why inflation looks lower",
+      "video_id": "wZLd56CK_nI",
+      "url": "https://www.youtube.com/shorts/wZLd56CK_nI",
+      "publish_at": "2026-12-25T13:00:00Z",
+      "comment_text": "Which CPI method do you think reflects your spending better?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "teal-rings",
+      "hook": "Why does inflation feel lower today?"
+    },
+    {
+      "plan_id": "psychology-20261225T1300Z",
+      "channel": "psychology",
+      "topic": "Common mistake: trusting your memory for future tasks without a reminder",
+      "title": "Why your brain promises perfect recall for tomorrow – the hidden cost",
+      "video_id": "2yOMLF_BbA0",
+      "url": "https://www.youtube.com/shorts/2yOMLF_BbA0",
+      "publish_at": "2026-12-25T13:00:00Z",
+      "comment_text": "What reminder method has saved you the most?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "rose-waves",
+      "hook": "Why does your brain promise perfect recall for tomorrow?"
     }
   ]
 }
