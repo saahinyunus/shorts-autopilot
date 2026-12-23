@@ -2445,7 +2445,7 @@
       "url": "https://www.youtube.com/shorts/RTsCb9yRPtM",
       "publish_at": "2026-12-23T13:00:00Z",
       "comment_text": "What’s the biggest price surprise you’ve noticed recently?",
-      "comment_id": "",
+      "comment_id": "UgwTz7HZ39gDmchjNeV4AaABAg",
       "format": "common_mistake",
       "theme": "gold-dots",
       "hook": "Why every price hike never hits your wallet fully?"
@@ -2459,7 +2459,7 @@
       "url": "https://www.youtube.com/shorts/uWDkgH2305g",
       "publish_at": "2026-12-23T13:00:00Z",
       "comment_text": "Did you ever try listening to Mozart before a test? How did it feel?",
-      "comment_id": "",
+      "comment_id": "UgwQd4IcxFT1AGu7EPZ4AaABAg",
       "format": "true_story",
       "theme": "sky-diagonal",
       "hook": "Why does Mozart's music fail to boost your IQ?"
@@ -2575,6 +2575,34 @@
       "format": "common_mistake",
       "theme": "rose-waves",
       "hook": "Why does your brain promise perfect recall for tomorrow?"
+    },
+    {
+      "plan_id": "money-20261226T0000Z",
+      "channel": "money",
+      "topic": "Why the “$1 million net‑worth” milestone doesn’t guarantee financial security",
+      "title": "Million-dollar net worth isn’t financial security – the hidden risk",
+      "video_id": "-O_5E7w1_fA",
+      "url": "https://www.youtube.com/shorts/-O_5E7w1_fA",
+      "publish_at": "2026-12-26T00:00:00Z",
+      "comment_text": "What’s your biggest surprise about how net worth works?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "gold-dots",
+      "hook": "Why a million dollars feels like financial freedom?"
+    },
+    {
+      "plan_id": "psychology-20261226T0000Z",
+      "channel": "psychology",
+      "topic": "Spot the signs of the scarcity heuristic in everyday deals",
+      "title": "Scarcity Heuristic: Spot the Everyday Deal Triggers",
+      "video_id": "KveCuRpcDiI",
+      "url": "https://www.youtube.com/shorts/KveCuRpcDiI",
+      "publish_at": "2026-12-26T00:00:00Z",
+      "comment_text": "Which scarcity cue catches you off guard most often?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "sky-diagonal",
+      "hook": "Why does a limited-time badge make you buy fast?"
     }
   ]
 }
