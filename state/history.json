@@ -2501,7 +2501,7 @@
       "url": "https://www.youtube.com/shorts/Bj4glwJkSCE",
       "publish_at": "2026-12-24T13:00:00Z",
       "comment_text": "Which sign tells you borrowing is stalling: high savings or tighter credit?",
-      "comment_id": "",
+      "comment_id": "UgzlcN9MHvYUXeV5WK94AaABAg",
       "format": "spot_the_signs",
       "theme": "mint-grid",
       "hook": "Why cheap loans rarely spark a spending spree?"
@@ -2515,7 +2515,7 @@
       "url": "https://www.youtube.com/shorts/6xhA3EZBDxE",
       "publish_at": "2026-12-24T13:00:00Z",
       "comment_text": "Do you prefer cramming or spaced study sessions?",
-      "comment_id": "",
+      "comment_id": "UgxuidsgDDl5M_T8_9x4AaABAg",
       "format": "before_after",
       "theme": "violet-rings",
       "hook": "Why does cramming feel like a shortcut but fail later?"
@@ -2631,6 +2631,34 @@
       "format": "before_after",
       "theme": "yellow-grid",
       "hook": "Why does a messy desk sabotage your focus?"
+    },
+    {
+      "plan_id": "money-20261227T0000Z",
+      "channel": "money",
+      "topic": "True story of the 1965 Sterling crisis and its global fallout",
+      "title": "1965 Sterling crisis: how a pound crash rippled worldwide",
+      "video_id": "kIzI8uuUqaY",
+      "url": "https://www.youtube.com/shorts/kIzI8uuUqaY",
+      "publish_at": "2026-12-27T00:00:00Z",
+      "comment_text": "Which sign would you notice first when a currency starts to tumble?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "mint-grid",
+      "hook": "Why did a tiny pound crash the world?"
+    },
+    {
+      "plan_id": "psychology-20261227T0000Z",
+      "channel": "psychology",
+      "topic": "Why you think everyone can read your mind – the illusion of transparency debunked",
+      "title": "Why do you think everyone can read your mind?",
+      "video_id": "7SWeK6fPR0A",
+      "url": "https://www.youtube.com/shorts/7SWeK6fPR0A",
+      "publish_at": "2026-12-27T00:00:00Z",
+      "comment_text": "Which part of the illusion surprised you the most?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "violet-rings",
+      "hook": "Why do you think everyone can read your mind?"
     }
   ]
 }
