@@ -2473,7 +2473,7 @@
       "url": "https://www.youtube.com/shorts/FdOmactgqTw",
       "publish_at": "2026-12-24T00:00:00Z",
       "comment_text": "Which factor surprised you more: rate cuts or earnings drops?",
-      "comment_id": "",
+      "comment_id": "UgyVa2D6jFAjcMMlW_p4AaABAg",
       "format": "true_story",
       "theme": "emerald-waves",
       "hook": "Why cheap money never guarantees soaring stocks?"
@@ -2487,7 +2487,7 @@
       "url": "https://www.youtube.com/shorts/pQB6DxpM2oU",
       "publish_at": "2026-12-24T00:00:00Z",
       "comment_text": "Which of these signs have you caught yourself doing?",
-      "comment_id": "",
+      "comment_id": "Ugz55_tM7nK9F_ZAo8x4AaABAg",
       "format": "spot_the_signs",
       "theme": "yellow-grid",
       "hook": "Why do you chase every new fad?"
@@ -2603,6 +2603,34 @@
       "format": "spot_the_signs",
       "theme": "sky-diagonal",
       "hook": "Why does a limited-time badge make you buy fast?"
+    },
+    {
+      "plan_id": "money-20261226T1300Z",
+      "channel": "money",
+      "topic": "Why a higher nominal wage doesn’t always mean more buying power",
+      "title": "Higher nominal wage vs buying power: the hidden inflation trap",
+      "video_id": "kb1iPe1hT9M",
+      "url": "https://www.youtube.com/shorts/kb1iPe1hT9M",
+      "publish_at": "2026-12-26T13:00:00Z",
+      "comment_text": "Do you think your recent raise actually increased your purchasing power?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "emerald-waves",
+      "hook": "Why does a raise feel empty?"
+    },
+    {
+      "plan_id": "psychology-20261226T1300Z",
+      "channel": "psychology",
+      "topic": "Before and after: How a tidy desk changes your focus",
+      "title": "Why Clutter Crushes Your Concentration (Science Revealed)",
+      "video_id": "Lz9t_TNIBjw",
+      "url": "https://www.youtube.com/shorts/Lz9t_TNIBjw",
+      "publish_at": "2026-12-26T13:00:00Z",
+      "comment_text": "Do you notice a focus boost after cleaning your desk?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "yellow-grid",
+      "hook": "Why does a messy desk sabotage your focus?"
     }
   ]
 }
