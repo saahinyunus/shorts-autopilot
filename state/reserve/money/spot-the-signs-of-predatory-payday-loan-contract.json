@@ -1,0 +1,141 @@
+{
+  "topic": "Spot the signs of predatory payday loan contracts before you sign",
+  "script": {
+    "title": "Payday loan traps: Spot the warning signs before you sign",
+    "hook": "Why do payday loans feel like a trap?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Why do payday loans feel like a trap?",
+        "duration_estimate": 3.2,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Why do payday loans feel like a trap?",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "They charge interest that can exceed three hundred percent annually.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 300.0,
+          "prefix": "",
+          "suffix": "%",
+          "label": "Annual interest rate"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "A single $500 loan may cost you $1,500 in fees.",
+        "duration_estimate": 4.0,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 1500.0,
+          "prefix": "$",
+          "suffix": "",
+          "label": "Total cost on $500 loan"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "The contract hides the true APR in tiny print.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "Loan Agreement",
+          "highlight_text": "APR hidden in fine print",
+          "is_redacted": false
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 5,
+        "text": "Most borrowers end up rolling over the debt, adding more fees.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "UP",
+          "label": "Debt rollover frequency"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 6,
+        "text": "State regulators set caps, yet lenders often charge rates far above those limits.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "State cap",
+          "left_value": "capped",
+          "right_label": "Actual APR",
+          "right_value": "higher",
+          "winner": "RIGHT"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 7,
+        "text": "Three warning signs: upfront fees, balloon payments, and no grace period.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "STEPS",
+          "title": "Red flags",
+          "steps": [
+            "Upfront fees",
+            "Balloon payments",
+            "No grace period"
+          ]
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 8,
+        "text": "MYTH: Payday loans are quick fixes that solve cash problems.",
+        "duration_estimate": 4.4,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "MYTH",
+          "statement": "Payday loans are quick fixes that solve cash problems",
+          "tone": "BAD"
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 9,
+        "text": "Now you know the real reason:",
+        "duration_estimate": 3.2,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Now you know the real reason:",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you know the real reason:",
+    "description": "Why do payday loans feel like a trap? Learn the hidden costs and warning signs. Understand APR tricks and state loopholes.\n\n#Shorts #money #economics #finance",
+    "tags": [
+      "payday loan signs",
+      "high interest loans",
+      "APR trap",
+      "loan rollover",
+      "state cap loophole",
+      "financial scams",
+      "consumer finance",
+      "loan fees"
+    ],
+    "comment_question": "Which payday loan warning sign scares you the most?",
+    "sources": [
+      "Consumer Financial Protection Bureau, Payday loan APR data",
+      "Federal Trade Commission, Payday lending report"
+    ],
+    "review_notes": [
+      "FIXED: Scene 6: \"State regulators cap rates, but loopholes let lenders dodge limits. (State cap 36%, Effective APR 300%)\" (The specific comparison of a 36% state cap to a 300% effective APR is likely fabricated and not supported by cited sources.)"
+    ]
+  }
+}
