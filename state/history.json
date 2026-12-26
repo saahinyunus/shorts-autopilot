@@ -2585,7 +2585,7 @@
       "url": "https://www.youtube.com/shorts/-O_5E7w1_fA",
       "publish_at": "2026-12-26T00:00:00Z",
       "comment_text": "What’s your biggest surprise about how net worth works?",
-      "comment_id": "",
+      "comment_id": "UgyGgrxvPz1Iqh6wEcd4AaABAg",
       "format": "common_mistake",
       "theme": "gold-dots",
       "hook": "Why a million dollars feels like financial freedom?"
@@ -2599,7 +2599,7 @@
       "url": "https://www.youtube.com/shorts/KveCuRpcDiI",
       "publish_at": "2026-12-26T00:00:00Z",
       "comment_text": "Which scarcity cue catches you off guard most often?",
-      "comment_id": "",
+      "comment_id": "UgxWQ_GuqTAIazMJR154AaABAg",
       "format": "spot_the_signs",
       "theme": "sky-diagonal",
       "hook": "Why does a limited-time badge make you buy fast?"
@@ -2715,6 +2715,34 @@
       "format": "study_or_experiment",
       "theme": "rose-waves",
       "hook": "Why does a simple watch change how you work?"
+    },
+    {
+      "plan_id": "money-20261228T1300Z",
+      "channel": "money",
+      "topic": "Spot the signs of hidden bank fee stacking in everyday checking accounts",
+      "title": "Hidden bank fee stacking explained – how tiny charges add up",
+      "video_id": "MMK1GZMe5vg",
+      "url": "https://www.youtube.com/shorts/MMK1GZMe5vg",
+      "publish_at": "2026-12-28T13:00:00Z",
+      "comment_text": "Which hidden fee surprised you the most?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "gold-dots",
+      "hook": "Why does your bank quietly steal extra dollars?"
+    },
+    {
+      "plan_id": "psychology-20261228T1300Z",
+      "channel": "psychology",
+      "topic": "Common mistake: trusting the false uniqueness effect and how to see yourself accurately",
+      "title": "False uniqueness bias: why you think you’re one-of-a-kind",
+      "video_id": "lK-l90mBfrw",
+      "url": "https://www.youtube.com/shorts/lK-l90mBfrw",
+      "publish_at": "2026-12-28T13:00:00Z",
+      "comment_text": "Which step of the three-step test seems most useful to you?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "sky-diagonal",
+      "hook": "Why does your brain swear you're one-of-a-kind?"
     }
   ]
 }
