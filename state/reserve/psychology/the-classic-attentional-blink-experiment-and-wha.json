@@ -1,0 +1,136 @@
+{
+  "topic": "The classic 'Attentional Blink' experiment and what it tells you about missing information",
+  "script": {
+    "title": "Attentional Blink: Why Your Brain Misses the Next Cue",
+    "hook": "Your brain skips the obvious half the time?",
+    "scenes": [
+      {
+        "id": 1,
+        "text": "Your brain skips the obvious half the time?",
+        "duration_estimate": 3.2,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Your brain skips the obvious half the",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 2,
+        "text": "Your detection of the second target drops dramatically.",
+        "duration_estimate": 5.2,
+        "motion_action": {
+          "type": "CHART",
+          "trend": "DOWN",
+          "label": "SECOND TARGET DETECTION"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 3,
+        "text": "When the first letter is identified, attention locks for about three hundred milliseconds.",
+        "duration_estimate": 5.2,
+        "motion_action": {
+          "type": "COUNTER",
+          "target_number": 300.0,
+          "prefix": "",
+          "suffix": " ms",
+          "label": "Attention lock period"
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 4,
+        "text": "If the second letter appears inside that window, you often miss it.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "COMPARISON",
+          "left_label": "Inside window",
+          "left_value": "Low hit rate",
+          "right_label": "Outside window",
+          "right_value": "High hit rate",
+          "winner": "RIGHT"
+        },
+        "sfx": "pop"
+      },
+      {
+        "id": 5,
+        "text": "Researchers call this the Attentional Blink, a split-second blackout.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "DOCUMENT",
+          "title": "Cognitive Study",
+          "highlight_text": "Attentional Blink",
+          "is_redacted": false
+        },
+        "sfx": "none"
+      },
+      {
+        "id": 6,
+        "text": "It shows our brain can only process one high-priority item at a time.",
+        "duration_estimate": 5.2,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "ONE ITEM AT A TIME",
+          "subtext": ""
+        },
+        "sfx": "whoosh"
+      },
+      {
+        "id": 7,
+        "text": "A brief pause can reduce the blink effect.",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "PAUSE TO REDUCE BLINK",
+          "subtext": ""
+        },
+        "sfx": "riser"
+      },
+      {
+        "id": 8,
+        "text": "That tiny gap lets your brain reset and catch the next signal.",
+        "duration_estimate": 4.8,
+        "motion_action": {
+          "type": "CALLOUT",
+          "tag": "TIP",
+          "statement": "Insert a brief pause to improve focus",
+          "tone": "GOOD"
+        },
+        "sfx": "sub_drop"
+      },
+      {
+        "id": 9,
+        "text": "Now you know why you sometimes overlook obvious details:",
+        "duration_estimate": 3.6,
+        "motion_action": {
+          "type": "MINIMAL_TEXT",
+          "headline": "Now you know why you sometimes overlook",
+          "subtext": ""
+        },
+        "sfx": "none"
+      }
+    ],
+    "loop_transition_text": "Now you know why you sometimes overlook obvious details:",
+    "description": "Your brain skips the obvious half the time – the Attentional Blink explained.\nLearn how brief pauses can improve focus.\nDiscover the split-second blackout in perception.\n\n#Shorts #psychology #humanbehavior #mindset",
+    "tags": [
+      "attentional blink",
+      "cognitive psychology",
+      "attention span",
+      "perception bias",
+      "memory tricks",
+      "psychology short",
+      "brain science",
+      "focus tips"
+    ],
+    "comment_question": "What’s the most surprising thing you’ve missed because of an attentional blink?",
+    "sources": [
+      "Raymond, 1992 (Attentional Blink research)",
+      "Psychology Today article on Attentional Blink"
+    ],
+    "review_notes": [
+      "FIXED: Scene 4: \"\"30% hit\" inside window vs \"90% hit\" outside window\" (Exact hit rates are not supported by the cited study and appear fabricated)",
+      "FIXED: Scene 7: \"\"Optimal pause\" of 0.5 sec to beat the blink\" (Specific optimal pause duration is not established in the literature)"
+    ]
+  }
+}

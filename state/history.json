@@ -2743,6 +2743,34 @@
       "format": "common_mistake",
       "theme": "sky-diagonal",
       "hook": "Why does your brain swear you're one-of-a-kind?"
+    },
+    {
+      "plan_id": "money-20261229T0000Z",
+      "channel": "money",
+      "topic": "Why the 2008 Icelandic banking collapse shocked global finance",
+      "title": "Iceland's 2008 banking collapse: how a tiny island stunned global finance",
+      "video_id": "PUxu9ABlGAM",
+      "url": "https://www.youtube.com/shorts/PUxu9ABlGAM",
+      "publish_at": "2026-12-29T00:00:00Z",
+      "comment_text": "Which part of Iceland’s collapse surprised you the most?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "emerald-waves",
+      "hook": "Why did a tiny island topple world finance?"
+    },
+    {
+      "plan_id": "psychology-20261229T0000Z",
+      "channel": "psychology",
+      "topic": "How the Pygmalion Effect Shapes Your Performance at Work",
+      "title": "Pygmalion Effect at Work: How Belief Boosts Your Performance",
+      "video_id": "F-irtE18rbM",
+      "url": "https://www.youtube.com/shorts/F-irtE18rbM",
+      "publish_at": "2026-12-29T00:00:00Z",
+      "comment_text": "Have you ever felt a manager's confidence lift your work performance?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "yellow-grid",
+      "hook": "Why does a manager's belief boost your output?"
     }
   ]
 }
