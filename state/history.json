@@ -2613,7 +2613,7 @@
       "url": "https://www.youtube.com/shorts/kb1iPe1hT9M",
       "publish_at": "2026-12-26T13:00:00Z",
       "comment_text": "Do you think your recent raise actually increased your purchasing power?",
-      "comment_id": "",
+      "comment_id": "UgwmP7XRc2WVUoAqF-14AaABAg",
       "format": "true_story",
       "theme": "emerald-waves",
       "hook": "Why does a raise feel empty?"
@@ -2627,7 +2627,7 @@
       "url": "https://www.youtube.com/shorts/Lz9t_TNIBjw",
       "publish_at": "2026-12-26T13:00:00Z",
       "comment_text": "Do you notice a focus boost after cleaning your desk?",
-      "comment_id": "",
+      "comment_id": "Ugxl3Eii8AvpMDuTuuV4AaABAg",
       "format": "before_after",
       "theme": "yellow-grid",
       "hook": "Why does a messy desk sabotage your focus?"
@@ -2641,7 +2641,7 @@
       "url": "https://www.youtube.com/shorts/kIzI8uuUqaY",
       "publish_at": "2026-12-27T00:00:00Z",
       "comment_text": "Which sign would you notice first when a currency starts to tumble?",
-      "comment_id": "",
+      "comment_id": "UgzkDmTpiwmC6pBsdnt4AaABAg",
       "format": "spot_the_signs",
       "theme": "mint-grid",
       "hook": "Why did a tiny pound crash the world?"
@@ -2655,7 +2655,7 @@
       "url": "https://www.youtube.com/shorts/7SWeK6fPR0A",
       "publish_at": "2026-12-27T00:00:00Z",
       "comment_text": "Which part of the illusion surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgzFSr4Lswu3-zE13Xd4AaABAg",
       "format": "myth_vs_reality",
       "theme": "violet-rings",
       "hook": "Why do you think everyone can read your mind?"
@@ -2771,6 +2771,34 @@
       "format": "before_after",
       "theme": "yellow-grid",
       "hook": "Why does a manager's belief boost your output?"
+    },
+    {
+      "plan_id": "money-20261229T1300Z",
+      "channel": "money",
+      "topic": "Why the myth that cash‑only stores are cheaper is false",
+      "title": "Cash-only stores aren’t cheaper – the real price truth",
+      "video_id": "QMmQDUCTs8w",
+      "url": "https://www.youtube.com/shorts/QMmQDUCTs8w",
+      "publish_at": "2026-12-29T13:00:00Z",
+      "comment_text": "Do you think cash discounts truly lower your total spend?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "mint-grid",
+      "hook": "Why do cash-only shops claim lower prices?"
+    },
+    {
+      "plan_id": "psychology-20261229T1300Z",
+      "channel": "psychology",
+      "topic": "Common mistake: relying on self‑licensing to justify unhealthy choices",
+      "title": "Self-licensing: Why a Small Treat Undermines Your Health",
+      "video_id": "TtJVk9dP1jc",
+      "url": "https://www.youtube.com/shorts/TtJVk9dP1jc",
+      "publish_at": "2026-12-29T13:00:00Z",
+      "comment_text": "Which self-licensing sign catches you most often?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "violet-rings",
+      "hook": "Why does a tiny treat feel like a victory?"
     }
   ]
 }
