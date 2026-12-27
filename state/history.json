@@ -2799,6 +2799,34 @@
       "format": "spot_the_signs",
       "theme": "violet-rings",
       "hook": "Why does a tiny treat feel like a victory?"
+    },
+    {
+      "plan_id": "money-20261230T0000Z",
+      "channel": "money",
+      "topic": "Why the ‘price gouging’ label doesn’t always mean higher profit",
+      "title": "Price gouging myths: why higher prices don’t always mean bigger profits",
+      "video_id": "1ZwE0FINfJg",
+      "url": "https://www.youtube.com/shorts/1ZwE0FINfJg",
+      "publish_at": "2026-12-30T00:00:00Z",
+      "comment_text": "Which of these signs have you noticed during a price surge?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "lime-diagonal",
+      "hook": "Why “price gouging” isn’t always profit?"
+    },
+    {
+      "plan_id": "psychology-20261230T0000Z",
+      "channel": "psychology",
+      "topic": "Why the 5‑second rule doesn’t keep food safe from germs",
+      "title": "5-second rule myth busted: why germs survive",
+      "video_id": "gjnXySF6vW8",
+      "url": "https://www.youtube.com/shorts/gjnXySF6vW8",
+      "publish_at": "2026-12-30T00:00:00Z",
+      "comment_text": "Which part of the 5-second rule surprised you the most?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "amber-dots",
+      "hook": "Does five seconds really stop germs from multiplying?"
     }
   ]
 }
