@@ -2855,6 +2855,34 @@
       "format": "true_story",
       "theme": "rose-waves",
       "hook": "Why does your brain cling to the first solution?"
+    },
+    {
+      "plan_id": "money-20261231T0000Z",
+      "channel": "money",
+      "topic": "Common mistake: Ignoring amortization schedules and paying extra interest on loans",
+      "title": "Why paying the minimum on loans costs thousands",
+      "video_id": "jdArJFe8XAw",
+      "url": "https://www.youtube.com/shorts/jdArJFe8XAw",
+      "publish_at": "2026-12-31T00:00:00Z",
+      "comment_text": "Which tip will you try first to cut your loan cost?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "gold-dots",
+      "hook": "Why does paying just the minimum cost you thousands?"
+    },
+    {
+      "plan_id": "psychology-20261231T0000Z",
+      "channel": "psychology",
+      "topic": "Common mistake: assuming you remember faces better than names – the name‑face bias explained",
+      "title": "Why you remember faces better than names – the hidden bias",
+      "video_id": "dkpJghBGdSE",
+      "url": "https://www.youtube.com/shorts/dkpJghBGdSE",
+      "publish_at": "2026-12-31T00:00:00Z",
+      "comment_text": "Which trick helps you remember names better: visual cues or repetition?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "sky-diagonal",
+      "hook": "Why does your brain cling to faces but ditch names?"
     }
   ]
 }
