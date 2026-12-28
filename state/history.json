@@ -2669,7 +2669,7 @@
       "url": "https://www.youtube.com/shorts/AFCitp423Ho",
       "publish_at": "2026-12-27T13:00:00Z",
       "comment_text": "Which part of the oil shock’s impact surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgzNyaCJtFHe5HmczqR4AaABAg",
       "format": "myth_vs_reality",
       "theme": "lime-diagonal",
       "hook": "Did the oil shock really create America’s first stagflation?"
@@ -2683,7 +2683,7 @@
       "url": "https://www.youtube.com/shorts/28T_amjNjUw",
       "publish_at": "2026-12-27T13:00:00Z",
       "comment_text": "Which one gets you the most: a graphology test or a personality quiz?",
-      "comment_id": "",
+      "comment_id": "Ugz-4646llh4no6R9Hh4AaABAg",
       "format": "true_story",
       "theme": "amber-dots",
       "hook": "Why handwriting can’t reveal your real self."
@@ -2697,7 +2697,7 @@
       "url": "https://www.youtube.com/shorts/V3LM1mCwdj0",
       "publish_at": "2026-12-28T00:00:00Z",
       "comment_text": "Which price control example surprised you most?",
-      "comment_id": "",
+      "comment_id": "UgzxtwnCw5_tcTbNQrd4AaABAg",
       "format": "before_after",
       "theme": "teal-rings",
       "hook": "Price caps stop inflation forever?"
@@ -2711,7 +2711,7 @@
       "url": "https://www.youtube.com/shorts/C103oOdok6E",
       "publish_at": "2026-12-28T00:00:00Z",
       "comment_text": "Have you ever felt more productive when you knew someone was watching?",
-      "comment_id": "",
+      "comment_id": "Ugx21-EebPu7-ihmQhh4AaABAg",
       "format": "study_or_experiment",
       "theme": "rose-waves",
       "hook": "Why does a simple watch change how you work?"
@@ -2827,6 +2827,34 @@
       "format": "myth_vs_reality",
       "theme": "amber-dots",
       "hook": "Does five seconds really stop germs from multiplying?"
+    },
+    {
+      "plan_id": "money-20261230T1300Z",
+      "channel": "money",
+      "topic": "Before and after: US banks pre‑Dodd‑Frank vs post‑Dodd‑Frank stress tests",
+      "title": "Did banks get safer after Dodd-Frank? Stress test showdown",
+      "video_id": "B1MBpzmpjBk",
+      "url": "https://www.youtube.com/shorts/B1MBpzmpjBk",
+      "publish_at": "2026-12-30T13:00:00Z",
+      "comment_text": "Which safety measure surprises you most: higher capital ratios or public results?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "teal-rings",
+      "hook": "Did banks really get safer after Dodd-Frank?"
+    },
+    {
+      "plan_id": "psychology-20261230T1300Z",
+      "channel": "psychology",
+      "topic": "Why the Einstellung effect blocks creative solutions",
+      "title": "Einstellung effect: why your brain clings to the first answer",
+      "video_id": "puO9vdLKg4A",
+      "url": "https://www.youtube.com/shorts/puO9vdLKg4A",
+      "publish_at": "2026-12-30T13:00:00Z",
+      "comment_text": "Which mental set has kept you from a fresh idea?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "rose-waves",
+      "hook": "Why does your brain cling to the first solution?"
     }
   ]
 }
