@@ -2781,7 +2781,7 @@
       "url": "https://www.youtube.com/shorts/QMmQDUCTs8w",
       "publish_at": "2026-12-29T13:00:00Z",
       "comment_text": "Do you think cash discounts truly lower your total spend?",
-      "comment_id": "",
+      "comment_id": "Ugw1r1MZdX-QZZSMCLZ4AaABAg",
       "format": "myth_vs_reality",
       "theme": "mint-grid",
       "hook": "Why do cash-only shops claim lower prices?"
@@ -2795,7 +2795,7 @@
       "url": "https://www.youtube.com/shorts/TtJVk9dP1jc",
       "publish_at": "2026-12-29T13:00:00Z",
       "comment_text": "Which self-licensing sign catches you most often?",
-      "comment_id": "",
+      "comment_id": "UgxJNwDkivy1JY494M54AaABAg",
       "format": "spot_the_signs",
       "theme": "violet-rings",
       "hook": "Why does a tiny treat feel like a victory?"
@@ -2911,6 +2911,34 @@
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Why do you never notice the gorilla in plain sight?"
+    },
+    {
+      "plan_id": "money-20270101T0000Z",
+      "channel": "money",
+      "topic": "Before and after: How the 1920s rise of consumer credit reshaped household debt",
+      "title": "Consumer Credit’s 1920s Boom: The Debt Revolution That Changed Homes",
+      "video_id": "_DM4ISaja2I",
+      "url": "https://www.youtube.com/shorts/_DM4ISaja2I",
+      "publish_at": "2027-01-01T00:00:00Z",
+      "comment_text": "Which 1920s credit trend surprised you the most?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "mint-grid",
+      "hook": "Did the 1920s credit craze set our debts in motion?"
+    },
+    {
+      "plan_id": "psychology-20270101T0000Z",
+      "channel": "psychology",
+      "topic": "Barnum statements don’t actually reveal personal insight",
+      "title": "Barnum statements: why they feel personal but aren’t insight",
+      "video_id": "ebvRYNdSJMk",
+      "url": "https://www.youtube.com/shorts/ebvRYNdSJMk",
+      "publish_at": "2027-01-01T00:00:00Z",
+      "comment_text": "Which vague compliment have you believed recently?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "violet-rings",
+      "hook": "Why do vague compliments feel eerily personal?"
     }
   ]
 }
