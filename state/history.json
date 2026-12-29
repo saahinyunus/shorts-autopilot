@@ -2725,7 +2725,7 @@
       "url": "https://www.youtube.com/shorts/MMK1GZMe5vg",
       "publish_at": "2026-12-28T13:00:00Z",
       "comment_text": "Which hidden fee surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgyZxOW__SQoWIqawIx4AaABAg",
       "format": "common_mistake",
       "theme": "gold-dots",
       "hook": "Why does your bank quietly steal extra dollars?"
@@ -2739,7 +2739,7 @@
       "url": "https://www.youtube.com/shorts/lK-l90mBfrw",
       "publish_at": "2026-12-28T13:00:00Z",
       "comment_text": "Which step of the three-step test seems most useful to you?",
-      "comment_id": "",
+      "comment_id": "UgwbL91gY22kLa1MQ6N4AaABAg",
       "format": "common_mistake",
       "theme": "sky-diagonal",
       "hook": "Why does your brain swear you're one-of-a-kind?"
@@ -2753,7 +2753,7 @@
       "url": "https://www.youtube.com/shorts/PUxu9ABlGAM",
       "publish_at": "2026-12-29T00:00:00Z",
       "comment_text": "Which part of Iceland’s collapse surprised you the most?",
-      "comment_id": "",
+      "comment_id": "Ugyw-Ek7g2fXTjwpWWJ4AaABAg",
       "format": "true_story",
       "theme": "emerald-waves",
       "hook": "Why did a tiny island topple world finance?"
@@ -2767,7 +2767,7 @@
       "url": "https://www.youtube.com/shorts/F-irtE18rbM",
       "publish_at": "2026-12-29T00:00:00Z",
       "comment_text": "Have you ever felt a manager's confidence lift your work performance?",
-      "comment_id": "",
+      "comment_id": "UgxIskF9KwQHajdC0np4AaABAg",
       "format": "before_after",
       "theme": "yellow-grid",
       "hook": "Why does a manager's belief boost your output?"
@@ -2883,6 +2883,34 @@
       "format": "common_mistake",
       "theme": "sky-diagonal",
       "hook": "Why does your brain cling to faces but ditch names?"
+    },
+    {
+      "plan_id": "money-20261231T1300Z",
+      "channel": "money",
+      "topic": "Why the California Gold Rush didn’t make most miners rich – the inflation myth busted",
+      "title": "Gold Rush wealth myth busted: why most miners stayed poor",
+      "video_id": "R4r4WTd-SoM",
+      "url": "https://www.youtube.com/shorts/R4r4WTd-SoM",
+      "publish_at": "2026-12-31T13:00:00Z",
+      "comment_text": "Which part of the Gold Rush myth surprised you most?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "emerald-waves",
+      "hook": "Did the Gold Rush actually make miners rich?"
+    },
+    {
+      "plan_id": "psychology-20261231T1300Z",
+      "channel": "psychology",
+      "topic": "Study of inattentional blindness shows you miss obvious changes",
+      "title": "Inattentional blindness: why you miss the gorilla in plain sight",
+      "video_id": "vqycS35wKuE",
+      "url": "https://www.youtube.com/shorts/vqycS35wKuE",
+      "publish_at": "2026-12-31T13:00:00Z",
+      "comment_text": "Which everyday situation makes you realize you miss obvious details?",
+      "comment_id": "",
+      "format": "study_or_experiment",
+      "theme": "yellow-grid",
+      "hook": "Why do you never notice the gorilla in plain sight?"
     }
   ]
 }
