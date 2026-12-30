@@ -2809,7 +2809,7 @@
       "url": "https://www.youtube.com/shorts/1ZwE0FINfJg",
       "publish_at": "2026-12-30T00:00:00Z",
       "comment_text": "Which of these signs have you noticed during a price surge?",
-      "comment_id": "",
+      "comment_id": "UgzZ247EYIg__imJVrp4AaABAg",
       "format": "spot_the_signs",
       "theme": "lime-diagonal",
       "hook": "Why “price gouging” isn’t always profit?"
@@ -2823,7 +2823,7 @@
       "url": "https://www.youtube.com/shorts/gjnXySF6vW8",
       "publish_at": "2026-12-30T00:00:00Z",
       "comment_text": "Which part of the 5-second rule surprised you the most?",
-      "comment_id": "",
+      "comment_id": "UgxtYQw9_ujV6XjEB8p4AaABAg",
       "format": "myth_vs_reality",
       "theme": "amber-dots",
       "hook": "Does five seconds really stop germs from multiplying?"
@@ -2939,6 +2939,34 @@
       "format": "myth_vs_reality",
       "theme": "violet-rings",
       "hook": "Why do vague compliments feel eerily personal?"
+    },
+    {
+      "plan_id": "money-20270101T1300Z",
+      "channel": "money",
+      "topic": "Why a booming stock market doesn’t automatically boost your wallet",
+      "title": "Why a booming stock market doesn’t boost your wallet – hidden truth",
+      "video_id": "63nppwogZUU",
+      "url": "https://www.youtube.com/shorts/63nppwogZUU",
+      "publish_at": "2027-01-01T13:00:00Z",
+      "comment_text": "Which sign tells you your money isn’t really growing?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "lime-diagonal",
+      "hook": "Why does a soaring market leave your bank flat?"
+    },
+    {
+      "plan_id": "psychology-20270101T1300Z",
+      "channel": "psychology",
+      "topic": "Common mistake: ignoring base‑rate information when judging probabilities",
+      "title": "Base-rate bias: why your gut betrays the odds",
+      "video_id": "_6zzVGQGqRY",
+      "url": "https://www.youtube.com/shorts/_6zzVGQGqRY",
+      "publish_at": "2027-01-01T13:00:00Z",
+      "comment_text": "Which bias has tripped you up more: ignoring base rates or over-trusting gut feelings?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "amber-dots",
+      "hook": "Why does your gut betray the odds?"
     }
   ]
 }
