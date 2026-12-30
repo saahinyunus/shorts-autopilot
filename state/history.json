@@ -2837,7 +2837,7 @@
       "url": "https://www.youtube.com/shorts/B1MBpzmpjBk",
       "publish_at": "2026-12-30T13:00:00Z",
       "comment_text": "Which safety measure surprises you most: higher capital ratios or public results?",
-      "comment_id": "",
+      "comment_id": "Ugw6cwcZUutTZDhEGFt4AaABAg",
       "format": "before_after",
       "theme": "teal-rings",
       "hook": "Did banks really get safer after Dodd-Frank?"
@@ -2851,7 +2851,7 @@
       "url": "https://www.youtube.com/shorts/puO9vdLKg4A",
       "publish_at": "2026-12-30T13:00:00Z",
       "comment_text": "Which mental set has kept you from a fresh idea?",
-      "comment_id": "",
+      "comment_id": "UgzwbxORpkCCK0ba5Ux4AaABAg",
       "format": "true_story",
       "theme": "rose-waves",
       "hook": "Why does your brain cling to the first solution?"
@@ -2967,6 +2967,34 @@
       "format": "before_after",
       "theme": "amber-dots",
       "hook": "Why does your gut betray the odds?"
+    },
+    {
+      "plan_id": "money-20270102T0000Z",
+      "channel": "money",
+      "topic": "Why the 1970s stagflation shattered the Phillips Curve belief",
+      "title": "Phillips Curve broken by 1970s stagflation – why it mattered",
+      "video_id": "xffU2vi_YC4",
+      "url": "https://www.youtube.com/shorts/xffU2vi_YC4",
+      "publish_at": "2027-01-02T00:00:00Z",
+      "comment_text": "Which part of the 1970s shock surprised you most – the price jump or the job rise?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "teal-rings",
+      "hook": "Did the 1970s destroy the Phillips Curve?"
+    },
+    {
+      "plan_id": "psychology-20270102T0000Z",
+      "channel": "psychology",
+      "topic": "Spot the subtle signs of the reciprocity norm in everyday requests",
+      "title": "Spot the subtle reciprocity signs that make you say yes",
+      "video_id": "bJOpAxVcPks",
+      "url": "https://www.youtube.com/shorts/bJOpAxVcPks",
+      "publish_at": "2027-01-02T00:00:00Z",
+      "comment_text": "Which of these reciprocity signs have you caught yourself falling for?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "rose-waves",
+      "hook": "Why does a tiny favor make you say yes?"
     }
   ]
 }
