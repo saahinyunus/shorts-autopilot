@@ -2865,7 +2865,7 @@
       "url": "https://www.youtube.com/shorts/jdArJFe8XAw",
       "publish_at": "2026-12-31T00:00:00Z",
       "comment_text": "Which tip will you try first to cut your loan cost?",
-      "comment_id": "",
+      "comment_id": "UgzuOHs7L6uInjsHVAV4AaABAg",
       "format": "common_mistake",
       "theme": "gold-dots",
       "hook": "Why does paying just the minimum cost you thousands?"
@@ -2879,7 +2879,7 @@
       "url": "https://www.youtube.com/shorts/dkpJghBGdSE",
       "publish_at": "2026-12-31T00:00:00Z",
       "comment_text": "Which trick helps you remember names better: visual cues or repetition?",
-      "comment_id": "",
+      "comment_id": "UgxcIzvw2QqRmAdq0U14AaABAg",
       "format": "common_mistake",
       "theme": "sky-diagonal",
       "hook": "Why does your brain cling to faces but ditch names?"
@@ -2995,6 +2995,34 @@
       "format": "spot_the_signs",
       "theme": "rose-waves",
       "hook": "Why does a tiny favor make you say yes?"
+    },
+    {
+      "plan_id": "money-20270102T1300Z",
+      "channel": "money",
+      "topic": "Before and after: Consumer credit before the Great Depression versus after the New Deal reforms",
+      "title": "Consumer credit before the Great Depression vs New Deal reforms – what changed the game?",
+      "video_id": "XvlOnPnop1o",
+      "url": "https://www.youtube.com/shorts/XvlOnPnop1o",
+      "publish_at": "2027-01-02T13:00:00Z",
+      "comment_text": "Which New Deal policy do you think had the biggest impact on consumer credit?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "gold-dots",
+      "hook": "Why did credit explode after the New Deal?"
+    },
+    {
+      "plan_id": "psychology-20270102T1300Z",
+      "channel": "psychology",
+      "topic": "Myth vs reality: Talking to yourself doesn’t magically boost problem‑solving",
+      "title": "Self-talk sharpens focus but doesn’t create genius breakthroughs",
+      "video_id": "xx6LBv_20OQ",
+      "url": "https://www.youtube.com/shorts/xx6LBv_20OQ",
+      "publish_at": "2027-01-02T13:00:00Z",
+      "comment_text": "Do you ever talk to yourself while solving a puzzle?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "sky-diagonal",
+      "hook": "Why does self-talk feel like a genius hack?"
     }
   ]
 }
