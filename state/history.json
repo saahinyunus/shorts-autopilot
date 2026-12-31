@@ -2893,7 +2893,7 @@
       "url": "https://www.youtube.com/shorts/R4r4WTd-SoM",
       "publish_at": "2026-12-31T13:00:00Z",
       "comment_text": "Which part of the Gold Rush myth surprised you most?",
-      "comment_id": "",
+      "comment_id": "Ugzzdt8EnVXKh_Bn8-d4AaABAg",
       "format": "myth_vs_reality",
       "theme": "emerald-waves",
       "hook": "Did the Gold Rush actually make miners rich?"
@@ -2907,7 +2907,7 @@
       "url": "https://www.youtube.com/shorts/vqycS35wKuE",
       "publish_at": "2026-12-31T13:00:00Z",
       "comment_text": "Which everyday situation makes you realize you miss obvious details?",
-      "comment_id": "",
+      "comment_id": "UgzJ8N0gdHFw2o_UwyB4AaABAg",
       "format": "study_or_experiment",
       "theme": "yellow-grid",
       "hook": "Why do you never notice the gorilla in plain sight?"
@@ -3023,6 +3023,34 @@
       "format": "true_story",
       "theme": "sky-diagonal",
       "hook": "Why does self-talk feel like a genius hack?"
+    },
+    {
+      "plan_id": "money-20270103T0000Z",
+      "channel": "money",
+      "topic": "Wage and price controls rarely stop inflation – the hidden truth",
+      "title": "Why price freezes rarely stop inflation – the hidden truth",
+      "video_id": "iPrhEw_zS7k",
+      "url": "https://www.youtube.com/shorts/iPrhEw_zS7k",
+      "publish_at": "2027-01-03T00:00:00Z",
+      "comment_text": "Did you ever see a price freeze actually stop rising prices?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "emerald-waves",
+      "hook": "Price freezes stop inflation, right?"
+    },
+    {
+      "plan_id": "psychology-20270103T0000Z",
+      "channel": "psychology",
+      "topic": "Common mistake: assuming you remember a conversation accurately right after it ends – the reconstruction bias explained",
+      "title": "Memory reconstruction bias: why you misremember conversations",
+      "video_id": "e8SGkPlvwVg",
+      "url": "https://www.youtube.com/shorts/e8SGkPlvwVg",
+      "publish_at": "2027-01-03T00:00:00Z",
+      "comment_text": "What trick do you use to remember a conversation accurately?",
+      "comment_id": "",
+      "format": "common_mistake",
+      "theme": "yellow-grid",
+      "hook": "Why does your brain rewrite a conversation the moment it ends?"
     }
   ]
 }
