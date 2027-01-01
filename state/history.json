@@ -2949,7 +2949,7 @@
       "url": "https://www.youtube.com/shorts/63nppwogZUU",
       "publish_at": "2027-01-01T13:00:00Z",
       "comment_text": "Which sign tells you your money isn’t really growing?",
-      "comment_id": "",
+      "comment_id": "UgxkTFEEPQu92r6e2hJ4AaABAg",
       "format": "spot_the_signs",
       "theme": "lime-diagonal",
       "hook": "Why does a soaring market leave your bank flat?"
@@ -2963,7 +2963,7 @@
       "url": "https://www.youtube.com/shorts/_6zzVGQGqRY",
       "publish_at": "2027-01-01T13:00:00Z",
       "comment_text": "Which bias has tripped you up more: ignoring base rates or over-trusting gut feelings?",
-      "comment_id": "",
+      "comment_id": "Ugx2jOmEbp9MnH7AMHN4AaABAg",
       "format": "before_after",
       "theme": "amber-dots",
       "hook": "Why does your gut betray the odds?"
@@ -3079,6 +3079,34 @@
       "format": "before_after",
       "theme": "violet-rings",
       "hook": "Why does your brain spot connections that don’t exist?"
+    },
+    {
+      "plan_id": "money-20270104T0000Z",
+      "channel": "money",
+      "topic": "Before and after: Venture capital before the 2000 dot‑com bust vs today",
+      "title": "Venture capital then vs now: funding, deals and valuations",
+      "video_id": "TXgWgMOZOmE",
+      "url": "https://www.youtube.com/shorts/TXgWgMOZOmE",
+      "publish_at": "2027-01-04T00:00:00Z",
+      "comment_text": "Which change surprises you more: bigger deals or higher unicorn values?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "lime-diagonal",
+      "hook": "Was venture capital a wild west before 2000?"
+    },
+    {
+      "plan_id": "psychology-20270104T0000Z",
+      "channel": "psychology",
+      "topic": "Why chewing gum doesn’t actually boost your memory, research explains",
+      "title": "Chewing gum memory myth explained – why it doesn’t work",
+      "video_id": "4a9ma65heGE",
+      "url": "https://www.youtube.com/shorts/4a9ma65heGE",
+      "publish_at": "2027-01-04T00:00:00Z",
+      "comment_text": "Do you still chew gum while studying?",
+      "comment_id": "",
+      "format": "myth_vs_reality",
+      "theme": "amber-dots",
+      "hook": "Why does chewing gum feel like a memory hack?"
     }
   ]
 }
