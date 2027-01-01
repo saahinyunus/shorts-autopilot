@@ -2921,7 +2921,7 @@
       "url": "https://www.youtube.com/shorts/_DM4ISaja2I",
       "publish_at": "2027-01-01T00:00:00Z",
       "comment_text": "Which 1920s credit trend surprised you the most?",
-      "comment_id": "",
+      "comment_id": "Ugye4sQRHGwDGxt7iyx4AaABAg",
       "format": "true_story",
       "theme": "mint-grid",
       "hook": "Did the 1920s credit craze set our debts in motion?"
@@ -2935,7 +2935,7 @@
       "url": "https://www.youtube.com/shorts/ebvRYNdSJMk",
       "publish_at": "2027-01-01T00:00:00Z",
       "comment_text": "Which vague compliment have you believed recently?",
-      "comment_id": "",
+      "comment_id": "Ugwyfd4dIbkQfov1hll4AaABAg",
       "format": "myth_vs_reality",
       "theme": "violet-rings",
       "hook": "Why do vague compliments feel eerily personal?"
@@ -3051,6 +3051,34 @@
       "format": "common_mistake",
       "theme": "yellow-grid",
       "hook": "Why does your brain rewrite a conversation the moment it ends?"
+    },
+    {
+      "plan_id": "money-20270103T1300Z",
+      "channel": "money",
+      "topic": "Why the 1990s “Y2K” bug didn’t cause a financial crash – the hidden safeguards",
+      "title": "Y2K bug avoided financial crash – hidden safeguards",
+      "video_id": "OJgcZC4s6j4",
+      "url": "https://www.youtube.com/shorts/OJgcZC4s6j4",
+      "publish_at": "2027-01-03T13:00:00Z",
+      "comment_text": "Which hidden safeguard surprised you the most?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "mint-grid",
+      "hook": "Why didn't Y2K crash the world economy?"
+    },
+    {
+      "plan_id": "psychology-20270103T1300Z",
+      "channel": "psychology",
+      "topic": "Before and after: How illusory correlation makes you see patterns that aren’t there",
+      "title": "Illusory correlation: why you see patterns that aren’t there",
+      "video_id": "itAEQUqBDVU",
+      "url": "https://www.youtube.com/shorts/itAEQUqBDVU",
+      "publish_at": "2027-01-03T13:00:00Z",
+      "comment_text": "What pattern have you mistakenly thought was real?",
+      "comment_id": "",
+      "format": "before_after",
+      "theme": "violet-rings",
+      "hook": "Why does your brain spot connections that don’t exist?"
     }
   ]
 }
