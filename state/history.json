@@ -2977,7 +2977,7 @@
       "url": "https://www.youtube.com/shorts/xffU2vi_YC4",
       "publish_at": "2027-01-02T00:00:00Z",
       "comment_text": "Which part of the 1970s shock surprised you most – the price jump or the job rise?",
-      "comment_id": "",
+      "comment_id": "UgxiJPFSNIj71aRSrpJ4AaABAg",
       "format": "before_after",
       "theme": "teal-rings",
       "hook": "Did the 1970s destroy the Phillips Curve?"
@@ -2991,7 +2991,7 @@
       "url": "https://www.youtube.com/shorts/bJOpAxVcPks",
       "publish_at": "2027-01-02T00:00:00Z",
       "comment_text": "Which of these reciprocity signs have you caught yourself falling for?",
-      "comment_id": "",
+      "comment_id": "Ugy0HG-f8w9LAgVI6id4AaABAg",
       "format": "spot_the_signs",
       "theme": "rose-waves",
       "hook": "Why does a tiny favor make you say yes?"
@@ -3107,6 +3107,34 @@
       "format": "myth_vs_reality",
       "theme": "amber-dots",
       "hook": "Why does chewing gum feel like a memory hack?"
+    },
+    {
+      "plan_id": "money-20270104T1300Z",
+      "channel": "money",
+      "topic": "How John Law created history's biggest paper money crash",
+      "title": "John Law paper money crash explained – the biggest inflation disaster",
+      "video_id": "ygjzA3P9b58",
+      "url": "https://www.youtube.com/shorts/ygjzA3P9b58",
+      "publish_at": "2027-01-04T13:00:00Z",
+      "comment_text": "Which sign of a money bubble do you see most often today?",
+      "comment_id": "",
+      "format": "spot_the_signs",
+      "theme": "teal-rings",
+      "hook": "Why did a single bank flood France with paper money?"
+    },
+    {
+      "plan_id": "psychology-20270104T1300Z",
+      "channel": "psychology",
+      "topic": "The 1973 experiment showing why time pressure destroys empathy",
+      "title": "1973 experiment reveals why time pressure destroys empathy",
+      "video_id": "7IN5zs21LzQ",
+      "url": "https://www.youtube.com/shorts/7IN5zs21LzQ",
+      "publish_at": "2027-01-04T13:00:00Z",
+      "comment_text": "Have you ever noticed yourself caring less when rushed?",
+      "comment_id": "",
+      "format": "true_story",
+      "theme": "rose-waves",
+      "hook": "Stress makes you forget strangers' feelings in seconds."
     }
   ]
 }
